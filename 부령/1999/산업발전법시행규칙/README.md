@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1999-05-18 | 산업자원부령 제50호, 1999. 5. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c91b848a1033834b5564588c0ab300975ca44fc2/kr/%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2000-07-06 | 산업자원부령 제104호, 2000. 7. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4607642eb56a234b9652c7e7d6d97099e290268c/kr/%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
