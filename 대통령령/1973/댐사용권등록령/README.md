@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1973-06-30 | 대통령령 제6744호, 1973. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/94fa28ed649727257c8f17d730da314a6a24c00d/kr/%EB%8C%90%EC%82%AC%EC%9A%A9%EA%B6%8C%EB%93%B1%EB%A1%9D%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1994-12-23 | 대통령령 제14447호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c4ae604bbd89343da3fa1fb7faa2928789372641/kr/%EB%8C%90%EC%82%AC%EC%9A%A9%EA%B6%8C%EB%93%B1%EB%A1%9D%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
