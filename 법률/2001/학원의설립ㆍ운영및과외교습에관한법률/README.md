@@ -1,0 +1,7 @@
+# 학원의설립ㆍ운영및과외교습에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000850&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-07-08 | 법률 제6463호, 2001. 4. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e04b238c0f2bbc5223d4719d1980bff970135fdc/kr/%ED%95%99%EC%9B%90%EC%9D%98%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EB%B0%8F%EA%B3%BC%EC%99%B8%EA%B5%90%EC%8A%B5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
