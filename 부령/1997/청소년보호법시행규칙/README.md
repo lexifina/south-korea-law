@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1997-07-07 | 문화체육부령 제40호, 1997. 7. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0719471e834ac96cb53d02d2b0ce0db7e67900ee/kr/%EC%B2%AD%EC%86%8C%EB%85%84%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-07-12 | 총리령 제701호, 1999. 7. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2fe0cf0fd2f944828af3584a24cb009546c78452/kr/%EC%B2%AD%EC%86%8C%EB%85%84%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
