@@ -1,0 +1,7 @@
+# 한국학중앙연구원육성법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000853&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-02-04 | 법률 제7350호, 2005. 1. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2123869d035cfaae956139218fd510641b4114ef/kr/%ED%95%9C%EA%B5%AD%ED%95%99%EC%A4%91%EC%95%99%EC%97%B0%EA%B5%AC%EC%9B%90%EC%9C%A1%EC%84%B1%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
