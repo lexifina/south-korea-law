@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1994-07-01 | 대통령령 제14313호, 1994. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/612e2f6a31b51bc51a526adaf11c0d7f503083e8/kr/%EB%86%8D%EC%96%B4%EC%B4%8C%ED%8A%B9%EB%B3%84%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1994-12-23 | 대통령령 제14438호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2eb5798b80b887409e40e547228a1bc039c9af83/kr/%EB%86%8D%EC%96%B4%EC%B4%8C%ED%8A%B9%EB%B3%84%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
