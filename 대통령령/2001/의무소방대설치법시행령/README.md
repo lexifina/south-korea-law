@@ -1,0 +1,7 @@
+# 의무소방대설치법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009250&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-09-15 | 대통령령 제17362호, 2001. 9. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/54e00f4a00c912c94cb0c67d6e03994f6c710043/kr/%EC%9D%98%EB%AC%B4%EC%86%8C%EB%B0%A9%EB%8C%80%EC%84%A4%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
