@@ -50,3 +50,4 @@
 | 1987-12-31 | 재무부령 제1735호, 1987. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1169c2ee92de732e2f4f8b88dd6e18543939f8af/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1988-08-25 | 재무부령 제1760호, 1988. 8. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1340fd7a81970c301513f8882ee675af710b9e10/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1989-03-06 | 재무부령 제1781호, 1989. 3. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/471fbca79a15427d796379c6cf80de0c34ba66e0/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1989-03-31 | 재무부령 제1783호, 1989. 3. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/274e07645564e9762f4af5c31c590adced0f77a9/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
