@@ -1,0 +1,7 @@
+# 공무원연금법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006306&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-01-01 | 총리령 제266호, 1982. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7c5c9f512884e2945b1e31ac066b3c3833fdb11b/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
