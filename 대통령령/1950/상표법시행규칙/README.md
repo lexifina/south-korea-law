@@ -1,0 +1,7 @@
+# 상표법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003823&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1950-03-08 | 대통령령 제284호, 1950. 3. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/439a182632d1db1adcd164ba7f3b270800a89ae2/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
