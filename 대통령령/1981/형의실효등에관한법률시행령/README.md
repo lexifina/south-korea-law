@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1981-12-31 | 대통령령 제10694호, 1981. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c67d9b6dbc142ac929f540b6599bf1d882305094/kr/%ED%98%95%EC%9D%98%EC%8B%A4%ED%9A%A8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1984-10-06 | 대통령령 제11524호, 1984. 10. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b053e8a82885146511bc779399503ef510d2ce59/kr/%ED%98%95%EC%9D%98%EC%8B%A4%ED%9A%A8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1985-12-31 | 대통령령 제11822호, 1985. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7a17ede3250bd222f30a1d2feeaf3030509d5cca/kr/%ED%98%95%EC%9D%98%EC%8B%A4%ED%9A%A8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
