@@ -1,0 +1,7 @@
+# 학교폭력예방및대책에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009741&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-07-30 | 대통령령 제18497호, 2004. 7. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/375450ca355a2e4ee857c605c3ca707a9d1b9a63/kr/%ED%95%99%EA%B5%90%ED%8F%AD%EB%A0%A5%EC%98%88%EB%B0%A9%EB%B0%8F%EB%8C%80%EC%B1%85%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
