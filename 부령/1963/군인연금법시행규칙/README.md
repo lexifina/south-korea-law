@@ -19,3 +19,4 @@
 | 1986-09-30 | 국방부령 제380호, 1986. 9. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ac2d3e17dd16371abcecf0f4e86f699773569d97/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1987-04-04 | 국방부령 제386호, 1987. 4. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c280229d8747c1ef5506beb75727857d17fb56a1/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1987-09-15 | 국방부령 제389호, 1987. 9. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ce3c04a75015c392223453b9cc35461555c695d5/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1988-11-30 | 국방부령 제397호, 1988. 11. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/23242b2adbfa1649115b35d2838bccb71f69cb87/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
