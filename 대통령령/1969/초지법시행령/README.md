@@ -1,0 +1,7 @@
+# 초지법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005239&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1969-04-03 | 대통령령 제3856호, 1969. 4. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2b30f04807336524f834c39f22363d1c30f30d65/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
