@@ -1,0 +1,7 @@
+# 별정직공무원인사규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003624&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-06-01 | 각령 제1318호, 1963. 5. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b7ab0e5b9d630ecb9b3d2b0c92d959d87f99a316/kr/%EB%B3%84%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9D%B8%EC%82%AC%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
