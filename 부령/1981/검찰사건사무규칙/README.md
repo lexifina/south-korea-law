@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1982-01-01 | 법무부령 제230호, 1981. 12. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5db18e442b69bab7741c7b74cfbb6a06946e584f/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EC%82%AC%EA%B1%B4%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
 | 1983-01-01 | 법무부령 제251호, 1982. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/65f0af110b7f4e454fc08a5b53d0090c1616465b/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EC%82%AC%EA%B1%B4%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
+| 1985-01-01 | 법무부령 제266호, 1984. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d822eaf65c482d76fb28412c07694fcb87892c67/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EC%82%AC%EA%B1%B4%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
