@@ -7,3 +7,4 @@
 | 1950-02-01 | 대통령령 제281호, 1950. 2. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/21284de8552784025d7c97119b79452364b66af9/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1952-08-16 | 대통령령 제671호, 1952. 8. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e9a2469789f55911ca403206e37bde09f40cdb86/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1954-03-20 | 대통령령 제878호, 1954. 3. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/60e00fed32cfdcd34137dc43be5c1c89f6cc53cd/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1959-02-18 | 대통령령 제1452호, 1959. 2. 18. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f361866679d6fc974b74dc9054e9b13595a3c2d4/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
