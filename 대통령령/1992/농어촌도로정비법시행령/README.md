@@ -1,0 +1,7 @@
+# 농어촌도로정비법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003221&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-04-25 | 대통령령 제13631호, 1992. 4. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2bffe513b01c187a16e7eff2f40ad9877f31c226/kr/%EB%86%8D%EC%96%B4%EC%B4%8C%EB%8F%84%EB%A1%9C%EC%A0%95%EB%B9%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
