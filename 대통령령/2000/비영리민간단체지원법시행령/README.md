@@ -1,0 +1,7 @@
+# 비영리민간단체지원법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003710&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-04-17 | 대통령령 제16783호, 2000. 4. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f91f2b3f6b951b9b09cfa224a707b517176bb4ec/kr/%EB%B9%84%EC%98%81%EB%A6%AC%EB%AF%BC%EA%B0%84%EB%8B%A8%EC%B2%B4%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
