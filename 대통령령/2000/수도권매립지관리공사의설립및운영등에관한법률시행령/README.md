@@ -1,0 +1,7 @@
+# 수도권매립지관리공사의설립및운영등에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003998&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-07-22 | 대통령령 제16904호, 2000. 7. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cdc97f4c4bc5ef01fbb5922653686d6319b4b0f9/kr/%EC%88%98%EB%8F%84%EA%B6%8C%EB%A7%A4%EB%A6%BD%EC%A7%80%EA%B4%80%EB%A6%AC%EA%B3%B5%EC%82%AC%EC%9D%98%EC%84%A4%EB%A6%BD%EB%B0%8F%EC%9A%B4%EC%98%81%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
