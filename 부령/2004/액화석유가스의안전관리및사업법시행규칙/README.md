@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2004-04-20 | 산업자원부령 제230호, 2004. 4. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/00abf2a0d6172a8b4cd978a3922eb03a029d9176/kr/%EC%95%A1%ED%99%94%EC%84%9D%EC%9C%A0%EA%B0%80%EC%8A%A4%EC%9D%98%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B0%8F%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2005-02-02 | 산업자원부령 제254호, 2005. 2. 2. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bbd0d9ace7dc2f2979a5f0d6e914de3562ca77e4/kr/%EC%95%A1%ED%99%94%EC%84%9D%EC%9C%A0%EA%B0%80%EC%8A%A4%EC%9D%98%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B0%8F%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
