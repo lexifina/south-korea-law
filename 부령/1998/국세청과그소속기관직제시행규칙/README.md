@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-03-03 | 재정경제부령 제3호, 1998. 3. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c0105902d14679bb219b22f12b68dd86a4863fea/kr/%EA%B5%AD%EC%84%B8%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-08-01 | 재정경제부령 제33호, 1998. 7. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/136341bc2578692374514b72732d9cd439720a15/kr/%EA%B5%AD%EC%84%B8%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
