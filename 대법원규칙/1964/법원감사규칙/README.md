@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1964-09-05 | 대법원규칙 제242호, 1964. 9. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2bb79237dab8ca135eca547df832ffce39ee1c87/kr/%EB%B2%95%EC%9B%90%EA%B0%90%EC%82%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1986-10-16 | 대법원규칙 제949호, 1986. 10. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3565d8c69de0d3156948118239153a7990c31740/kr/%EB%B2%95%EC%9B%90%EA%B0%90%EC%82%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
