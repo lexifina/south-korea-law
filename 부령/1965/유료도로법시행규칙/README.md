@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1965-03-03 | 건설부령 제17호, 1965. 3. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8194a45f7ec44a397add13b541d8f58b9d73c0bb/kr/%EC%9C%A0%EB%A3%8C%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-06-21 | 건설부령 제68호, 1969. 6. 21. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d04b93be7e5b8d917969840aee5c2dada39060ec/kr/%EC%9C%A0%EB%A3%8C%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1970-06-19 | 건설부령 제155호, 1970. 6. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e86e9052a4dec2e9b25cf8c301d735c2fed40c0/kr/%EC%9C%A0%EB%A3%8C%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
