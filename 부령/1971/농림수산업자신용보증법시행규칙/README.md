@@ -1,0 +1,7 @@
+# 농림수산업자신용보증법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006948&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1971-10-22 | 재무부령 제853호, 1971. 10. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3d71c0c1f677d21cf13159be3ceb241e02abae97/kr/%EB%86%8D%EB%A6%BC%EC%88%98%EC%82%B0%EC%97%85%EC%9E%90%EC%8B%A0%EC%9A%A9%EB%B3%B4%EC%A6%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
