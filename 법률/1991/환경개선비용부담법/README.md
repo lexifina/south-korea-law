@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1992-07-01 | 법률 제4493호, 1991. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51703f6c54de3ee4c5d1a0542d41b3c2a25469fc/kr/%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EB%B9%84%EC%9A%A9%EB%B6%80%EB%8B%B4%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1995-01-01 | 법률 제4714호, 1994. 1. 5. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ebbc0a93a5a60a87a87b5f5bb5f6221a67f810eb/kr/%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EB%B9%84%EC%9A%A9%EB%B6%80%EB%8B%B4%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
