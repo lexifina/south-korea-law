@@ -1,0 +1,7 @@
+# 방위산업에관한계약사무처리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007203&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1984-12-20 | 국방부령 제367호, 1984. 12. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aa418c5989db4099984c74a23ea91b7759a2dae0/kr/%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EC%97%90%EA%B4%80%ED%95%9C%EA%B3%84%EC%95%BD%EC%82%AC%EB%AC%B4%EC%B2%98%EB%A6%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
