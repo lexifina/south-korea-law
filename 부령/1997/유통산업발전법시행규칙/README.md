@@ -1,0 +1,7 @@
+# 유통산업발전법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007843&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-08-02 | 통상산업부령 제65호, 1997. 8. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a9c6cc425ba5d281c0e18660c0573edbd17b9d99/kr/%EC%9C%A0%ED%86%B5%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
