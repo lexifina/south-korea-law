@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1992-01-10 | 교통부령 제965호, 1992. 1. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aca66e4195fca96a0ba2f9930289bd82fdfa2be6/kr/%ED%95%AD%EB%A7%8C%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EA%B6%8C%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-09-26 | 해양수산부령 제73호, 1998. 9. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e7256eeb7a2431c471ca72ad420552256191ff85/kr/%ED%95%AD%EB%A7%8C%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EA%B6%8C%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
