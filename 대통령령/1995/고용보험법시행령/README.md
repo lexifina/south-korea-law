@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-05-01 | 대통령령 제14628호, 1995. 4. 15. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/54b15b8ac4e2d3e3973488cf9789f5945fedd476/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1995-07-01 | 대통령령 제14570호, 1995. 4. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/298487acbcc5af9eb500b88e7a5ad6351ebb9a6d/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
