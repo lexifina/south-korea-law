@@ -1,0 +1,7 @@
+# 국회사무총장권한의위임에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006013&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1985-03-01 | 국회규칙 제32호, 1984. 12. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/580ec5f82a25b5ccda68c02ebe616c771abb146d/kr/%EA%B5%AD%ED%9A%8C%EC%82%AC%EB%AC%B4%EC%B4%9D%EC%9E%A5%EA%B6%8C%ED%95%9C%EC%9D%98%EC%9C%84%EC%9E%84%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
