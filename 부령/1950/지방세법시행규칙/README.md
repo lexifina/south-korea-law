@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1950-03-28 | 내무부령 제11호, 1950. 3. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9364e5b99133aa18c311e976ccf239483ed062ac/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1951-04-01 | 내무부령 제17호, 1951. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/840897cb922b134ab0f889f96bf4672badc6012f/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1952-10-01 | 내무부령 제31호, 1952. 10. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9544a63f4e19e112fa7d74938cec4f70ccd52779/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
