@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1969-02-01 | 총리령 제66호, 1969. 2. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/254d5575d0b3a80ca0f00c0fee4b02fdf3207344/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1974-07-20 | 총리령 제135호, 1974. 7. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/88897affeedd05b040d31fbcfef7f044e8972c80/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
