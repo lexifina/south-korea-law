@@ -1,0 +1,7 @@
+# 교육공무원인사위원회규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002582&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-02-21 | 대통령령 제1643호, 1964. 2. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6d6024d93905f7ded87fcf67d3e4e17e3a8a6431/kr/%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9D%B8%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
