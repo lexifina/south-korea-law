@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1989-09-16 | 대통령령 제12807호, 1989. 9. 11. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a936b279110f40bd50dbeb7977869fc5141e60cc/kr/%EB%B3%B4%EC%95%88%EA%B4%80%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1994-12-23 | 대통령령 제14446호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/45c7579c7327299f805d8404c759b61e4bcb6345/kr/%EB%B3%B4%EC%95%88%EA%B4%80%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
