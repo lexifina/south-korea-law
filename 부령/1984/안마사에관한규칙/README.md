@@ -1,0 +1,7 @@
+# 안마사에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007663&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1984-10-15 | 보건사회부령 제757호, 1984. 10. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d5f231242b22ba76f43724bb07f75bd50cfd2269/kr/%EC%95%88%EB%A7%88%EC%82%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
