@@ -1,0 +1,7 @@
+# 가석방자관리규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002049&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-12-14 | 대통령령 제13779호, 1992. 12. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fabe80b380b415d2af2d247c652708031d92c555/kr/%EA%B0%80%EC%84%9D%EB%B0%A9%EC%9E%90%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
