@@ -9,3 +9,4 @@
 | 1969-07-01 | 내무부령 제41호, 1969. 7. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/28c43113d6cb00dd0704b21adf1ba6c6885bd1e3/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-12-30 | 내무부령 제43호, 1969. 12. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b59c7420e8d9b085a34b2a6d8c82075cb048fd6/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1970-06-09 | 내무부령 제81호, 1970. 6. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0cd811182ca1692a8c457a2da9934a7b7991949f/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1970-07-09 | 내무부령 제84호, 1970. 7. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e77b678c50c389defc5987b9f54c697499df421e/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
