@@ -1,0 +1,7 @@
+# 도시철도법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003429&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-07-25 | 대통령령 제13434호, 1991. 7. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cde3f3ddba099574a8c8a0f02a82926208660c13/kr/%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
