@@ -1,0 +1,7 @@
+# 경륜ㆍ경정법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002143&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-10-01 | 대통령령 제13737호, 1992. 10. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2e1bdb9e705207d2c48dffc5ff57a5cec5cb508b/kr/%EA%B2%BD%EB%A5%9C%E3%86%8D%EA%B2%BD%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
