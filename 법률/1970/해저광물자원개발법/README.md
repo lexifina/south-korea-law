@@ -1,0 +1,7 @@
+# 해저광물자원개발법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001863&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-01-01 | 법률 제2184호, 1970. 1. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/11beb063d9d4fd19cbd29308c945eb772b2f8b73/kr/%ED%95%B4%EC%A0%80%EA%B4%91%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
