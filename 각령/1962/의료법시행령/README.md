@@ -1,0 +1,7 @@
+# 의료법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004482&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-04-14 | 각령 제659호, 1962. 4. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e4ccd8772e719b2c3bff7df458c4996f98b6a163/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
