@@ -1,0 +1,7 @@
+# 하수도법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001815&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1966-08-03 | 법률 제1825호, 1966. 8. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cc60d49402ee233a0bd94b4ac27f838d4b8dc1d1/kr/%ED%95%98%EC%88%98%EB%8F%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
