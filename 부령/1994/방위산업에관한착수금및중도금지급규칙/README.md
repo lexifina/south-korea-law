@@ -1,0 +1,7 @@
+# 방위산업에관한착수금및중도금지급규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007204&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-03-22 | 국방부령 제444호, 1994. 3. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/34a59dd4baa0c4efbb3824c10e80b44027be221f/kr/%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EC%97%90%EA%B4%80%ED%95%9C%EC%B0%A9%EC%88%98%EA%B8%88%EB%B0%8F%EC%A4%91%EB%8F%84%EA%B8%88%EC%A7%80%EA%B8%89%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
