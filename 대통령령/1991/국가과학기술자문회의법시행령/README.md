@@ -1,0 +1,7 @@
+# 국가과학기술자문회의법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002646&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-04-29 | 대통령령 제13364호, 1991. 4. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0d8535669fc1d74e5c4622d1158d785e99c69de3/kr/%EA%B5%AD%EA%B0%80%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9E%90%EB%AC%B8%ED%9A%8C%EC%9D%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
