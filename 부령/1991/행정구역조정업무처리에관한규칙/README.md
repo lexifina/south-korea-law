@@ -1,0 +1,7 @@
+# 행정구역조정업무처리에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008707&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-12-09 | 내무부령 제547호, 1991. 12. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a90fc02e55e961af44c99ee86fdc2bb66e1bc84c/kr/%ED%96%89%EC%A0%95%EA%B5%AC%EC%97%AD%EC%A1%B0%EC%A0%95%EC%97%85%EB%AC%B4%EC%B2%98%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
