@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1981-03-02 | 대통령령 제10239호, 1981. 3. 2. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/38cb2e0f9ab1b5eb6d8002dc86caa7d3fccd6d22/kr/%EC%A0%95%EB%B3%B4%EB%B0%8F%EB%B3%B4%EC%95%88%EC%97%85%EB%AC%B4%EA%B8%B0%ED%9A%8D%E3%86%8D%EC%A1%B0%EC%A0%95%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1990-01-03 | 대통령령 제12895호, 1990. 1. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f9376d0f53ab79a6bf5fe6e00937a508617c753c/kr/%EC%A0%95%EB%B3%B4%EB%B0%8F%EB%B3%B4%EC%95%88%EC%97%85%EB%AC%B4%EA%B8%B0%ED%9A%8D%E3%86%8D%EC%A1%B0%EC%A0%95%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
