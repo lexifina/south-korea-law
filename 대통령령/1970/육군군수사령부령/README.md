@@ -1,0 +1,7 @@
+# 육군군수사령부령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004402&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-12-31 | 대통령령 제5463호, 1970. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/515af6587433dac8bf123a18ef1cc1bd93bf7589/kr/%EC%9C%A1%EA%B5%B0%EA%B5%B0%EC%88%98%EC%82%AC%EB%A0%B9%EB%B6%80%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
