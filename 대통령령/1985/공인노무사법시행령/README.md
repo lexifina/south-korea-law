@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1985-07-25 | 대통령령 제11730호, 1985. 7. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/43a8cc50ca476c0940ffe36abb01bf081e8e3a55/kr/%EA%B3%B5%EC%9D%B8%EB%85%B8%EB%AC%B4%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1987-05-15 | 대통령령 제12157호, 1987. 5. 15. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/688183046e698066be4e14c743740575cd5d3746/kr/%EA%B3%B5%EC%9D%B8%EB%85%B8%EB%AC%B4%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
