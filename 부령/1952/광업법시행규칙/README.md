@@ -17,3 +17,4 @@
 | 1976-10-25 | 상공부령 제494호, 1976. 10. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/09f70d8777a149747d4c333563710e237ea3124f/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1977-12-13 | 상공부령 제530호, 1977. 12. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/66a4d5b1e1af319d645b0b2a526df9b7a2abb5da/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1978-01-01 | 동력자원부령 제1호, 1978. 3. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5c6a3727c06d2451d49a70b349ec9d66169bc964/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1978-07-10 | 동력자원부령 제7호, 1978. 7. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/981295845da709c1b9573e5f2d5f79a811ebacb4/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
