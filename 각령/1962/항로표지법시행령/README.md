@@ -1,0 +1,7 @@
+# 항로표지법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005526&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-01-06 | 각령 제357호, 1962. 1. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa0a87b2e88437f53d61818de9f39bffaa303488/kr/%ED%95%AD%EB%A1%9C%ED%91%9C%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
