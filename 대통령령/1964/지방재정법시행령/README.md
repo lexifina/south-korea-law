@@ -43,3 +43,4 @@
 | 2000-01-12 | 대통령령 제16694호, 2000. 1. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ce322745bc50ec5666883e685662c6ece44a6795/kr/%EC%A7%80%EB%B0%A9%EC%9E%AC%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2000-07-01 | 대통령령 제16891호, 2000. 7. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/27bb00f594dc18066b00b2c019ac0fb14e5ae34b/kr/%EC%A7%80%EB%B0%A9%EC%9E%AC%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2000-10-20 | 대통령령 제16983호, 2000. 10. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2a605ccf39661a2866c0e42df75a3a6ae389f770/kr/%EC%A7%80%EB%B0%A9%EC%9E%AC%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2001-01-29 | 대통령령 제17115호, 2001. 1. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d7b01b206d1b01226e9b03d669bf6c66939efdc/kr/%EC%A7%80%EB%B0%A9%EC%9E%AC%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
