@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1989-07-01 | 대통령령 제12723호, 1989. 6. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3d06e87d494e678b0a4584b3eab38dfb1e5e8fde/kr/%EC%9C%A1%EA%B5%B0%ED%95%AD%EA%B3%B5%EC%82%AC%EB%A0%B9%EB%B6%80%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1990-10-01 | 대통령령 제13126호, 1990. 9. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c00ec6688f7405c2aaa69583a02884ae6aaedd9c/kr/%EC%9C%A1%EA%B5%B0%ED%95%AD%EA%B3%B5%EC%82%AC%EB%A0%B9%EB%B6%80%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
