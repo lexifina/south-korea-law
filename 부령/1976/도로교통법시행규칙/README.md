@@ -12,3 +12,4 @@
 | 1980-10-01 | 내무부령 제331호, 1980. 9. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/df02da614a403859334491df1397030ef276e60f/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1981-05-06 | 내무부령 제347호, 1981. 5. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b7860b76bd2125eda912e73b88dd190b3566b279/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1982-06-21 | 내무부령 제376호, 1982. 6. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/11bbd2cdcba234126fe6a4944221f4629b30e092/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1982-10-11 | 내무부령 제383호, 1982. 10. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6ecc27300534fbb831bd962780bba8b86eeff94a/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
