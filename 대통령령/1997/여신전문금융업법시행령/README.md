@@ -1,0 +1,7 @@
+# 여신전문금융업법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004186&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-01-01 | 대통령령 제15569호, 1997. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ae758c6af29b4f32cecd6afe5c2e0175efe500d4/kr/%EC%97%AC%EC%8B%A0%EC%A0%84%EB%AC%B8%EA%B8%88%EC%9C%B5%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
