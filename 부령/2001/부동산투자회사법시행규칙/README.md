@@ -1,0 +1,7 @@
+# 부동산투자회사법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009246&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-09-03 | 건설교통부령 제294호, 2001. 9. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d970873f20620c70700a3ba621df8d1d6fbddd82/kr/%EB%B6%80%EB%8F%99%EC%82%B0%ED%88%AC%EC%9E%90%ED%9A%8C%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
