@@ -24,3 +24,4 @@
 | 1986-06-25 | 보건사회부령 제790호, 1986. 6. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/37bc8fc16a6f4992757d30986106fd951a890201/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1986-12-04 | 보건사회부령 제794호, 1986. 12. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6dde2429d8c26af6c144e5feb7f4d594f0090502/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1989-02-28 | 보건사회부령 제827호, 1989. 2. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/63b0d60de830e73e1ec1e6480ffebc247b22545c/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1990-01-09 | 보건사회부령 제840호, 1990. 1. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ff8e5edce319da6d6a3cb32ff21931487bc8f678/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
