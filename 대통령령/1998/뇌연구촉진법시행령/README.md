@@ -1,0 +1,7 @@
+# 뇌연구촉진법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003282&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-11-06 | 대통령령 제15924호, 1998. 11. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2eab01c0928a70e4064d17302594b1e9ca4df387/kr/%EB%87%8C%EC%97%B0%EA%B5%AC%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
