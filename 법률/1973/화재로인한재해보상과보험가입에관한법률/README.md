@@ -1,0 +1,7 @@
+# 화재로인한재해보상과보험가입에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000520&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1973-02-06 | 법률 제2482호, 1973. 2. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3c6ac39ee50cbb6dbb6a427015e1328e5b288a9c/kr/%ED%99%94%EC%9E%AC%EB%A1%9C%EC%9D%B8%ED%95%9C%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EA%B3%BC%EB%B3%B4%ED%97%98%EA%B0%80%EC%9E%85%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
