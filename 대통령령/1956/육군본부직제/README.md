@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1956-02-20 | 대통령령 제1129호, 1956. 2. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0c24cf994d0b1420117d5e461b3b2eea953a2f9d/kr/%EC%9C%A1%EA%B5%B0%EB%B3%B8%EB%B6%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1958-01-08 | 대통령령 제1427호, 1958. 1. 8. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ef626aa18780db9b471b2b6d6e526ba46fb447df/kr/%EC%9C%A1%EA%B5%B0%EB%B3%B8%EB%B6%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
