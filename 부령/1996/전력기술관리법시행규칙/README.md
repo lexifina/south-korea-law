@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1996-11-27 | 통상산업부령 제49호, 1996. 11. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1f88c4d0c6616e4a2ef2b1fe36238b3d92c24d08/kr/%EC%A0%84%EB%A0%A5%EA%B8%B0%EC%88%A0%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-07-16 | 산업자원부령 제80호, 1999. 7. 16. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/84d0b09a55a2611c90863eaf58315992f4bfa00f/kr/%EC%A0%84%EB%A0%A5%EA%B8%B0%EC%88%A0%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
