@@ -1,0 +1,7 @@
+# 대학설립ㆍ운영규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003349&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-07-26 | 대통령령 제15127호, 1996. 7. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/90116de9f0e74286e96c1d0f8e51531dae8b8366/kr/%EB%8C%80%ED%95%99%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
