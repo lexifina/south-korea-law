@@ -1,0 +1,7 @@
+# 철도산업발전기본법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009536&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2003-10-30 | 법률 제6955호, 2003. 7. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1c647337d529054e278ca25779984a2e991e101e/kr/%EC%B2%A0%EB%8F%84%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
