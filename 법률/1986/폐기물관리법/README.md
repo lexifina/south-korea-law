@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1987-04-01 | 법률 제3904호, 1986. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/555712e9b69cfdd63283f5c802a1a54d1300ffde/kr/%ED%8F%90%EA%B8%B0%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1990-01-03 | 법률 제4183호, 1989. 12. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fe6734555ed70512e44db180e096a9dbd5c5c77f/kr/%ED%8F%90%EA%B8%B0%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
