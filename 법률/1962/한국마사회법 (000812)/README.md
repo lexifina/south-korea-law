@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1962-01-20 | 법률 제1012호, 1962. 1. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0602eb619319f111e622c11ca0d1d1789e5ff082/kr/%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1963-12-17 | 법률 제1593호, 1963. 12. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e8f1d69fe704e7d28f40bc87d7951b5c3688f431/kr/%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
