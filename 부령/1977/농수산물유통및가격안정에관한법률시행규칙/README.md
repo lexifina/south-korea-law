@@ -1,0 +1,7 @@
+# 농수산물유통및가격안정에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006971&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1977-08-12 | 농수산부령 제695호, 1977. 8. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/453b0b3ab5e33cf4d5bf29174923f44f5a7db3e6/kr/%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EC%9C%A0%ED%86%B5%EB%B0%8F%EA%B0%80%EA%B2%A9%EC%95%88%EC%A0%95%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
