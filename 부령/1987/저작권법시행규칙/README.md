@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1987-07-01 | 문화공보부령 제94호, 1987. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c18647a631b0eb2fe8c0192a0026b33e4d4664b3/kr/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1990-03-29 | 문화부령 제2호, 1990. 3. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f0f7f08fb07036bf64571c97084109c14fd69d43/kr/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
