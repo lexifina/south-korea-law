@@ -1,0 +1,7 @@
+# 장사등에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003468&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-01-27 | 대통령령 제17109호, 2001. 1. 27. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6a80e7526b4eff4fe32851faf8b8c4a86e695b8c/kr/%EC%9E%A5%EC%82%AC%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
