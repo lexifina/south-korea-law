@@ -1,0 +1,7 @@
+# 건설폐기물의 재활용촉진에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009880&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-01-19 | 환경부령 제169호, 2005. 1. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ddf4859e9742c4a7dd50ebe35750d1eda798106a/kr/%EA%B1%B4%EC%84%A4%ED%8F%90%EA%B8%B0%EB%AC%BC%EC%9D%98%EC%9E%AC%ED%99%9C%EC%9A%A9%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
