@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1990-12-04 | 대통령령 제13175호, 1990. 12. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7783f84c7f2eed8d94e3b8c4e1998d3c599d2357/kr/%EB%86%8D%EC%96%B4%EC%97%85%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1993-03-06 | 대통령령 제13870호, 1993. 3. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e073934f0339438457d26443aa57c7d57f4d17e2/kr/%EB%86%8D%EC%96%B4%EC%97%85%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
