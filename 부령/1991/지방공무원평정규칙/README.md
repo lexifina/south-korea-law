@@ -1,0 +1,7 @@
+# 지방공무원평정규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008319&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-12-31 | 내무부령 제549호, 1991. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a5381f9be33106f9c630c59606da12c15c769a4/kr/%EC%A7%80%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%ED%8F%89%EC%A0%95%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
