@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-08-21 | 노동부령 제166호, 2000. 8. 21. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1125fe81d3742c8497832b868d28b36dba1afbf4/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A7%81%EC%97%85%EC%9E%AC%ED%99%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2002-09-13 | 노동부령 제184호, 2002. 9. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ed8339cb2d4857f5378e8811c4b52ac2189f986c/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A7%81%EC%97%85%EC%9E%AC%ED%99%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
