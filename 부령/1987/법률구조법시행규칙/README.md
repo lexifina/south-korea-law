@@ -1,0 +1,7 @@
+# 법률구조법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007215&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-07-06 | 법무부령 제301호, 1987. 7. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ce451149cc1f324e77402b00eae256d404c60e4b/kr/%EB%B2%95%EB%A5%A0%EA%B5%AC%EC%A1%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
