@@ -1,0 +1,7 @@
+# 국민감사청구ㆍ부패행위신고등처리에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009285&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2002-01-25 | 감사원규칙 제149호, 2002. 1. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0301b20bfd213f33e942d46f77d640c741f09af4/kr/%EA%B5%AD%EB%AF%BC%EA%B0%90%EC%82%AC%EC%B2%AD%EA%B5%AC%E3%86%8D%EB%B6%80%ED%8C%A8%ED%96%89%EC%9C%84%EC%8B%A0%EA%B3%A0%EB%93%B1%EC%B2%98%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
