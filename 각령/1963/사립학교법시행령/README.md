@@ -1,0 +1,7 @@
+# 사립학교법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003727&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-12-16 | 각령 제1741호, 1963. 12. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8d4a419ab747ac84162fef599c89bc37e066b808/kr/%EC%82%AC%EB%A6%BD%ED%95%99%EA%B5%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
