@@ -7,3 +7,4 @@
 | 1967-11-09 | 내무부령 제22호, 1967. 11. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4ededdb172851fd42baf47a1a81e3cb1636b265b/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-12-30 | 내무부령 제69호, 1969. 12. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8f9c8139dbc59e4e8e0b8179e1a8e0dcf087a06b/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1974-05-17 | 내무부령 제144호, 1974. 5. 17. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/77980af7145882276700118d67b6d28959774f41/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1979-03-07 | 내무부령 제287호, 1979. 3. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bac7d1ac869c1737858df190382bf7f9a49aee71/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
