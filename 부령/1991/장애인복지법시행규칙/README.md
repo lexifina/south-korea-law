@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1991-06-03 | 보건사회부령 제868호, 1991. 6. 3. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/44a013c1b5a249b82e41b57b0843c375be49fc10/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EB%B3%B5%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-02-23 | 보건복지부령 제96호, 1999. 2. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/528a228bc45669bd688de0227b42bc6ca5ddffd4/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EB%B3%B5%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2000-01-01 | 보건복지부령 제141호, 1999. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c7ee73ecee333eb72b09547cdeda26d4ec10b286/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EB%B3%B5%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
