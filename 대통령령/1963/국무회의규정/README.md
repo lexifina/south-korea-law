@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1963-12-31 | 대통령령 제1592호, 1963. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/20ef2fc1911b68bbe71cfb84675ab938799cdb3c/kr/%EA%B5%AD%EB%AC%B4%ED%9A%8C%EC%9D%98%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1969-11-26 | 대통령령 제4321호, 1969. 11. 26. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ae848239064dafeb03908b5ebe0645639febeec0/kr/%EA%B5%AD%EB%AC%B4%ED%9A%8C%EC%9D%98%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
