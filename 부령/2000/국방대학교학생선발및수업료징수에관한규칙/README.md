@@ -1,0 +1,7 @@
+# 국방대학교학생선발및수업료징수에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006726&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-01-10 | 국방부령 제507호, 2000. 1. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/39dcbb9f6189868788ee53d3924645d2afcb16d6/kr/%EA%B5%AD%EB%B0%A9%EB%8C%80%ED%95%99%EA%B5%90%ED%95%99%EC%83%9D%EC%84%A0%EB%B0%9C%EB%B0%8F%EC%88%98%EC%97%85%EB%A3%8C%EC%A7%95%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
