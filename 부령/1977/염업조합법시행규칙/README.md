@@ -1,0 +1,7 @@
+# 염업조합법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007725&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1977-06-04 | 상공부령 제512호, 1977. 6. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b595beabea5e794c140493079bc37615f806fc59/kr/%EC%97%BC%EC%97%85%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
