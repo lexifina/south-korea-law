@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1958-08-28 | 법률 제496호, 1958. 8. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0b4b01e562fce90558c63751d8fddddaba0df896/kr/%EA%B5%90%EC%9C%A1%EC%84%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1961-01-01 | 법률 제569호, 1960. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/efd77aa1aefc5f2b39737f40585b0c939ccae187/kr/%EA%B5%90%EC%9C%A1%EC%84%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
