@@ -32,3 +32,4 @@
 | 1978-02-10 | 재무부령 제1318호, 1978. 2. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f40fe693c559b5fc7adec9369a081ca02751baa8/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1978-04-24 | 재무부령 제1339호, 1978. 5. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f9cf6bcd3fbc74b0113968b6161d6757746e57d7/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1979-02-17 | 재무부령 제1383호, 1979. 2. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cff3f507dfdf54293ad208633de828dc06f6393c/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1979-05-21 | 재무부령 제1397호, 1979. 5. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/da80e642e5920a2aceca1303d03cc504a6dd5cbb/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
