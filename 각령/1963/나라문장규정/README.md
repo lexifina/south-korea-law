@@ -1,0 +1,7 @@
+# 나라문장규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003134&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-01-01 | 각령 제1671호, 1963. 12. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c59aa7d0a5a1ae927a43f1c2560fde06b3f8c401/kr/%EB%82%98%EB%9D%BC%EB%AC%B8%EC%9E%A5%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
