@@ -1,0 +1,7 @@
+# 액화석유가스의안전관리및사업법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004132&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-03-30 | 대통령령 제18343호, 2004. 3. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0eb170cb30e042796d132e077e00051070258867/kr/%EC%95%A1%ED%99%94%EC%84%9D%EC%9C%A0%EA%B0%80%EC%8A%A4%EC%9D%98%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B0%8F%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
