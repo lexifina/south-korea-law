@@ -1,0 +1,7 @@
+# 국민건강보험요양급여의기준에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006697&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-07-01 | 보건복지부령 제158호, 2000. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4e15d52b81e6c2c8932fa8ae317938fdb35523a3/kr/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EC%9A%94%EC%96%91%EA%B8%89%EC%97%AC%EC%9D%98%EA%B8%B0%EC%A4%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
