@@ -1,0 +1,7 @@
+# 학교용지확보 등에 관한 특례법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000894&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-03-24 | 법률 제7397호, 2005. 3. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b9a5fccf6be1d7cbbb89c743ab32fed2e5bf87d4/kr/%ED%95%99%EA%B5%90%EC%9A%A9%EC%A7%80%ED%99%95%EB%B3%B4%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%A1%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
