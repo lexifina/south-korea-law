@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1979-04-13 | 대법원규칙 제682호, 1979. 4. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ef9ec119f04fa6530f9ab55c48b0dc050f887f8/kr/%EB%B2%95%EC%9B%90%EA%B3%B5%EB%AC%B4%EC%9B%90%EA%B5%90%EC%9C%A1%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1981-09-01 | 대법원규칙 제779호, 1981. 8. 26. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2d67d34d86285fea1545b6b3f268b49fa249963b/kr/%EB%B2%95%EC%9B%90%EA%B3%B5%EB%AC%B4%EC%9B%90%EA%B5%90%EC%9C%A1%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
