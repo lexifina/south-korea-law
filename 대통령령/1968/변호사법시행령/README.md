@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1968-03-20 | 대통령령 제3400호, 1968. 3. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e0675ef92243276d4c6ede44781e2b2b2a609ef1/kr/%EB%B3%80%ED%98%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1970-04-15 | 대통령령 제4918호, 1970. 4. 15. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/57f0d06614c35406b2842d821f80bafce87ffb5f/kr/%EB%B3%80%ED%98%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
