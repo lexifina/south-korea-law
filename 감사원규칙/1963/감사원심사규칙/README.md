@@ -1,0 +1,7 @@
+# 감사원심사규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008776&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-04-23 | 감사원규칙 제7호, 1963. 4. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/effe2f3222a6f6577ef3e3879096bb7b106eef87/kr/%EA%B0%90%EC%82%AC%EC%9B%90%EC%8B%AC%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
