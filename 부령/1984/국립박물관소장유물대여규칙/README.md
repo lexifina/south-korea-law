@@ -1,0 +1,7 @@
+# 국립박물관소장유물대여규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006635&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1984-03-07 | 문화공보부령 제78호, 1984. 3. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1809f069d62ccff9f891c14837a05d9751e3b0be/kr/%EA%B5%AD%EB%A6%BD%EB%B0%95%EB%AC%BC%EA%B4%80%EC%86%8C%EC%9E%A5%EC%9C%A0%EB%AC%BC%EB%8C%80%EC%97%AC%EA%B7%9C%EC%B9%99/%EB%AC%B8%ED%99%94%EC%B2%B4%EC%9C%A1%EA%B4%80%EA%B4%91%EB%B6%80%EB%A0%B9.md) |
