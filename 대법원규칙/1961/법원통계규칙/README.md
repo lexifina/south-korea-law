@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1961-09-22 | 대법원규칙 제85호, 1961. 9. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/54caf4b9ca6072b44616e5efad455239b87def26/kr/%EB%B2%95%EC%9B%90%ED%86%B5%EA%B3%84%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
 | 1962-04-24 | 대법원규칙 제117호, 1962. 4. 24. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0ab95133d290dd1d8c73b25d2adf17d3c4accd1a/kr/%EB%B2%95%EC%9B%90%ED%86%B5%EA%B3%84%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1963-05-01 | 대법원규칙 제175호, 1963. 4. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9cc51af29c40350162c11307f0e9e139e0c982e2/kr/%EB%B2%95%EC%9B%90%ED%86%B5%EA%B3%84%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
