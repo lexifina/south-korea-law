@@ -1,0 +1,7 @@
+# 마약류중독자치료보호규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003463&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-07-06 | 대통령령 제13045호, 1990. 7. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b08b0d90dd64805923bf91f247e3007987ff8a4e/kr/%EB%A7%88%EC%95%BD%EB%A5%98%EC%A4%91%EB%8F%85%EC%9E%90%EC%B9%98%EB%A3%8C%EB%B3%B4%ED%98%B8%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
