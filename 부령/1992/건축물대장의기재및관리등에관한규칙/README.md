@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1992-06-01 | 건설부령 제507호, 1992. 6. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e224793772ff2d33694f8e000f4f0fbcaecb493/kr/%EA%B1%B4%EC%B6%95%EB%AC%BC%EB%8C%80%EC%9E%A5%EC%9D%98%EA%B8%B0%EC%9E%AC%EB%B0%8F%EA%B4%80%EB%A6%AC%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
+| 1996-01-18 | 건설교통부령 제46호, 1996. 1. 18. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a376ee7c5a7ee3658c5c3c13831b16eabab522c2/kr/%EA%B1%B4%EC%B6%95%EB%AC%BC%EB%8C%80%EC%9E%A5%EC%9D%98%EA%B8%B0%EC%9E%AC%EB%B0%8F%EA%B4%80%EB%A6%AC%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
