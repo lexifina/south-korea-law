@@ -1,0 +1,7 @@
+# 계산증명규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008782&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-01-01 | 감사원규칙 제11호, 1963. 12. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/12647cc8fbb282d96157043c18fd12a77dda65ba/kr/%EA%B3%84%EC%82%B0%EC%A6%9D%EB%AA%85%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
