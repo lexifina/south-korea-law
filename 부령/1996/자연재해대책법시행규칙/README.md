@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1996-07-01 | 내무부령 제684호, 1996. 7. 1. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b3b913e2f97a29603eabd94792e2b0a8a41de86/kr/%EC%9E%90%EC%97%B0%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-05-21 | 행정자치부령 제7호, 1998. 5. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/09e32e595e7a8aecd63595def2d371ec3405fb47/kr/%EC%9E%90%EC%97%B0%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
