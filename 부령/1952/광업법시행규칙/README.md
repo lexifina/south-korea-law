@@ -20,3 +20,4 @@
 | 1978-07-10 | 동력자원부령 제7호, 1978. 7. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/981295845da709c1b9573e5f2d5f79a811ebacb4/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1980-09-17 | 동력자원부령 제30호, 1980. 9. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/87b244ebb5bc5c8f1ad1ca7ab0d7f8ef913917c0/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1981-08-20 | 동력자원부령 제40호, 1981. 8. 20. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ea27d9631fd11bfdb425e9ed75c815f96c53c561/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1983-09-17 | 동력자원부령 제60호, 1983. 9. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4f87dab24483dc474bcc71cef58982ffc5dd3965/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
