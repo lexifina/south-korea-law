@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1994-06-02 | 법무부령 제385호, 1994. 6. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a3fcbdc9b22f40db8972e79e2a73f94094840d98/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EA%B4%80%EC%9D%B8%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
+| 1996-12-13 | 법무부령 제432호, 1996. 12. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d42583d60804b585aeb114d5aae7d47eeee74b84/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EA%B4%80%EC%9D%B8%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
