@@ -1,0 +1,7 @@
+# 국군지휘통신사령부령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002703&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-02-26 | 대통령령 제16123호, 1999. 2. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6d1e5e0100c2066fe947d25b1d68be58148ded76/kr/%EA%B5%AD%EA%B5%B0%EC%A7%80%ED%9C%98%ED%86%B5%EC%8B%A0%EC%82%AC%EB%A0%B9%EB%B6%80%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
