@@ -1,0 +1,7 @@
+# 지방세법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005077&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1949-11-01 | 대통령령 제297호, 1950. 3. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/17fd177fa4f7ca76532bb25d88a3d70f5266dfc5/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
