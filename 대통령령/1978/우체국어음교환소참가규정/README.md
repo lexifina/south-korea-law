@@ -1,0 +1,7 @@
+# 우체국어음교환소참가규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004293&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1978-08-10 | 대통령령 제9131호, 1978. 8. 10. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5b185c40bf18c8da32f91f20a961a4d787564a5c/kr/%EC%9A%B0%EC%B2%B4%EA%B5%AD%EC%96%B4%EC%9D%8C%EA%B5%90%ED%99%98%EC%86%8C%EC%B0%B8%EA%B0%80%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
