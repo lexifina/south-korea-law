@@ -22,3 +22,4 @@
 | 1988-12-30 | 국방부령 제398호, 1988. 12. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b389c55a0e962a655fd32521257be488904b93d3/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1990-05-29 | 국방부령 제414호, 1990. 5. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f2b985340eef55463bde91d34ae720cc7454e08/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1991-06-03 | 보건사회부령 제868호, 1991. 6. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5abc60ed9bc3dbd2507d2faa7d5ca0ffcad718ed/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1991-07-15 | 국방부령 제420호, 1991. 7. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/56572cafbb10acb2cad2a12a46996abaa1104ceb/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
