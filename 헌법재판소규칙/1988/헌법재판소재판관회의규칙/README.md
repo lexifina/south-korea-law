@@ -1,0 +1,7 @@
+# 헌법재판소재판관회의규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006100&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1988-09-24 | 헌법재판소규칙 제1호, 1988. 9. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f13b07cacc2006e9ab5fc31dd443d785cc66b0ed/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9E%AC%ED%8C%90%EA%B4%80%ED%9A%8C%EC%9D%98%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
