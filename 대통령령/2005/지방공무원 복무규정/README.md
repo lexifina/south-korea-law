@@ -1,0 +1,7 @@
+# 지방공무원 복무규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009916&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-03-18 | 대통령령 제18739호, 2005. 3. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/029335b1e8efce01ad51966025c1d2bcacf5441e/kr/%EC%A7%80%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B3%B5%EB%AC%B4%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
