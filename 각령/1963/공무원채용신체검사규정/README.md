@@ -1,0 +1,7 @@
+# 공무원채용신체검사규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002327&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-10-26 | 각령 제1616호, 1963. 10. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ded3557ed8689e031d28f1888520321db59b1c13/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%B1%84%EC%9A%A9%EC%8B%A0%EC%B2%B4%EA%B2%80%EC%82%AC%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
