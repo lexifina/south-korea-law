@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1971-02-19 | 법률 제2289호, 1971. 1. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0f1d38ba365701a341f065d2aa6449e95405557c/kr/%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EC%88%98%EC%B6%9C%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1990-07-14 | 법률 제4206호, 1990. 1. 13. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d29cd3d823b1838b5f1d3f68dd38804123ad10c6/kr/%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EC%88%98%EC%B6%9C%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
