@@ -15,3 +15,4 @@
 | 1988-12-06 | 재무부령 제1761호, 1988. 12. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2a82590fbcb3f6b8172ebd1e05aacad2290cda8e/kr/%EC%84%B8%EB%AC%B4%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1990-05-31 | 재무부령 제1826호, 1990. 5. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9baa512600844a25d573e3692a5e59252e9a6ee2/kr/%EC%84%B8%EB%AC%B4%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1994-03-25 | 재무부령 제1969호, 1994. 3. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c2ad5d459712e1eab4aa7db6c4581b8eee5ecb15/kr/%EC%84%B8%EB%AC%B4%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-02-02 | 총리령 제681호, 1998. 2. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/25e5c30fa65b36557a68651cf1a97c35d5017ec7/kr/%EC%84%B8%EB%AC%B4%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
