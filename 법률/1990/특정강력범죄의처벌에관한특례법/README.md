@@ -1,0 +1,7 @@
+# 특정강력범죄의처벌에관한특례법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001133&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-01-01 | 법률 제4295호, 1990. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e3e927b56ea5fc1e5eb558b07e615ca030e5bfde/kr/%ED%8A%B9%EC%A0%95%EA%B0%95%EB%A0%A5%EB%B2%94%EC%A3%84%EC%9D%98%EC%B2%98%EB%B2%8C%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%A1%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
