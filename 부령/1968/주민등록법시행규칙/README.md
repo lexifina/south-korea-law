@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1968-09-30 | 내무부령 제32호, 1968. 9. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c581ceaf1626efd13bd995f51612b1c76e64a299/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-01-01 | 내무부령 제35호, 1969. 1. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/75cd163ddebcdb98a490575f70dcea23e53462d1/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-07-01 | 내무부령 제41호, 1969. 7. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/28c43113d6cb00dd0704b21adf1ba6c6885bd1e3/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
