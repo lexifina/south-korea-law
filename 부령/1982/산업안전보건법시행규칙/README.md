@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1982-10-29 | 노동부령 제17호, 1982. 10. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/da916ebdd3eef4c15f8afe2c1d25714d02939947/kr/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1986-11-11 | 노동부령 제36호, 1986. 11. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2d8724d80019f8b635ea28c72a9ebbf35a747b16/kr/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
