@@ -11,3 +11,4 @@
 | 1980-03-05 | 법무부령 제216호, 1980. 3. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/498ff4af64fdc1c9a9511b5f337052f92c7a5760/kr/%EA%B5%AD%EA%B0%80%EB%B0%B0%EC%83%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1982-04-24 | 법무부령 제242호, 1982. 4. 24. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/00247cdfd613190f47a6aade373a941bb9540718/kr/%EA%B5%AD%EA%B0%80%EB%B0%B0%EC%83%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1988-11-29 | 법무부령 제314호, 1988. 11. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cae686cb1574656f3eb023e595e3550730f239a4/kr/%EA%B5%AD%EA%B0%80%EB%B0%B0%EC%83%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-03-01 | 법무부령 제453호, 1998. 2. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6c59c74f5f325cd33de0d329c359c12b4c0df2bf/kr/%EA%B5%AD%EA%B0%80%EB%B0%B0%EC%83%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
