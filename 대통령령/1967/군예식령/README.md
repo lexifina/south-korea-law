@@ -1,0 +1,7 @@
+# 군예식령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003002&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1967-01-19 | 대통령령 제2877호, 1967. 1. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d583f0517245e9fd7926af9036ff58e56d6eaea6/kr/%EA%B5%B0%EC%98%88%EC%8B%9D%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
