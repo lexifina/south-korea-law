@@ -1,0 +1,7 @@
+# 차관회의규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005170&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1961-08-26 | 각령 제111호, 1961. 8. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fccf8f37b7ff70cfad145a3ca9129204e30a85c2/kr/%EC%B0%A8%EA%B4%80%ED%9A%8C%EC%9D%98%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
