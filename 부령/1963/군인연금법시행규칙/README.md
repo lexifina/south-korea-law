@@ -11,3 +11,4 @@
 | 1974-04-15 | 국방부령 제252호, 1974. 4. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7da31f1863238f1c7e1079d8a263cc95f55eccb9/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1975-05-27 | 국방부령 제267호, 1975. 5. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fd3c36aa1d0bc7b31a0fca294d0560a0a54604e0/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1976-05-26 | 국방부령 제289호, 1976. 5. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b9181f0015c0d2c7d364fd557bcfb78147a852e/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1982-11-06 | 국방부령 제349호, 1982. 11. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ba3c829affd6a88b48252c6e36b333614a15d7b6/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
