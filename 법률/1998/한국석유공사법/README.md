@@ -1,0 +1,7 @@
+# 한국석유공사법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000303&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-01-01 | 법률 제5622호, 1998. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/82b12047fb52fc8f0e58371aaf73ed646a616ffa/kr/%ED%95%9C%EA%B5%AD%EC%84%9D%EC%9C%A0%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
