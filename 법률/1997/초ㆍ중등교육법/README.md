@@ -1,0 +1,7 @@
+# 초ㆍ중등교육법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000900&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-03-01 | 법률 제5438호, 1997. 12. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/02950d47fee438cde89432d7f0a96cdd288b9ce4/kr/%EC%B4%88%E3%86%8D%EC%A4%91%EB%93%B1%EA%B5%90%EC%9C%A1%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
