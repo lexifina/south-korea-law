@@ -1,0 +1,7 @@
+# 항만시설의기술기준에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008654&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-04-11 | 교통부령 제974호, 1992. 4. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fefd27bdf877fa4ded9794c9505eeb970f0f2721/kr/%ED%95%AD%EB%A7%8C%EC%8B%9C%EC%84%A4%EC%9D%98%EA%B8%B0%EC%88%A0%EA%B8%B0%EC%A4%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EB%A0%B9.md) |
