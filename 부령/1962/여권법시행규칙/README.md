@@ -8,3 +8,4 @@
 | 1963-10-01 | 외무부령 제37호, 1963. 10. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec37463e114800029c11a123fe4b8e8b8d1f4e5a/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1964-09-10 | 외무부령 제39호, 1964. 9. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2044c6747f0cb9b0366627a33228205a4f001451/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1967-05-16 | 외무부령 제50호, 1967. 5. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4010f5050926535d183a0c3c2864a0027afcaffb/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1967-06-01 | 외무부령 제51호, 1967. 6. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/abb14f955297832477e0377ee76a7d539520e608/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
