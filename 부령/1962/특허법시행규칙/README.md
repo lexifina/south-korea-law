@@ -1,0 +1,7 @@
+# 특허법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008561&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-10-19 | 상공부령 제99호, 1962. 10. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0600f0573ef6b75ee6f6e63d963954eb3dcd6d7f/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
