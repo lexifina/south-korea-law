@@ -1,0 +1,7 @@
+# 도선법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003414&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-03-10 | 각령 제528호, 1962. 3. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d37bcc43521663cb70040d8c387c8349e0a3635a/kr/%EB%8F%84%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
