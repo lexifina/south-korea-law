@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1984-06-21 | 동력자원부령 제65호, 1984. 6. 21. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/16fd992bfba7c1fb819c2c0d867ef7ac46fa6519/kr/%ED%95%B4%EC%99%B8%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1988-08-04 | 동력자원부령 제100호, 1988. 8. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9da1ea0428d48bcab480c2097542c0e4e808b04b/kr/%ED%95%B4%EC%99%B8%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-04-04 | 산업자원부령 제6호, 1998. 4. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/813024b4d85d217e78b36b13f63ad835db174862/kr/%ED%95%B4%EC%99%B8%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
