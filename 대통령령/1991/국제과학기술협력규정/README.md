@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1991-12-18 | 대통령령 제13521호, 1991. 12. 18. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ad76043c466fffb335248799be58dda477520d29/kr/%EA%B5%AD%EC%A0%9C%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%ED%98%91%EB%A0%A5%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1994-12-23 | 대통령령 제14438호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5a97ae5704b8e5bce44264b3cb598ca8343a5f7f/kr/%EA%B5%AD%EC%A0%9C%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%ED%98%91%EB%A0%A5%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
