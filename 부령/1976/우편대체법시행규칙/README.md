@@ -18,3 +18,4 @@
 | 1982-08-31 | 체신부령 제728호, 1982. 9. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/24f37cc2fc1bde7f37a30e1de477a843e2ae532e/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1985-09-12 | 체신부령 제769호, 1985. 9. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fb95bf0d755d36ecddcf989ed8ed9f01d0d8cfe/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1987-09-22 | 체신부령 제792호, 1987. 9. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/92c08e1db8f56cb8da864c5dbcac2efa6cb7d056/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1989-01-31 | 체신부령 제811호, 1989. 1. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f3a3b74b2f118e09e8299197ffee789090d44e4/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
