@@ -1,0 +1,7 @@
+# 혈액관리법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008732&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1971-11-22 | 보건사회부령 제384호, 1971. 11. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de5bacd0b7cfdf5eae613c7ffca113eed5da4bc6/kr/%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
