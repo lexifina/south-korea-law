@@ -1,0 +1,7 @@
+# 한국교직원공제회법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000885&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-01-20 | 법률 제7070호, 2004. 1. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fd3c0498327664a3978e8d42d281cca499b07ecf/kr/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%A7%81%EC%9B%90%EA%B3%B5%EC%A0%9C%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
