@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1989-03-25 | 교통부령 제901호, 1989. 3. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a872a7d77fff1ef09283ffa3e77a00a4fd94149/kr/%ED%95%B4%EC%82%AC%EC%95%88%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1991-07-01 | 교통부령 제949호, 1991. 4. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/32450b91855db3ad215b79fe272d54fd41257bd6/kr/%ED%95%B4%EC%82%AC%EC%95%88%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
