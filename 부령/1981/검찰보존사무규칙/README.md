@@ -1,0 +1,7 @@
+# 검찰보존사무규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006203&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-01-01 | 법무부령 제234호, 1981. 12. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aa9e2e10f5e6008e38e7dbb89cd2709320bafe21/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EB%B3%B4%EC%A1%B4%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
