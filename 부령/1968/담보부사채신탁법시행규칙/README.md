@@ -1,0 +1,7 @@
+# 담보부사채신탁법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007032&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1968-08-12 | 재무부령 제543호, 1968. 8. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0d84dce8c3e1cbc749fe4dc68aaa4a90fea79443/kr/%EB%8B%B4%EB%B3%B4%EB%B6%80%EC%82%AC%EC%B1%84%EC%8B%A0%ED%83%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
