@@ -1,0 +1,7 @@
+# 지방소도읍육성지원법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009217&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-07-09 | 대통령령 제17297호, 2001. 7. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/80e192b7c7fd12b25d77be0f2e4bdc7cb251bacd/kr/%EC%A7%80%EB%B0%A9%EC%86%8C%EB%8F%84%EC%9D%8D%EC%9C%A1%EC%84%B1%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
