@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1950-02-11 | 대통령령 제279호, 1950. 2. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2d5aadd3b3760171a403c809294a5a1927a1e425/kr/%EC%9E%AC%EC%99%B8%EA%B5%AD%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1951-05-16 | 대통령령 제487호, 1951. 4. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f81fbc933266be567716f0426875a6e04fde8e29/kr/%EC%9E%AC%EC%99%B8%EA%B5%AD%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
