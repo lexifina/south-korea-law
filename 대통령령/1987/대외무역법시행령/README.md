@@ -1,0 +1,7 @@
+# 대외무역법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003313&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-07-01 | 대통령령 제12191호, 1987. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5920cc25e6fbe8d7fd5568ce1559eaf82204aa2f/kr/%EB%8C%80%EC%99%B8%EB%AC%B4%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
