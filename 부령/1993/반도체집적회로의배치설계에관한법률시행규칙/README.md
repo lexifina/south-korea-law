@@ -1,0 +1,7 @@
+# 반도체집적회로의배치설계에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007188&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1993-09-13 | 상공자원부령 제14호, 1993. 9. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c01de595288e38356a30893c7e1b11d6484c3eeb/kr/%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A7%91%EC%A0%81%ED%9A%8C%EB%A1%9C%EC%9D%98%EB%B0%B0%EC%B9%98%EC%84%A4%EA%B3%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
