@@ -1,0 +1,7 @@
+# 국방ㆍ군사시설사업에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002853&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-02-13 | 대통령령 제13305호, 1991. 2. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/512b78c6ac97f664855761c80673cd1945c52618/kr/%EA%B5%AD%EB%B0%A9%E3%86%8D%EA%B5%B0%EC%82%AC%EC%8B%9C%EC%84%A4%EC%82%AC%EC%97%85%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
