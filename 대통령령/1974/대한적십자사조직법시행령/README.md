@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1974-07-20 | 대통령령 제7207호, 1974. 7. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c0ec1bfe279051a736dfb0d0979e1df3e99163db/kr/%EB%8C%80%ED%95%9C%EC%A0%81%EC%8B%AD%EC%9E%90%EC%82%AC%EC%A1%B0%EC%A7%81%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1988-03-29 | 대통령령 제12424호, 1988. 3. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ee8e218081fd0b5d0a68a40d2876d378f3c2cd08/kr/%EB%8C%80%ED%95%9C%EC%A0%81%EC%8B%AD%EC%9E%90%EC%82%AC%EC%A1%B0%EC%A7%81%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
