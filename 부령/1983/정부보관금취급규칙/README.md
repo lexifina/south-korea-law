@@ -1,0 +1,7 @@
+# 정부보관금취급규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008119&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-05-02 | 재무부령 제1569호, 1983. 5. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9fec815506f198b03bedab35bc9603eea9f2f524/kr/%EC%A0%95%EB%B6%80%EB%B3%B4%EA%B4%80%EA%B8%88%EC%B7%A8%EA%B8%89%EA%B7%9C%EC%B9%99/%EC%9E%AC%EC%A0%95%EA%B2%BD%EC%A0%9C%EB%B6%80%EB%A0%B9.md) |
