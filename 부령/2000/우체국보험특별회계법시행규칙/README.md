@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-04-04 | 정보통신부령 제91호, 2000. 4. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/11c229def1ed8b365aedce79807cfd3ee6af9c3c/kr/%EC%9A%B0%EC%B2%B4%EA%B5%AD%EB%B3%B4%ED%97%98%ED%8A%B9%EB%B3%84%ED%9A%8C%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2002-04-15 | 정보통신부령 제128호, 2002. 4. 15. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6249d2dd6b4461eb93e404a2558f03e3e8aa8c91/kr/%EC%9A%B0%EC%B2%B4%EA%B5%AD%EB%B3%B4%ED%97%98%ED%8A%B9%EB%B3%84%ED%9A%8C%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
