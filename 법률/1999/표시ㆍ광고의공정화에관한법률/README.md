@@ -1,0 +1,7 @@
+# 표시ㆍ광고의공정화에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002011&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-07-01 | 법률 제5814호, 1999. 2. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c32e6c14df4246038f40bfc970f3b8f179c0476f/kr/%ED%91%9C%EC%8B%9C%E3%86%8D%EA%B4%91%EA%B3%A0%EC%9D%98%EA%B3%B5%EC%A0%95%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
