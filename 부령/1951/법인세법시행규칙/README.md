@@ -70,3 +70,4 @@
 | 1995-03-30 | 총리령 제492호, 1995. 3. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2e69a85d1f95b14ba85dcb25330d1542a5ff30ec/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1995-11-28 | 총리령 제527호, 1995. 11. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9a76a943c69c86af7dc147877257749e628f3b4c/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1996-01-18 | 건설교통부령 제46호, 1996. 1. 18. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/73b7387ccdb61ebf77a297f116f27fe2432e5bd9/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1996-03-21 | 총리령 제557호, 1996. 3. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/67a8e835e1ca7eb8d32f2398ce264aa0920c65ee/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
