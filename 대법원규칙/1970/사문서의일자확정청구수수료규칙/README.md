@@ -1,0 +1,7 @@
+# 사문서의일자확정청구수수료규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005874&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-06-26 | 대법원규칙 제413호, 1970. 6. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d4713b8745635bcb5e6178b110b14788e7ce607/kr/%EC%82%AC%EB%AC%B8%EC%84%9C%EC%9D%98%EC%9D%BC%EC%9E%90%ED%99%95%EC%A0%95%EC%B2%AD%EA%B5%AC%EC%88%98%EC%88%98%EB%A3%8C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
