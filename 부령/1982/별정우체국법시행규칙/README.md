@@ -1,0 +1,7 @@
+# 별정우체국법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007239&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-07-03 | 체신부령 제723호, 1982. 7. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1d8492493016fd762c72bec4c4590919406b6480/kr/%EB%B3%84%EC%A0%95%EC%9A%B0%EC%B2%B4%EA%B5%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
