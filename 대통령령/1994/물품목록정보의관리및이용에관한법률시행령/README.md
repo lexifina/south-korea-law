@@ -1,0 +1,7 @@
+# 물품목록정보의관리및이용에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003519&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-12-23 | 대통령령 제14438호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e118caefffc8e1e2695c6bdf8463f676cf21538/kr/%EB%AC%BC%ED%92%88%EB%AA%A9%EB%A1%9D%EC%A0%95%EB%B3%B4%EC%9D%98%EA%B4%80%EB%A6%AC%EB%B0%8F%EC%9D%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
