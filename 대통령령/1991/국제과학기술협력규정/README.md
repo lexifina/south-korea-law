@@ -1,0 +1,7 @@
+# 국제과학기술협력규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002931&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-12-18 | 대통령령 제13521호, 1991. 12. 18. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ad76043c466fffb335248799be58dda477520d29/kr/%EA%B5%AD%EC%A0%9C%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%ED%98%91%EB%A0%A5%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
