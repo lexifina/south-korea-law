@@ -1,0 +1,7 @@
+# 사도장학금에관한규정시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007313&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-07-05 | 문교부령 제587호, 1990. 7. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8823d213a4c83c11cd9f4705c70abe4492fffcb0/kr/%EC%82%AC%EB%8F%84%EC%9E%A5%ED%95%99%EA%B8%88%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
