@@ -1,0 +1,7 @@
+# 중소기업기본법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004958&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-08-11 | 대통령령 제11200호, 1983. 8. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4f03a5ce8856d3a9600276f5d7d892a911bfdff1/kr/%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
