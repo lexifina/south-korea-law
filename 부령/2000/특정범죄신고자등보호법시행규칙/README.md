@@ -1,0 +1,7 @@
+# 특정범죄신고자등보호법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008553&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-06-01 | 법무부령 제494호, 2000. 5. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7cb40c768e31fb489c410b50d053d9b45c583c51/kr/%ED%8A%B9%EC%A0%95%EB%B2%94%EC%A3%84%EC%8B%A0%EA%B3%A0%EC%9E%90%EB%93%B1%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
