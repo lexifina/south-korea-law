@@ -1,0 +1,7 @@
+# 유아교육법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009872&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-02-24 | 교육인적자원부령 제854호, 2005. 2. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6390cdd8d8decae926f18d210d6a15be6290e68/kr/%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
