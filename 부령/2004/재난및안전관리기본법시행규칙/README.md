@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2004-06-12 | 행정자치부령 제233호, 2004. 6. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51aa60c7cf81b9136aaa3b4a2e34dc49eebe5f56/kr/%EC%9E%AC%EB%82%9C%EB%B0%8F%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2005-02-11 | 행정자치부령 제267호, 2005. 2. 11. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5c907544566711884ed06f4db59fe5db75d690b0/kr/%EC%9E%AC%EB%82%9C%EB%B0%8F%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
