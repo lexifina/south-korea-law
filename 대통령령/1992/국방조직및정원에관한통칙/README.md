@@ -1,0 +1,7 @@
+# 국방조직및정원에관한통칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002876&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-01-03 | 대통령령 제13567호, 1992. 1. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ca9ec91197fa928345c36b149a07fa236374e731/kr/%EA%B5%AD%EB%B0%A9%EC%A1%B0%EC%A7%81%EB%B0%8F%EC%A0%95%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%ED%86%B5%EC%B9%99/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
