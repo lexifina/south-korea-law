@@ -1,0 +1,7 @@
+# 국유재산법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002907&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1950-06-10 | 대통령령 제372호, 1950. 6. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6955b772ed89a60778c4580dabc5f4091709576e/kr/%EA%B5%AD%EC%9C%A0%EC%9E%AC%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
