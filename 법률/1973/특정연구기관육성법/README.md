@@ -1,0 +1,7 @@
+# 특정연구기관육성법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000752&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1973-12-31 | 법률 제2671호, 1973. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3a1368e6e486f018b344dfbf46a72c2b649bfc1b/kr/%ED%8A%B9%EC%A0%95%EC%97%B0%EA%B5%AC%EA%B8%B0%EA%B4%80%EC%9C%A1%EC%84%B1%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
