@@ -1,0 +1,7 @@
+# 교원지위향상을위한교섭ㆍ협의에관한규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002570&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-06-02 | 대통령령 제13658호, 1992. 6. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e3abd5408aa69ea3a7cf5370770babcbf7d4006/kr/%EA%B5%90%EC%9B%90%EC%A7%80%EC%9C%84%ED%96%A5%EC%83%81%EC%9D%84%EC%9C%84%ED%95%9C%EA%B5%90%EC%84%AD%E3%86%8D%ED%98%91%EC%9D%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
