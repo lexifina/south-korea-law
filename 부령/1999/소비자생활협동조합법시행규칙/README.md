@@ -1,0 +1,7 @@
+# 소비자생활협동조합법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007519&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-08-06 | 재정경제부령 제101호, 1999. 7. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/47d28d45a3cfb6ea88d3c5b85170adee53ef66cc/kr/%EC%86%8C%EB%B9%84%EC%9E%90%EC%83%9D%ED%99%9C%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
