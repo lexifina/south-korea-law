@@ -7,3 +7,4 @@
 | 1979-01-01 | 재무부령 제1379호, 1979. 1. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6dfc9ea03cc8732ff5712d9d3ff4289d54f4c90e/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1979-02-16 | 재무부령 제1386호, 1979. 2. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ccbe1688d10b71b7ef014927144631dc1ab54f24/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1979-03-20 | 재무부령 제1389호, 1979. 3. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/99403a93769458e6dd012e25d9cecafd715de5e3/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1979-04-28 | 재무부령 제1393호, 1979. 4. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f04edc088153318e3eb20399420f030572f31918/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
