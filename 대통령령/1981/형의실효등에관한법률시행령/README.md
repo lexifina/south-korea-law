@@ -1,0 +1,7 @@
+# 형의실효등에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005652&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-12-31 | 대통령령 제10694호, 1981. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c67d9b6dbc142ac929f540b6599bf1d882305094/kr/%ED%98%95%EC%9D%98%EC%8B%A4%ED%9A%A8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
