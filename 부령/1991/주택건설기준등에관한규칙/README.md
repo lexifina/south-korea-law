@@ -1,0 +1,7 @@
+# 주택건설기준등에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008240&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-04-12 | 건설부령 제479호, 1991. 4. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cf12ce741da19cfbde8cbe14e4a5be916fc5599d/kr/%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EA%B8%B0%EC%A4%80%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
