@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1987-11-07 | 중앙선거관리위원회규칙 제58호, 1987. 11. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6a8e8b5e7f22de0f4f6608d46fe740b378f201b/kr/%EC%84%A0%EA%B1%B0%EA%B4%80%EB%A6%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1988-01-01 | 중앙선거관리위원회규칙 제60호, 1987. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/40550c54483ea7ef7fe22eb085a139c4fb12c5c9/kr/%EC%84%A0%EA%B1%B0%EA%B4%80%EB%A6%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
