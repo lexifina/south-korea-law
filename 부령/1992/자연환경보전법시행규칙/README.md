@@ -1,0 +1,7 @@
+# 자연환경보전법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007951&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-09-01 | 총리령 제408호, 1992. 8. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/05b25f36ec8eab7d6e45c82aa46df3abd65ffe73/kr/%EC%9E%90%EC%97%B0%ED%99%98%EA%B2%BD%EB%B3%B4%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
