@@ -1,0 +1,7 @@
+# 화장품법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002015&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-07-01 | 법률 제6025호, 1999. 9. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/feb77fc22c1b3259bf9d7c1260147a9c8c8c2976/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
