@@ -1,0 +1,7 @@
+# 낙농진흥법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003136&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1967-07-27 | 대통령령 제3163호, 1967. 7. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/668aacafb455ced0050b3c0384ccd5bbd0e38294/kr/%EB%82%99%EB%86%8D%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
