@@ -1,0 +1,7 @@
+# 경찰공무원특수지근무수당지급규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009180&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-01-26 | 행정자치부령 제123호, 2001. 1. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5c50ccadc5c53c554a81a04694f8207f30071939/kr/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%ED%8A%B9%EC%88%98%EC%A7%80%EA%B7%BC%EB%AC%B4%EC%88%98%EB%8B%B9%EC%A7%80%EA%B8%89%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
