@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1996-02-26 | 국방부령 제467호, 1996. 2. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/034ff08bd5c83bd3ecf8a8dc2148ae2b37658734/kr/%EA%B5%B0%EC%9D%B8%EB%93%B1%EC%9D%98%ED%8A%B9%EC%88%98%EA%B7%BC%EB%AC%B4%EC%88%98%EB%8B%B9%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
+| 1997-03-03 | 국방부령 제475호, 1997. 3. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c6c84c588505e444c84a85b02c1622d333cfd884/kr/%EA%B5%B0%EC%9D%B8%EB%93%B1%EC%9D%98%ED%8A%B9%EC%88%98%EA%B7%BC%EB%AC%B4%EC%88%98%EB%8B%B9%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
