@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1954-01-18 | 대통령령 제858호, 1954. 1. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bb1418c34fc01b0a9479e2a53ea977fd9ea4ca9e/kr/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%80%ED%96%89%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1962-02-20 | 각령 제458호, 1962. 2. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/318af811f13e460888a8b6e8ea578790a01048e7/kr/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%80%ED%96%89%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
