@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1950-11-14 | 재무부령 제25호, 1950. 11. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e5ca985f33d797ce47af3bed6f68909f035ca40f/kr/%EA%B5%AD%EC%9C%A0%EC%9E%AC%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1963-02-23 | 재무부령 제322호, 1963. 2. 23. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/adda14a3f1cd5b7cc831ea2c3cbff4fb118dd874/kr/%EA%B5%AD%EC%9C%A0%EC%9E%AC%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
