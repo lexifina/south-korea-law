@@ -45,3 +45,4 @@
 | 1991-02-11 | 상공부령 제761호, 1991. 2. 11. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3e72c8b61b89216bdf06efb7952bb32d227e594a/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1992-01-01 | 내무부령 제550호, 1991. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/347d8baedb58cbf4a195653edfd1705b5852f432/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1993-09-10 | 내무부령 제592호, 1993. 9. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c492dcb12275a2b371b8f11691fb04419d862ab4/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1994-01-01 | 내무부령 제602호, 1993. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3a8bb148792ed049fbe75eb6c00b0053b5b478a8/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
