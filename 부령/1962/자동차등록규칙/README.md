@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1962-05-25 | 교통부령 제119호, 1962. 5. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7df62d83cfe456b12658ea56b4dad3e0ba337807/kr/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
 | 1967-04-08 | 교통부령 제238호, 1967. 4. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a034b4aed60e60edd1d17058f53138c110c7e9e1/kr/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
+| 1969-07-09 | 교통부령 제332호, 1969. 7. 9. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ce2dd7622c698c38fb77ef4cb71ebcae7c241bf1/kr/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
