@@ -1,0 +1,7 @@
+# 자유무역지역의지정및운영에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004049&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-06-23 | 대통령령 제18437호, 2004. 6. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a3d127445649e28b3c533741263490554742365/kr/%EC%9E%90%EC%9C%A0%EB%AC%B4%EC%97%AD%EC%A7%80%EC%97%AD%EC%9D%98%EC%A7%80%EC%A0%95%EB%B0%8F%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
