@@ -1,0 +1,7 @@
+# 국회청원심사규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006025&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1984-07-12 | 국회규칙 제29호, 1984. 7. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/47c5dbd4616ef5846cc0e0174bd3b1f748a0b1d2/kr/%EA%B5%AD%ED%9A%8C%EC%B2%AD%EC%9B%90%EC%8B%AC%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
