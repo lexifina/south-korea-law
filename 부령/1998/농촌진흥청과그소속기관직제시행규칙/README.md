@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-02-28 | 농림부령 제1281호, 1998. 2. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cc1cc74d1c155393f9c2ac223978025513fbb760/kr/%EB%86%8D%EC%B4%8C%EC%A7%84%ED%9D%A5%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-08-01 | 농림부령 제1290호, 1998. 8. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/302107416f341019e7853d02214f885913fc242d/kr/%EB%86%8D%EC%B4%8C%EC%A7%84%ED%9D%A5%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
