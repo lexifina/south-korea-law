@@ -11,3 +11,4 @@
 | 1972-01-10 | 건설부령 제115호, 1972. 1. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e81e684cd4abd95c6fa2d23807898bc4c18406f1/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1973-09-22 | 건설부령 제134호, 1973. 9. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6a205cb61580c7cba3eb624c4ad1ab6965449901/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1974-08-17 | 건설부령 제146호, 1974. 8. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2f0e4babfaea4b19523f0b3f2b7555f10bb76570/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1975-09-23 | 건설부령 제160호, 1975. 9. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/db4e0cf9b0604e8dd7f1f50e333ff9df95f892f9/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
