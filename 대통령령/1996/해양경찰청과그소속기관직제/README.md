@@ -1,0 +1,7 @@
+# 해양경찰청과그소속기관직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005577&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-08-08 | 대통령령 제15136호, 1996. 8. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2d7b56e7c3a831825dabb0aedf518ba7018bb7da/kr/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
