@@ -1,0 +1,7 @@
+# 한국교육방송공사법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002046&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-03-13 | 법률 제6136호, 2000. 1. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6bf634deeac4cce3acf50a8ecd0a8e6d5b65283/kr/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%EB%B0%A9%EC%86%A1%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
