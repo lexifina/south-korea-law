@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1963-10-01 | 대법원규칙 제206호, 1963. 9. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/689634e9e58557acdc55269510be529954301941/kr/%EC%A1%B0%EC%A0%95%EC%9C%84%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
 | 1963-12-01 | 대법원규칙 제218호, 1963. 11. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/67cc04d01898080953c4053e78a3b558a8ae4e5f/kr/%EC%A1%B0%EC%A0%95%EC%9C%84%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1964-10-26 | 대법원규칙 제243호, 1964. 10. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dfa073fbbe8a0072eaef4c159e5878d658ede0c3/kr/%EC%A1%B0%EC%A0%95%EC%9C%84%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
