@@ -1,0 +1,7 @@
+# 한국철도공사법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009843&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-01-01 | 대통령령 제18580호, 2004. 11. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/63f8b0b507c3e0894745028df24abff42d6017bb/kr/%ED%95%9C%EA%B5%AD%EC%B2%A0%EB%8F%84%EA%B3%B5%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
