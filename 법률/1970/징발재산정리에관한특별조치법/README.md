@@ -1,0 +1,7 @@
+# 징발재산정리에관한특별조치법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000917&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-01-01 | 법률 제2172호, 1970. 1. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2a6a69722147551b79fb75e11dc2e1b398725f11/kr/%EC%A7%95%EB%B0%9C%EC%9E%AC%EC%82%B0%EC%A0%95%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%B9%98%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
