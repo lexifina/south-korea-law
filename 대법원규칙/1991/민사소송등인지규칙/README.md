@@ -1,0 +1,7 @@
+# 민사소송등인지규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005771&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-01-01 | 대법원규칙 제1179호, 1991. 11. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d9532e8baa7a9358b93b6ca4e503343d1a00c879/kr/%EB%AF%BC%EC%82%AC%EC%86%8C%EC%86%A1%EB%93%B1%EC%9D%B8%EC%A7%80%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
