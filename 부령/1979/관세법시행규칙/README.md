@@ -74,3 +74,4 @@
 | 1998-07-22 | 재정경제부령 제32호, 1998. 7. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/302dfe975d752fa94e17a746fcb2b550481063fe/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-03-15 | 재정경제부령 제68호, 1999. 3. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5c0deb59eaadbed305e4141eda8a12cbf0b9f166/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-03-30 | 산업자원부령 제40호, 1999. 3. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa3e65005955e8ed714359044ff3ace077af96c9/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-06-30 | 재정경제부령 제98호, 1999. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7c924ee35f2810d46bca8431fe0945a40ab41f9e/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
