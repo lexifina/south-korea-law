@@ -1,0 +1,7 @@
+# 공인노무사법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002366&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1985-07-25 | 대통령령 제11730호, 1985. 7. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/43a8cc50ca476c0940ffe36abb01bf081e8e3a55/kr/%EA%B3%B5%EC%9D%B8%EB%85%B8%EB%AC%B4%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
