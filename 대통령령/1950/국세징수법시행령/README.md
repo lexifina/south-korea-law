@@ -10,3 +10,4 @@
 | 1957-03-18 | 대통령령 제1261호, 1957. 3. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cbd4a141e8bbce9daeedd6f5bbbf82f8ae6caab3/kr/%EA%B5%AD%EC%84%B8%EC%A7%95%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1960-01-01 | 대통령령 제1551호, 1960. 1. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ed89105a8a5c046fcde6096811f02ddd51c23955/kr/%EA%B5%AD%EC%84%B8%EC%A7%95%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1962-01-01 | 각령 제328호, 1961. 12. 30. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2caa68f4d1464ed35e60b79df4c49de88f88d95a/kr/%EA%B5%AD%EC%84%B8%EC%A7%95%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1963-01-01 | 각령 제1116호, 1962. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a3246aa6d7b44bf610037addc3c86fbd1f0b947e/kr/%EA%B5%AD%EC%84%B8%EC%A7%95%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
