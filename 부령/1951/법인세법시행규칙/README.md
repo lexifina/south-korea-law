@@ -78,3 +78,4 @@
 | 1998-08-22 | 재정경제부령 제41호, 1998. 8. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/60400d44928b0d476d15e91024b579898d05207a/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-05-24 | 재정경제부령 제86호, 1999. 5. 24. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/52f2d9442955b3c263000cebef96a86ceea2246e/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2000-03-09 | 재정경제부령 제127호, 2000. 3. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/33ec0365d598e3aa3c22c501aa5115464540b06c/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2000-12-30 | 재정경제부령 제173호, 2000. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a63cc5ba239206969f5c466fd145b05146c7135c/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
