@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1965-07-01 | 대통령령 제2169호, 1965. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bfc4eab499853dac7499f0d3075bba57802d2cae/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1965-10-13 | 대통령령 제2256호, 1965. 10. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b4974f1b6f603983298cd085e042dcb2616d4d68/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
