@@ -1,0 +1,7 @@
+# 교원자격검정령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002569&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-02-26 | 대통령령 제1649호, 1964. 2. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cc169c4a00e1e2ad72f0636e601cbbebd47eaf2d/kr/%EA%B5%90%EC%9B%90%EC%9E%90%EA%B2%A9%EA%B2%80%EC%A0%95%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
