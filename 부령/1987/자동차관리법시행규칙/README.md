@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1987-08-01 | 교통부령 제861호, 1987. 8. 1. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3875d7ee54f4c55a91798b58a9309fbb3e17fa39/kr/%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1987-09-28 | 교통부령 제866호, 1987. 9. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/36c91ddfc11086b9c0c3b5f81914e7af9cc0cb50/kr/%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
