@@ -1,0 +1,7 @@
+# 공중위생관리법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006358&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-03-16 | 보건복지부령 제147호, 2000. 3. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/14cf47f3c69abe780f3ecbb7bf1579c8ec8293e0/kr/%EA%B3%B5%EC%A4%91%EC%9C%84%EC%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
