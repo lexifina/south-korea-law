@@ -1,0 +1,7 @@
+# 국회기록물관리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009567&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-11-13 | 국회규칙 제115호, 2001. 11. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/48fcf98c7f656430879d1d89fcc4f01c8652a5d7/kr/%EA%B5%AD%ED%9A%8C%EA%B8%B0%EB%A1%9D%EB%AC%BC%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
