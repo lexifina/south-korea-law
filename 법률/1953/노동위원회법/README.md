@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1953-03-08 | 법률 제281호, 1953. 3. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3c00a15522cb808dd1f834568fe0b2620ecff6b8/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1963-04-17 | 법률 제1328호, 1963. 4. 17. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0ff96f159c5f1b3e7958b7bdafc1dfb3863f1800/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
