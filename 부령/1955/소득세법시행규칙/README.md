@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1955-03-01 | 재무부령 제109호, 1955. 3. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/76682ef6f6c23b6a867e23a2b20d496737209dfa/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1962-01-01 | 재무부령 제223호, 1961. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4241fe5a4f7c9a4db5f192c2a646663bd45d41c7/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1963-01-01 | 재무부령 제314호, 1962. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/36fddae937185b6efcfeebb7db31d04a22f4ee02/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
