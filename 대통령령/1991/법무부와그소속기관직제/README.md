@@ -1,0 +1,7 @@
+# 법무부와그소속기관직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003602&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-02-01 | 대통령령 제13279호, 1991. 2. 1. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d4be69990208408c7debd917d52ab89e87a7b263/kr/%EB%B2%95%EB%AC%B4%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
