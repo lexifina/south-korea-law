@@ -1,0 +1,7 @@
+# 농촌진흥법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007020&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-03-20 | 농림부령 제1226호, 1996. 3. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f9fb39d4457d0911f2dccffb3dc72afdba31d5dc/kr/%EB%86%8D%EC%B4%8C%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
