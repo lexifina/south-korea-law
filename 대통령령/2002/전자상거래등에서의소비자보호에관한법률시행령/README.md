@@ -1,0 +1,7 @@
+# 전자상거래등에서의소비자보호에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009338&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2002-07-24 | 대통령령 제17684호, 2002. 7. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e50d0dec59ba623f1b3524bf61b2130cbfdbcd24/kr/%EC%A0%84%EC%9E%90%EC%83%81%EA%B1%B0%EB%9E%98%EB%93%B1%EC%97%90%EC%84%9C%EC%9D%98%EC%86%8C%EB%B9%84%EC%9E%90%EB%B3%B4%ED%98%B8%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
