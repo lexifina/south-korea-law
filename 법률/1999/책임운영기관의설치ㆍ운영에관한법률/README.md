@@ -1,0 +1,7 @@
+# 책임운영기관의설치ㆍ운영에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002006&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-05-24 | 법률 제5982호, 1999. 5. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bb3fbf7189c8ad930b24516b8070b40f3dd154b1/kr/%EC%B1%85%EC%9E%84%EC%9A%B4%EC%98%81%EA%B8%B0%EA%B4%80%EC%9D%98%EC%84%A4%EC%B9%98%E3%86%8D%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
