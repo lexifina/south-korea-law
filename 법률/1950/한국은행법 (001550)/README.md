@@ -7,3 +7,4 @@
 | 1950-05-26 | 법률 제138호, 1950. 5. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e054d08af4ca002548dc8f5454a897219763b9b8/kr/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1962-05-24 | 법률 제1074호, 1962. 5. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f966abbe4c483799f04ae385ad9b0db8d258956c/kr/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1963-12-17 | 법률 제1556호, 1963. 12. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8acaef934f93213f9d2cec04ee4ff80512eb4032/kr/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1968-07-25 | 법률 제2042호, 1968. 7. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e10ce8d2053332c2efadb1bf34bed5ea39a2a1cb/kr/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
