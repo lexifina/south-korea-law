@@ -1,0 +1,7 @@
+# 해양과학조사법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000749&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-07-06 | 법률 제4941호, 1995. 1. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/84538fb5dbaa05281c6cf0b7a0c0bf625d951a62/kr/%ED%95%B4%EC%96%91%EA%B3%BC%ED%95%99%EC%A1%B0%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
