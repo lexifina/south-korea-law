@@ -1,0 +1,7 @@
+# 노인복지법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003174&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-02-17 | 대통령령 제10731호, 1982. 2. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/18dda2f66f995d83594e032e3659cfe3296c45e4/kr/%EB%85%B8%EC%9D%B8%EB%B3%B5%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
