@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1964-05-27 | 대통령령 제1819호, 1964. 5. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7440b46dc39f6bd179b863f8963a9e70fbf34515/kr/%EA%B8%B0%EC%88%A0%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1968-01-04 | 대통령령 제3343호, 1968. 1. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8c7d869cf588b1195fa9dbe4878eb67310acbea6/kr/%EA%B8%B0%EC%88%A0%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
