@@ -1,0 +1,7 @@
+# 연안관리법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004190&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-08-09 | 대통령령 제16483호, 1999. 7. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/21a6e00464c96391a59cb1ba52de43948c49b81f/kr/%EC%97%B0%EC%95%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
