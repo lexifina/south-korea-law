@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-01-17 | 총리령 제487호, 1995. 1. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7bd86cd4e6fd2830691d71bf2cb761278501296d/kr/%EB%8F%85%EB%A6%BD%EC%9C%A0%EA%B3%B5%EC%9E%90%EC%98%88%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1997-10-06 | 총리령 제656호, 1997. 10. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/19207c8acada9f55185ac54909eb521d26d69c4c/kr/%EB%8F%85%EB%A6%BD%EC%9C%A0%EA%B3%B5%EC%9E%90%EC%98%88%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
