@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1968-01-01 | 보건사회부령 제207호, 1967. 12. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ed9817308f9efe00f1f8dab275733b4000f443c8/kr/%EA%B2%B0%ED%95%B5%EC%98%88%EB%B0%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-05-28 | 보건사회부령 제255호, 1969. 5. 28. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8958ab266dd02557f8064abf306a8dd75b5cae33/kr/%EA%B2%B0%ED%95%B5%EC%98%88%EB%B0%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
