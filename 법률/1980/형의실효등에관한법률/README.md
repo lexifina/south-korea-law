@@ -1,0 +1,7 @@
+# 형의실효등에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001129&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1980-12-18 | 법률 제3281호, 1980. 12. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0689193738ba9761636742465b465e0bd9bf9f06/kr/%ED%98%95%EC%9D%98%EC%8B%A4%ED%9A%A8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
