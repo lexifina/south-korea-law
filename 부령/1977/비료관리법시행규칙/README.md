@@ -8,3 +8,4 @@
 | 1978-01-17 | 농수산부령 제706호, 1978. 1. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7783e5f5e3b90afec954846cfb40d50dd050570c/kr/%EB%B9%84%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1978-08-21 | 농수산부령 제736호, 1978. 8. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1cc15ddda69b5ccd7150f444cfabec84f9a1bfa0/kr/%EB%B9%84%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1981-02-28 | 농수산부령 제817호, 1981. 2. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8289fb887656df83bbf5cd04b329753dda126493/kr/%EB%B9%84%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1981-08-20 | 농수산부령 제836호, 1981. 8. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7a4dbf0b87e01047c0f1eb16c31750450473fb20/kr/%EB%B9%84%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
