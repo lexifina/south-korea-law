@@ -54,3 +54,4 @@
 | 1997-02-20 | 내무부령 제705호, 1997. 2. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6d23977c895c012e42e214596c5dc85944a7704/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-10-04 | 내무부령 제717호, 1997. 10. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/678b125df9e668e2991ded345356a908af6a3f13/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-12-31 | 내무부령 제728호, 1997. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c6a63372d2e644b0ff1535d5ac0a659fa277c024/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-02-23 | 내무부령 제731호, 1998. 2. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d9ec9c59edc0aee177e11cbede110c272c5ccc55/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
