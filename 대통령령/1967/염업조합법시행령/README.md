@@ -1,0 +1,7 @@
+# 염업조합법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004203&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1967-07-15 | 대통령령 제3149호, 1967. 7. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dc676e330f3c5dd518815df220bd97fac4eb61e8/kr/%EC%97%BC%EC%97%85%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
