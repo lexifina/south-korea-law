@@ -12,3 +12,4 @@
 | 1962-05-07 | 내무부령 제77호, 1962. 5. 7. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fb2d11edc5f23b24f2f789b553d303e0ff9d8358/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1963-03-25 | 내무부령 제88호, 1963. 2. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ab9df1640d7a44cf9bfbb9da734cb79ce5f7f5a0/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1964-04-02 | 내무부령 제96호, 1964. 3. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/611b2c909167cb4955f3d8b55e3f3de3d4d75f0c/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1966-11-24 | 내무부령 제15호, 1966. 11. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/25e68094bd6acdf56e78bca7383704b2e5f9b34b/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
