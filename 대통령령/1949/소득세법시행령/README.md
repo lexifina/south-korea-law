@@ -14,3 +14,4 @@
 | 1959-01-01 | 대통령령 제1439호, 1959. 2. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/802826fbe55108a2b050a1243a336098c72680d1/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1961-01-01 | 국무원령 제164호, 1960. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/450e6e61a521533d245a45a991328eff7ae14a8a/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1961-08-24 | 각령 제124호, 1961. 9. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/800fed08352f8df5f27d7b410562577d5744fabf/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1962-01-01 | 각령 제320호, 1961. 12. 30. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d190d9a484f02c9f434a4db9f35b73f7614f62bc/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
