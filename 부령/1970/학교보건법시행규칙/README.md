@@ -1,0 +1,7 @@
+# 학교보건법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008589&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-09-14 | 문교부령 제268호, 1970. 9. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/228f351661c19948690c057249678e1c4e6ff8ad/kr/%ED%95%99%EA%B5%90%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
