@@ -1,0 +1,7 @@
+# 지방교부세법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005057&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-01-01 | 각령 제342호, 1961. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/193fa819e4724c9820d6728dd52daa9775ed09c3/kr/%EC%A7%80%EB%B0%A9%EA%B5%90%EB%B6%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
