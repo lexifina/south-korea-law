@@ -1,0 +1,7 @@
+# 지역보건법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005128&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-07-13 | 대통령령 제15119호, 1996. 7. 13. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9ac18f680dbf480976dd68c0b7549ad9b0792e6f/kr/%EC%A7%80%EC%97%AD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
