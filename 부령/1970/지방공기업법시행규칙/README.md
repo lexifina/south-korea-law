@@ -1,0 +1,7 @@
+# 지방공기업법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008314&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-06-26 | 내무부령 제82호, 1970. 6. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b1c6b2db49664c7a778e2c688f2cc2815523c612/kr/%EC%A7%80%EB%B0%A9%EA%B3%B5%EA%B8%B0%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
