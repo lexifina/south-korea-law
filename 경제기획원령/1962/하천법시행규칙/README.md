@@ -16,3 +16,4 @@
 | 1988-08-01 | 건설부령 제439호, 1988. 8. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a37fde8c7041bfbc9fb62be5e4db988291ef9cae/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1989-09-22 | 건설부령 제453호, 1989. 9. 22. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f9f1cd9ffd90a2d5dc024d163a774fc6d54cc46/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1991-12-03 | 건설부령 제496호, 1991. 12. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f4191d7e5a6e05e4913f8846e56e8ddce4119aa/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1993-05-26 | 총리령 제420호, 1993. 5. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8e53ca07887c8c5b57ad26f43553d488566d5f93/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
