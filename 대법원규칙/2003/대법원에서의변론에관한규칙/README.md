@@ -1,0 +1,7 @@
+# 대법원에서의변론에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009563&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2003-10-24 | 대법원규칙 제1849호, 2003. 10. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0ccb3ed79bec66e3f3804bb83e88d93063222672/kr/%EB%8C%80%EB%B2%95%EC%9B%90%EC%97%90%EC%84%9C%EC%9D%98%EB%B3%80%EB%A1%A0%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
