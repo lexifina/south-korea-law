@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2001-06-25 | 대법원규칙 제1710호, 2001. 6. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b3edd9dc17d2807b5248d5363f2a4c268be554bd/kr/%EB%AA%A8%EB%B2%94%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%88%98%EB%8B%B9%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2002-12-26 | 대법원규칙 제1804호, 2002. 12. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/67116479ca32cd279245b3ea8eaf4b32433d62c7/kr/%EB%AA%A8%EB%B2%94%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%88%98%EB%8B%B9%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
