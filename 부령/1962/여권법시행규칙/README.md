@@ -25,3 +25,4 @@
 | 1983-06-14 | 외무부령 제115호, 1983. 6. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2adf65860082dd878170f788830e51595414f23a/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1984-01-05 | 문교부령 제522호, 1984. 1. 5. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b29eb4f15d59c98384625780ba2657240b6cbef1/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1986-01-01 | 외무부령 제125호, 1985. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e17498fefc63a0b48caf0d28f72de545f937c618/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1987-09-16 | 외무부령 제132호, 1987. 9. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/84a0260493e38cf0dad4420de12e7eb01653512d/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
