@@ -1,0 +1,7 @@
+# 암관리법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009646&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-03-05 | 대통령령 제18304호, 2004. 3. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d667270117fb0aa2c68f95b27d78b1632e8b1ba3/kr/%EC%95%94%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
