@@ -1,0 +1,7 @@
+# 교통사고처리특례법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002616&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-06-30 | 대통령령 제10864호, 1982. 7. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/27f555e0311ee95ea24fe19bf378e80b2d663d8a/kr/%EA%B5%90%ED%86%B5%EC%82%AC%EA%B3%A0%EC%B2%98%EB%A6%AC%ED%8A%B9%EB%A1%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
