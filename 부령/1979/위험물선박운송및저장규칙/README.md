@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1979-07-01 | 교통부령 제619호, 1979. 4. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4d7e779cedab7935e51d583ec715ebb413c5d6de/kr/%EC%9C%84%ED%97%98%EB%AC%BC%EC%84%A0%EB%B0%95%EC%9A%B4%EC%86%A1%EB%B0%8F%EC%A0%80%EC%9E%A5%EA%B7%9C%EC%B9%99/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EB%A0%B9.md) |
+| 1987-08-01 | 교통부령 제861호, 1987. 8. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/78c4b7813845cb38f4a1989c61303d90ada7c374/kr/%EC%9C%84%ED%97%98%EB%AC%BC%EC%84%A0%EB%B0%95%EC%9A%B4%EC%86%A1%EB%B0%8F%EC%A0%80%EC%9E%A5%EA%B7%9C%EC%B9%99/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EB%A0%B9.md) |
