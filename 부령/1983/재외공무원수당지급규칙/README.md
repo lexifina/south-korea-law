@@ -1,0 +1,7 @@
+# 재외공무원수당지급규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008005&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-07-14 | 외무부령 제116호, 1983. 7. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1bc616696794c2e0c14fc31e2e0755a9c28988fe/kr/%EC%9E%AC%EC%99%B8%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%88%98%EB%8B%B9%EC%A7%80%EA%B8%89%EA%B7%9C%EC%B9%99/%EC%99%B8%EA%B5%90%EB%B6%80%EB%A0%B9.md) |
