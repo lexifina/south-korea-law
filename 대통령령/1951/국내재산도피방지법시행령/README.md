@@ -1,0 +1,7 @@
+# 국내재산도피방지법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002711&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1951-07-19 | 대통령령 제518호, 1951. 7. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4b2302392a93809ad5d1f80a58b68c3f3ca57e44/kr/%EA%B5%AD%EB%82%B4%EC%9E%AC%EC%82%B0%EB%8F%84%ED%94%BC%EB%B0%A9%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
