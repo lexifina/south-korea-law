@@ -1,0 +1,7 @@
+# 항공기등록규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008638&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-08-02 | 교통부령 제128호, 1962. 8. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2f8f65a0f23ce46a9655125d35e8b4dba2923d51/kr/%ED%95%AD%EA%B3%B5%EA%B8%B0%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
