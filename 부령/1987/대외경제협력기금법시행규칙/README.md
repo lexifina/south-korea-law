@@ -1,0 +1,7 @@
+# 대외경제협력기금법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007043&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-06-25 | 재무부령 제1715호, 1987. 6. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/50ef8fd0f78affc79948f76ea98abf4d9f77829b/kr/%EB%8C%80%EC%99%B8%EA%B2%BD%EC%A0%9C%ED%98%91%EB%A0%A5%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
