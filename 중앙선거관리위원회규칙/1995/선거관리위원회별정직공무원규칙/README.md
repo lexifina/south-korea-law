@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-02-04 | 중앙선거관리위원회규칙 제118호, 1995. 2. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/43e94dfc6c86479a6dc1d58a7915b473d297ab14/kr/%EC%84%A0%EA%B1%B0%EA%B4%80%EB%A6%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B3%84%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%EA%B7%9C%EC%B9%99/%EC%A4%91%EC%95%99%EC%84%A0%EA%B1%B0%EA%B4%80%EB%A6%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
+| 1995-08-29 | 중앙선거관리위원회규칙 제127호, 1995. 8. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dfb45625fafc25fbae21d341c7b1b286cbe725cb/kr/%EC%84%A0%EA%B1%B0%EA%B4%80%EB%A6%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B3%84%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%EA%B7%9C%EC%B9%99/%EC%A4%91%EC%95%99%EC%84%A0%EA%B1%B0%EA%B4%80%EB%A6%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
