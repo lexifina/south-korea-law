@@ -1,0 +1,7 @@
+# 항공우주산업개발촉진법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005518&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-12-13 | 대통령령 제12849호, 1989. 12. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/76546ecaac26b8e7c6a56989e2948ef786656d54/kr/%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
