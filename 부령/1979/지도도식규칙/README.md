@@ -1,0 +1,7 @@
+# 지도도식규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008310&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1979-09-18 | 건설부령 제247호, 1979. 9. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6895c77ae759a8c2d4b61e611a08151d73cbd94/kr/%EC%A7%80%EB%8F%84%EB%8F%84%EC%8B%9D%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
