@@ -1,0 +1,7 @@
+# 경찰공무원임용령시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006239&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-05-27 | 내무부령 제77호, 1970. 5. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/46c37a89c71dd2d1a5fc866602fec5ed3965a1ab/kr/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9E%84%EC%9A%A9%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
