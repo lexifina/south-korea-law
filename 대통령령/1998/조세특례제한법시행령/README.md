@@ -1,0 +1,7 @@
+# 조세특례제한법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004920&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-01-01 | 대통령령 제15976호, 1998. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9b8a136717e18dfb8c51275dbf880025443e1ced/kr/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
