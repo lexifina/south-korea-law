@@ -1,0 +1,7 @@
+# 건축법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006191&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-05-04 | 경제기획원령 제11호, 1962. 5. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/240f4c4f0217646d2ebf321c640810fcc46b0fd7/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
