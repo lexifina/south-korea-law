@@ -1,0 +1,7 @@
+# 법률구조법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003596&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-07-01 | 대통령령 제12198호, 1987. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/787e8faf3ca9f34a7170a4dd018a5d4859dcfc0f/kr/%EB%B2%95%EB%A5%A0%EA%B5%AC%EC%A1%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
