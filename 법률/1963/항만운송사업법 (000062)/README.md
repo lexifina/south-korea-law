@@ -1,0 +1,7 @@
+# 항만운송사업법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000062&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-09-19 | 법률 제1404호, 1963. 9. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/03669912ba18b4ee051dd2784fbe8f84bbea2ac8/kr/%ED%95%AD%EB%A7%8C%EC%9A%B4%EC%86%A1%EC%82%AC%EC%97%85%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
