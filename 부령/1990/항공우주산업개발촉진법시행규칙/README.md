@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1990-03-08 | 상공부령 제746호, 1990. 3. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7b5acac79e11a743bb7f9e496846bac9def809ba/kr/%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-03-13 | 산업자원부령 제36호, 1999. 3. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/689be7702d620253504a8490931ed43fdb60f1fc/kr/%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC%EC%82%B0%EC%97%85%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
