@@ -1,0 +1,7 @@
+# 공익법인의설립ㆍ운영에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002365&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1976-04-01 | 대통령령 제8059호, 1976. 4. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2d84b4bda05a7b0ec114d75f35eb5493ddf9b316/kr/%EA%B3%B5%EC%9D%B5%EB%B2%95%EC%9D%B8%EC%9D%98%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
