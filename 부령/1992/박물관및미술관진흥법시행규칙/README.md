@@ -1,0 +1,7 @@
+# 박물관및미술관진흥법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007184&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-06-01 | 문화부령 제10호, 1992. 5. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/95f396d864789e8fd3eac6010cd68424fcc561b8/kr/%EB%B0%95%EB%AC%BC%EA%B4%80%EB%B0%8F%EB%AF%B8%EC%88%A0%EA%B4%80%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
