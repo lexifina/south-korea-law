@@ -1,0 +1,7 @@
+# 수도법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007531&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-08-28 | 건설부령 제1호, 1962. 8. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8ebbab918333e5b983365d37bf2109d8d5e75015/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
