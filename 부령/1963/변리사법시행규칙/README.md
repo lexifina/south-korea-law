@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1963-09-28 | 상공부령 제121호, 1963. 9. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/965731133a902e09f6f8bb540c27d1e732a38273/kr/%EB%B3%80%EB%A6%AC%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1968-01-22 | 상공부령 제211호, 1968. 1. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/065d2ab9a565b6acecd4bcbad4a28b11728ce643/kr/%EB%B3%80%EB%A6%AC%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
