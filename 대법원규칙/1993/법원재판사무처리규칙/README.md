@@ -1,0 +1,7 @@
+# 법원재판사무처리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005844&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-01-01 | 대법원규칙 제1276호, 1993. 12. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1d21d4382e8bc2981ec4ab7c263fbb6d12e805e1/kr/%EB%B2%95%EC%9B%90%EC%9E%AC%ED%8C%90%EC%82%AC%EB%AC%B4%EC%B2%98%EB%A6%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
