@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1950-05-26 | 법률 제138호, 1950. 5. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e054d08af4ca002548dc8f5454a897219763b9b8/kr/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1962-05-24 | 법률 제1074호, 1962. 5. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f966abbe4c483799f04ae385ad9b0db8d258956c/kr/%ED%95%9C%EA%B5%AD%EC%9D%80%ED%96%89%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
