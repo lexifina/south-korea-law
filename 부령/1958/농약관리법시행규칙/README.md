@@ -8,3 +8,4 @@
 | 1962-04-25 | 농림부령 제92호, 1962. 4. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fde17f3cc8c89a9c64ae8ea32aa23a1121395689/kr/%EB%86%8D%EC%95%BD%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1966-03-23 | 농림부령 제209호, 1966. 3. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/26bd113d620ee016f4789f7f7d88aa79142fbfd9/kr/%EB%86%8D%EC%95%BD%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1967-06-28 | 농림부령 제254호, 1967. 6. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/610d708d08ab9d4c6b7e6fd925c498d8bfb3b7cf/kr/%EB%86%8D%EC%95%BD%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-08-04 | 농림부령 제377호, 1969. 8. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ea6bc89194eb1aa7d85863e97ffe91b622fb90f6/kr/%EB%86%8D%EC%95%BD%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
