@@ -1,0 +1,7 @@
+# 에너지이용합리화법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007704&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1980-07-05 | 동력자원부령 제29호, 1980. 7. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/398de345ce9fbc0f5cf3c657b7540c56d60d6f8f/kr/%EC%97%90%EB%84%88%EC%A7%80%EC%9D%B4%EC%9A%A9%ED%95%A9%EB%A6%AC%ED%99%94%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
