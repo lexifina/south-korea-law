@@ -8,3 +8,4 @@
 | 1963-12-05 | 법률 제1475호, 1963. 12. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/253fec0b7a5c7f712d11075bd8107a572727f2f7/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1971-07-20 | 법률 제2292호, 1971. 1. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7c96748e8229ae2c45adb9dee9acef53e9232b86/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1981-05-01 | 법률 제3406호, 1981. 3. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1200d54de6f4ecb994b252a4c9f7014791402e43/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1984-12-31 | 법률 제3782호, 1984. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4fb666c5874324e53f212baeeb696459ec1b97af/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
