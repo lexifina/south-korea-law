@@ -1,0 +1,7 @@
+# 한국수출입은행법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001546&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1969-07-28 | 법률 제2122호, 1969. 7. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ef09fac48f5068f812413869978f2ebb2bfea0e2/kr/%ED%95%9C%EA%B5%AD%EC%88%98%EC%B6%9C%EC%9E%85%EC%9D%80%ED%96%89%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
