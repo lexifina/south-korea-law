@@ -1,0 +1,7 @@
+# 법관의승급기준에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005782&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-12-01 | 대법원규칙 제792호, 1981. 12. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a9c99865f4a815ce3a048855628e5aa65d2989b1/kr/%EB%B2%95%EA%B4%80%EC%9D%98%EC%8A%B9%EA%B8%89%EA%B8%B0%EC%A4%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
