@@ -1,0 +1,7 @@
+# 회계관계직원등의책임에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005688&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-03-29 | 대통령령 제10774호, 1982. 3. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b803d5ca06209e9b9ad5bb8dd74b70bc2dd7ec1/kr/%ED%9A%8C%EA%B3%84%EA%B4%80%EA%B3%84%EC%A7%81%EC%9B%90%EB%93%B1%EC%9D%98%EC%B1%85%EC%9E%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
