@@ -1,0 +1,7 @@
+# 상수원관리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007389&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-12-15 | 총리령 제413호, 1992. 12. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/28b3e1c594f6a40114d2a57f8d6e3dd4bcbc4d3c/kr/%EC%83%81%EC%88%98%EC%9B%90%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EA%B8%B0%ED%9B%84%EC%97%90%EB%84%88%EC%A7%80%ED%99%98%EA%B2%BD%EB%B6%80%EB%A0%B9.md) |
