@@ -1,0 +1,7 @@
+# 건축물의설비기준등에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006188&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-06-01 | 건설부령 제506호, 1992. 6. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1db6a9a75fcf5de63cf23b3709ba5ad8393bfb72/kr/%EA%B1%B4%EC%B6%95%EB%AC%BC%EC%9D%98%EC%84%A4%EB%B9%84%EA%B8%B0%EC%A4%80%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
