@@ -1,0 +1,7 @@
+# 악취방지법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009891&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-02-10 | 대통령령 제18695호, 2005. 2. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c455e6cacea0e02600674aa596ad59aa9e24485f/kr/%EC%95%85%EC%B7%A8%EB%B0%A9%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
