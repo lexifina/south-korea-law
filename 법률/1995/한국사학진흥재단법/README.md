@@ -1,0 +1,7 @@
+# 한국사학진흥재단법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000887&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-12-29 | 법률 제5067호, 1995. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bd6fb875e1c47a043e389c039cc6babb80aacff8/kr/%ED%95%9C%EA%B5%AD%EC%82%AC%ED%95%99%EC%A7%84%ED%9D%A5%EC%9E%AC%EB%8B%A8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
