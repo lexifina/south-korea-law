@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1960-08-13 | 국무원령 제66호, 1960. 8. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f6183954567f91505f4fa3fd5535d8d5b90ceab6/kr/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%B9%84%EC%84%9C%EC%8B%A4%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1961-08-26 | 각령 제109호, 1961. 8. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/298da60d3bdd4229da857c978447bf252ef781f6/kr/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%B9%84%EC%84%9C%EC%8B%A4%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
