@@ -14,3 +14,4 @@
 | 1964-04-02 | 내무부령 제96호, 1964. 3. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/611b2c909167cb4955f3d8b55e3f3de3d4d75f0c/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1966-11-24 | 내무부령 제15호, 1966. 11. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/25e68094bd6acdf56e78bca7383704b2e5f9b34b/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1968-04-30 | 내무부령 제28호, 1968. 4. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1601c4149d114e8d0c22581f3c8d983473974bb1/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-12-30 | 내무부령 제45호, 1969. 12. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4b75b1ddbd79425bf6f820f1f0e8beda7cf91cf1/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
