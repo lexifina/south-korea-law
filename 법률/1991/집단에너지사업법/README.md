@@ -1,0 +1,7 @@
+# 집단에너지사업법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001866&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-06-15 | 법률 제4425호, 1991. 12. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c5fa0c39c6fe4ef18c38203a94c92c7d72f21064/kr/%EC%A7%91%EB%8B%A8%EC%97%90%EB%84%88%EC%A7%80%EC%82%AC%EC%97%85%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
