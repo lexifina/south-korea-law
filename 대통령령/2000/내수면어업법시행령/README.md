@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-07-29 | 대통령령 제16930호, 2000. 7. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/85760e171e1c64b8f4ccf9da39d71259b6c5bcdc/kr/%EB%82%B4%EC%88%98%EB%A9%B4%EC%96%B4%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2004-03-17 | 대통령령 제18312호, 2004. 3. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c4ee9149aca89fa25fd7ec37e7e6483581d15a13/kr/%EB%82%B4%EC%88%98%EB%A9%B4%EC%96%B4%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
