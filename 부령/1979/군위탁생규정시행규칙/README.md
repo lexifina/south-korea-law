@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1979-11-30 | 국방부령 제317호, 1979. 11. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/87d6847e400c6301d7bfe36ef5de85728c28340e/kr/%EA%B5%B0%EC%9C%84%ED%83%81%EC%83%9D%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1988-12-30 | 국방부령 제398호, 1988. 12. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b12c518f56733e495137afd195e76bc5d6f20f37/kr/%EA%B5%B0%EC%9C%84%ED%83%81%EC%83%9D%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
