@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1953-12-09 | 대통령령 제851호, 1953. 12. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1540cab1e482c0dc6b9ddc37f452c283d8224857/kr/%EC%88%98%EC%82%B0%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1953-12-12 | 대통령령 제861호, 1954. 1. 18. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e8955ccb63296c35ec900bbfedddc80a75789142/kr/%EC%88%98%EC%82%B0%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1962-04-27 | 각령 제704호, 1962. 4. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3a35b0cd7dd388e2f2f6c1ec495f4d45cd9ecfda/kr/%EC%88%98%EC%82%B0%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
