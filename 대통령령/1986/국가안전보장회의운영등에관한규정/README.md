@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1986-06-05 | 대통령령 제11913호, 1986. 6. 5. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8ec777b1df5923d2664066b2966a9dab113bfed7/kr/%EA%B5%AD%EA%B0%80%EC%95%88%EC%A0%84%EB%B3%B4%EC%9E%A5%ED%9A%8C%EC%9D%98%EC%9A%B4%EC%98%81%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1989-06-17 | 대통령령 제12733호, 1989. 6. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/59ccf5201f12e58e078aff8983e5e7fbeae1cc6a/kr/%EA%B5%AD%EA%B0%80%EC%95%88%EC%A0%84%EB%B3%B4%EC%9E%A5%ED%9A%8C%EC%9D%98%EC%9A%B4%EC%98%81%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
