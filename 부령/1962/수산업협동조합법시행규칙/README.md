@@ -1,0 +1,7 @@
+# 수산업협동조합법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007556&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-04-10 | 농림부령 제91호, 1962. 4. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dd2dadb86af654243f7d7c46db3de2ef4506cd4e/kr/%EC%88%98%EC%82%B0%EC%97%85%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
