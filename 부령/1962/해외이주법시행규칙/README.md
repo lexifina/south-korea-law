@@ -15,3 +15,4 @@
 | 1983-02-01 | 보건사회부령 제721호, 1983. 2. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9a958a9740143da1ddc0d18cfca5150267763a25/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1984-05-23 | 외무부령 제119호, 1984. 5. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d346cf42ad7fc4b2353b6278085f45bb7a6696fb/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1990-07-27 | 외무부령 제148호, 1990. 7. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/255bcb3321fdbc3961975371e3e71259ca908316/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1992-01-13 | 외무부령 제157호, 1992. 1. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2eb4331129f035ffe34da9f835cb86484f2f38d7/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
