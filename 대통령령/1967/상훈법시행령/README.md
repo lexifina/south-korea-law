@@ -9,3 +9,4 @@
 | 1970-06-13 | 대통령령 제5035호, 1970. 6. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51a1e3ece7bb7d0d8064f5c084e0b8a029f1888d/kr/%EC%83%81%ED%9B%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1970-11-17 | 대통령령 제5388호, 1970. 11. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7536168a48678fcd89138c2ab08751db1fb3aac6/kr/%EC%83%81%ED%9B%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1971-01-14 | 대통령령 제5480호, 1971. 1. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d41c749d4e3cd0055bea5000581ec21d5e39fb4/kr/%EC%83%81%ED%9B%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1971-06-30 | 대통령령 제5688호, 1971. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d9b7ba2e6c5bb220c49dac7524761ef103ff775d/kr/%EC%83%81%ED%9B%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
