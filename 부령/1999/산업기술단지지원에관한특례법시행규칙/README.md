@@ -1,0 +1,7 @@
+# 산업기술단지지원에관한특례법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007355&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-05-26 | 산업자원부령 제54호, 1999. 5. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d0f5ae27c55ac537867feafb948dca5ef3ad4bb2/kr/%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EB%8B%A8%EC%A7%80%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%A1%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
