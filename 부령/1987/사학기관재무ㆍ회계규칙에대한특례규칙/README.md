@@ -1,0 +1,7 @@
+# 사학기관재무ㆍ회계규칙에대한특례규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007333&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-02-06 | 문교부령 제554호, 1987. 2. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1f634d091032e7da1168166236e1e408b05c1595/kr/%EC%82%AC%ED%95%99%EA%B8%B0%EA%B4%80%EC%9E%AC%EB%AC%B4%E3%86%8D%ED%9A%8C%EA%B3%84%EA%B7%9C%EC%B9%99%EC%97%90%EB%8C%80%ED%95%9C%ED%8A%B9%EB%A1%80%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
