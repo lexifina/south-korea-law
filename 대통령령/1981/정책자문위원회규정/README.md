@@ -1,0 +1,7 @@
+# 정책자문위원회규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004833&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-01-28 | 대통령령 제10181호, 1981. 1. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e94caadedc03043cbbf91a24b597a60842662711/kr/%EC%A0%95%EC%B1%85%EC%9E%90%EB%AC%B8%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
