@@ -1,0 +1,7 @@
+# 중소기업협동조합법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008265&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1969-09-16 | 상공부령 제300호, 1969. 9. 16. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/11316a9af49a5bc65faaa5a0e9cc6883fea3e484/kr/%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
