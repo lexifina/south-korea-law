@@ -1,0 +1,7 @@
+# 근로기준법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001769&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1953-08-09 | 법률 제286호, 1953. 5. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/61d9e7c5c11fe1a65d124e4bf555fe25361319b4/kr/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
