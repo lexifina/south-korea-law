@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2001-01-29 | 대통령령 제17120호, 2001. 1. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0b001c621bbe41857a0a81aed267da7370da734f/kr/%EC%96%B4%EC%9E%A5%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2002-03-02 | 대통령령 제17528호, 2002. 3. 2. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c5af7806fa6ef0ed03bd005c8eb0206e7aa6be82/kr/%EC%96%B4%EC%9E%A5%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
