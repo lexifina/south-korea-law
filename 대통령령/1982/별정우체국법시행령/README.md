@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1982-07-01 | 대통령령 제10857호, 1982. 6. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/099c2c79ac1db5ef97630c54fd1fb46367a3d77e/kr/%EB%B3%84%EC%A0%95%EC%9A%B0%EC%B2%B4%EA%B5%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1985-08-29 | 대통령령 제11754호, 1985. 8. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8f75fa3f0b6e2f840efdcc4b2ce778d7f1ca27a2/kr/%EB%B3%84%EC%A0%95%EC%9A%B0%EC%B2%B4%EA%B5%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
