@@ -1,0 +1,7 @@
+# 체육시설의설치ㆍ이용에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008468&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-07-12 | 체육부령 제13호, 1989. 7. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de0d128f458ec5d8f16d34dc9a37cb74aec21bbe/kr/%EC%B2%B4%EC%9C%A1%EC%8B%9C%EC%84%A4%EC%9D%98%EC%84%A4%EC%B9%98%E3%86%8D%EC%9D%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
