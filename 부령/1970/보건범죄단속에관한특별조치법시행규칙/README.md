@@ -1,0 +1,7 @@
+# 보건범죄단속에관한특별조치법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007252&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-05-09 | 보건사회부령 제349호, 1970. 5. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1991478a92745ba78d265832e15bd4ace40dc435/kr/%EB%B3%B4%EA%B1%B4%EB%B2%94%EC%A3%84%EB%8B%A8%EC%86%8D%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
