@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1984-02-16 | 체육부령 제5호, 1984. 2. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/495d593ba1f129385cf525ad3ac6497c7e4a9f40/kr/%EA%B5%AD%EB%AF%BC%EC%B2%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1988-03-26 | 체육부령 제10호, 1988. 3. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fb1dd25b55f16cb25a41b63dbc1f800632738542/kr/%EA%B5%AD%EB%AF%BC%EC%B2%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1990-01-23 | 체육부령 제15호, 1990. 1. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/91ccc4a5384c5d0b00e18d8fd2c72311399680ad/kr/%EA%B5%AD%EB%AF%BC%EC%B2%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
