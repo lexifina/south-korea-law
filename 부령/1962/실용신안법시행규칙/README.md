@@ -10,3 +10,4 @@
 | 1974-01-01 | 상공부령 제402호, 1973. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/35e5fd709fff0f070ff7e4aa0c13f95711d3e656/kr/%EC%8B%A4%EC%9A%A9%EC%8B%A0%EC%95%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1978-11-24 | 상공부령 제549호, 1978. 11. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a19b4f55d843f059ac7cdee4fba40e9e02d44edf/kr/%EC%8B%A4%EC%9A%A9%EC%8B%A0%EC%95%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1979-08-09 | 상공부령 제587호, 1979. 8. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c14d9ff547e4a4fd4e28874ed933564b7a2e1718/kr/%EC%8B%A4%EC%9A%A9%EC%8B%A0%EC%95%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1981-09-01 | 상공부령 제639호, 1981. 8. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6df6d9fd054c31246417284448064e9d125b52b2/kr/%EC%8B%A4%EC%9A%A9%EC%8B%A0%EC%95%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
