@@ -1,0 +1,7 @@
+# 정보매개물보장계획에관한협정시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004793&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-07-04 | 각령 제860호, 1962. 7. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/829ee1cbed2a0d3121e297863c0c2a84e9a63aa4/kr/%EC%A0%95%EB%B3%B4%EB%A7%A4%EA%B0%9C%EB%AC%BC%EB%B3%B4%EC%9E%A5%EA%B3%84%ED%9A%8D%EC%97%90%EA%B4%80%ED%95%9C%ED%98%91%EC%A0%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
