@@ -1,0 +1,7 @@
+# 학교시설사업촉진법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005381&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-05-04 | 대통령령 제11123호, 1983. 5. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b4b8856395f22dca7156e667b5583baec2c962d5/kr/%ED%95%99%EA%B5%90%EC%8B%9C%EC%84%A4%EC%82%AC%EC%97%85%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
