@@ -1,0 +1,7 @@
+# 전국과학전람회규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008031&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-08-06 | 총리령 제581호, 1996. 8. 6. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51b9cf633d5e981d5b42ea93c4dd36044c86e423/kr/%EC%A0%84%EA%B5%AD%EA%B3%BC%ED%95%99%EC%A0%84%EB%9E%8C%ED%9A%8C%EA%B7%9C%EC%B9%99/%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%B6%80%EB%A0%B9.md) |
