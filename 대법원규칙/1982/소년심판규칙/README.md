@@ -1,0 +1,7 @@
+# 소년심판규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005896&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-03-01 | 대법원규칙 제823호, 1982. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c2e2c237ee2adb8e84596b1e8e8dbba14e760ede/kr/%EC%86%8C%EB%85%84%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
