@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1996-12-07 | 대통령령 제15176호, 1996. 12. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d810c8e96a26440858eb232ef4e0446e731acd8b/kr/%EC%8B%9D%EB%AC%BC%EB%B0%A9%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1999-08-06 | 대통령령 제16492호, 1999. 7. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/13cfddbaf8d68ded105474c71b3bd86bf292f145/kr/%EC%8B%9D%EB%AC%BC%EB%B0%A9%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
