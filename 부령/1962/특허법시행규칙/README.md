@@ -17,3 +17,4 @@
 | 1981-09-01 | 상공부령 제638호, 1981. 8. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/034c2140c3002e2b9a067d9db4efe59e984868cd/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1984-08-10 | 상공부령 제685호, 1983. 12. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d56e430b8dd10b1f1e1e9fbe224528d97a4e8d6b/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1985-02-09 | 상공부령 제698호, 1985. 1. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/db1bc029da7af0d7dc35cdeb121b81a3d7af5c3e/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1987-07-07 | 상공부령 제717호, 1987. 7. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ad765f400cefae1e77baeb00a776881793c75257/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
