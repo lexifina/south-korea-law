@@ -1,0 +1,7 @@
+# 국가를당사자로하는계약에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006590&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-07-06 | 총리령 제511호, 1995. 7. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/490a91e7bb26e5c218fa76d7a9dfb9d756d6edd3/kr/%EA%B5%AD%EA%B0%80%EB%A5%BC%EB%8B%B9%EC%82%AC%EC%9E%90%EB%A1%9C%ED%95%98%EB%8A%94%EA%B3%84%EC%95%BD%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
