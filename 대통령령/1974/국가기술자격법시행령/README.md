@@ -1,0 +1,7 @@
+# 국가기술자격법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002649&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1974-10-16 | 대통령령 제7283호, 1974. 10. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a33c58113d820a28b68f00225e872ea78cab8ee8/kr/%EA%B5%AD%EA%B0%80%EA%B8%B0%EC%88%A0%EC%9E%90%EA%B2%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
