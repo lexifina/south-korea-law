@@ -30,3 +30,4 @@
 | 1972-08-29 | 내무부령 제114호, 1972. 8. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/15b6c21fbdd15c59fae96ad7d963c5a55ae1992e/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1972-10-12 | 내무부령 제115호, 1972. 10. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e8a0c2adce44557e5779a64e49e3ddf3fd749603/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1973-02-20 | 내무부령 제122호, 1973. 2. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ae6d8d83c69be9479a0565d25a56b5bb60028b27/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1973-07-01 | 내무부령 제127호, 1973. 6. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d7825713281df98c6a7308648c1b545678322eb/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
