@@ -19,3 +19,4 @@
 | 1982-09-10 | 국방부령 제346호, 1982. 9. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/903d34d46a03d4c8d2ca89ad8a7088c841d346eb/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1985-05-07 | 국방부령 제370호, 1985. 5. 7. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cc2c9ce51d3013d10b32c49fe898991319e5b845/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1988-06-30 | 국방부령 제393호, 1988. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/750333ee106aba4393c34aef0517a03f3b6bb13a/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1988-12-30 | 국방부령 제398호, 1988. 12. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b389c55a0e962a655fd32521257be488904b93d3/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
