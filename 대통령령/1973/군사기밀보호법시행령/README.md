@@ -1,0 +1,7 @@
+# 군사기밀보호법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002982&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1973-08-08 | 대통령령 제6796호, 1973. 8. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3f04ba4b22bccc47ae7945fb09b2f4228536c79f/kr/%EA%B5%B0%EC%82%AC%EA%B8%B0%EB%B0%80%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
