@@ -1,0 +1,7 @@
+# 온천법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007754&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-07-01 | 내무부령 제350호, 1981. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c25a31c940f59e54e5531e6d27c9e1a5a89beaad/kr/%EC%98%A8%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
