@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1975-08-17 | 체신부령 제555호, 1975. 8. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f566001292e7a331e9658457ac1e905b9ffa2dd1/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1978-05-03 | 체신부령 제629호, 1978. 5. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cda4d1ac1da4db725c938a17e5c682fce80416ee/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
