@@ -1,0 +1,7 @@
+# 헌법재판소공무원규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006077&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1988-11-15 | 헌법재판소규칙 제8호, 1988. 11. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9ab38060a1308168935170f4dc07d6354c55c703/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B3%B5%EB%AC%B4%EC%9B%90%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
