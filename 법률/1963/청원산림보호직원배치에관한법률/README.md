@@ -1,0 +1,7 @@
+# 청원산림보호직원배치에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000394&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-02-01 | 법률 제1267호, 1963. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1f719cab60b8fdbc332265e725c747da6ad6fca6/kr/%EC%B2%AD%EC%9B%90%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8%EC%A7%81%EC%9B%90%EB%B0%B0%EC%B9%98%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
