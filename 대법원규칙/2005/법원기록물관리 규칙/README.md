@@ -1,0 +1,7 @@
+# 법원기록물관리 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009911&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-04-01 | 대법원규칙 제1932호, 2005. 3. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/06b45e27724a867f5665f15a55897c8d52429b5b/kr/%EB%B2%95%EC%9B%90%EA%B8%B0%EB%A1%9D%EB%AC%BC%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
