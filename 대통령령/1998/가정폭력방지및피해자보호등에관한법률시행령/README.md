@@ -1,0 +1,7 @@
+# 가정폭력방지및피해자보호등에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002053&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-07-01 | 대통령령 제15826호, 1998. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/93d8434e240f2cefea02410718ded927dbde8a17/kr/%EA%B0%80%EC%A0%95%ED%8F%AD%EB%A0%A5%EB%B0%A9%EC%A7%80%EB%B0%8F%ED%94%BC%ED%95%B4%EC%9E%90%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
