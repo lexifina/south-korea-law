@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1952-07-25 | 상공부령 제22호, 1952. 7. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2d143405e73504b05b25e34866be968f1a18b703/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1962-05-23 | 상공부령 제93호, 1962. 5. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e565fbbeef37980db2ea79d332e554c9b3bcbb2e/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
