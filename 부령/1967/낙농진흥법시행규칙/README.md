@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1967-10-06 | 농림부령 제260호, 1967. 10. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9eb343c67cf124395cc68fcf191379ff77147803/kr/%EB%82%99%EB%86%8D%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-08-19 | 농림부령 제392호, 1969. 8. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/001e43a7fd82a469b000f08067474b2da2e1727d/kr/%EB%82%99%EB%86%8D%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
