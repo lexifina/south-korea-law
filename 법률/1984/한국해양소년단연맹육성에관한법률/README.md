@@ -1,0 +1,7 @@
+# 한국해양소년단연맹육성에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000814&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1984-12-31 | 법률 제3785호, 1984. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b18f90dcc37bbe0d62d1bdf18bcba4ca581d3c36/kr/%ED%95%9C%EA%B5%AD%ED%95%B4%EC%96%91%EC%86%8C%EB%85%84%EB%8B%A8%EC%97%B0%EB%A7%B9%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
