@@ -1,0 +1,7 @@
+# 출입국관리공무원복제규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008493&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1985-07-01 | 법무부령 제274호, 1985. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/819c082c41d74297e086f0c7b89de42adba5d452/kr/%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B3%B5%EC%A0%9C%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
