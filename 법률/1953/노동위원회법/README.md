@@ -9,3 +9,4 @@
 | 1963-12-07 | 법률 제1482호, 1963. 12. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6a62c1d06f84c95363ef593ce66d3b89255d113d/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1963-12-17 | 법률 제1605호, 1963. 12. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/931d779a945426a18ffcfb6172b15d86992fafc1/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1973-03-13 | 법률 제2609호, 1973. 3. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/76764bd9859f8cd290839438ad3db1a8a30beaf9/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1980-12-31 | 법률 제3352호, 1980. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7eb1b31cf04bb006fdeb58234ac9a675dc3be036/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
