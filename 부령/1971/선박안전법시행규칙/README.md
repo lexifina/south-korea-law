@@ -16,3 +16,4 @@
 | 1994-09-07 | 교통부령 제1029호, 1994. 8. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4513f05cb2cf553ffa23a8b80b687b56238f119e/kr/%EC%84%A0%EB%B0%95%EC%95%88%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1996-03-15 | 건설교통부령 제60호, 1996. 3. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c25ba4fa8d6173c0febffe1c47f66c892d6e5112/kr/%EC%84%A0%EB%B0%95%EC%95%88%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-06-24 | 해양수산부령 제22호, 1997. 6. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/084356d97aa43f43aa1b7e44e7ae4f1d54f48dda/kr/%EC%84%A0%EB%B0%95%EC%95%88%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-09-05 | 해양수산부령 제70호, 1998. 9. 5. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/538ece185a525db08ae99220b0d490923a3e19c2/kr/%EC%84%A0%EB%B0%95%EC%95%88%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
