@@ -1,0 +1,7 @@
+# 학교급식법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008584&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-02-25 | 체육부령 제2호, 1983. 2. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/71116506965cf6fe47c1663468e98d2c218fdefb/kr/%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
