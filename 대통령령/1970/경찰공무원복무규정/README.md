@@ -1,0 +1,7 @@
+# 경찰공무원복무규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002191&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-01-27 | 대통령령 제4537호, 1970. 1. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/26145b55a3129087a67b07b811e3dd3d9933b0ad/kr/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B3%B5%EB%AC%B4%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
