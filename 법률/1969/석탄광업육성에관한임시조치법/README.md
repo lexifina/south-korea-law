@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1970-01-01 | 법률 제2136호, 1969. 8. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa9803be87d17e4d4f5469667d72450d8592bc4a/kr/%EC%84%9D%ED%83%84%EA%B4%91%EC%97%85%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1975-04-04 | 법률 제2762호, 1975. 4. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8373f2fcc2a89feb4aeaeaccb9110038e5df7a28/kr/%EC%84%9D%ED%83%84%EA%B4%91%EC%97%85%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1977-12-16 | 법률 제3011호, 1977. 12. 16. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1d85dd44da1f11463f0c8fa403eebe3333787bff/kr/%EC%84%9D%ED%83%84%EA%B4%91%EC%97%85%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
