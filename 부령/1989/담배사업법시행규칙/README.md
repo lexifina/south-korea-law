@@ -1,0 +1,7 @@
+# 담배사업법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007030&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-01-24 | 재무부령 제1769호, 1989. 1. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e1f6fa508f213b5ba53db11614eed4fe060d75f0/kr/%EB%8B%B4%EB%B0%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
