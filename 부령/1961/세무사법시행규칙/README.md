@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1961-11-16 | 재무부령 제220호, 1961. 11. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/200c5922132cb35048a0a78ecb08449c168c032a/kr/%EC%84%B8%EB%AC%B4%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-07-24 | 재무부령 제647호, 1969. 7. 24. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f9531e72c54ef30fd91df262676b8d689582e60e/kr/%EC%84%B8%EB%AC%B4%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
