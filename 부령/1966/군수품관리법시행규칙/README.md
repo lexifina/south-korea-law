@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1967-01-30 | 국방부령 제120호, 1966. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b7a20596cc3449fbc0f964cb2e776e81940a997/kr/%EA%B5%B0%EC%88%98%ED%92%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-08-04 | 국방부령 제174호, 1969. 8. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e8a7edf92662dd75a6f696258ee68af23e92da99/kr/%EA%B5%B0%EC%88%98%ED%92%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1975-01-28 | 국방부령 제262호, 1975. 1. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e68d9ad645b5b71dc6bc67db17e0f196dca04b4f/kr/%EA%B5%B0%EC%88%98%ED%92%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
