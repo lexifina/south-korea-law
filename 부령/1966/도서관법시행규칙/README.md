@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1966-03-23 | 문교부령 제172호, 1966. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/331a18642837cdf149b059ac815576309f1ec260/kr/%EB%8F%84%EC%84%9C%EA%B4%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-07-19 | 문교부령 제236호, 1969. 7. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b332e4d472b6037a30f11609ccf8fb647753e94c/kr/%EB%8F%84%EC%84%9C%EA%B4%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
