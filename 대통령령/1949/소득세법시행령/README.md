@@ -41,3 +41,4 @@
 | 1972-10-18 | 대통령령 제6363호, 1972. 10. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7b337985a0418ab7550d8a47f87c98c62153a94e/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1973-04-24 | 대통령령 제6643호, 1973. 4. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6ae755dc82bf8493839eca30b1ab02b34873d36/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1973-11-01 | 대통령령 제6917호, 1973. 11. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ffa58f3d478219615774bf8e19d17f10e3bcd07/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1974-07-25 | 대통령령 제7210호, 1974. 7. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9f48ec262f868afec649055a106c5d00cbc3d380/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
