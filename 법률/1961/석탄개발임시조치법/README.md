@@ -1,0 +1,7 @@
+# 석탄개발임시조치법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000291&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-01-01 | 법률 제936호, 1961. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3992cbb62f8d1e65b291e5de4be6a61b5493c968/kr/%EC%84%9D%ED%83%84%EA%B0%9C%EB%B0%9C%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
