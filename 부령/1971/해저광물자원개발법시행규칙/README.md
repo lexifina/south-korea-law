@@ -1,0 +1,7 @@
+# 해저광물자원개발법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008702&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1971-05-06 | 상공부령 제343호, 1971. 5. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/97fac819b0fbaffe350433730f28e0356a0bfa3b/kr/%ED%95%B4%EC%A0%80%EA%B4%91%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
