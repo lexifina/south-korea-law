@@ -1,0 +1,7 @@
+# 아동복지법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007661&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-11-10 | 보건사회부령 제736호, 1983. 10. 10. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7f873ca1f37aad3be76b9dd50052e86c6fe276e1/kr/%EC%95%84%EB%8F%99%EB%B3%B5%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
