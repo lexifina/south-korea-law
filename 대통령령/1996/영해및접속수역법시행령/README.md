@@ -1,0 +1,7 @@
+# 영해및접속수역법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004217&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-08-01 | 대통령령 제15133호, 1996. 7. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2b351606e53612478cb1a78a0cc7dc0575adc8da/kr/%EC%98%81%ED%95%B4%EB%B0%8F%EC%A0%91%EC%86%8D%EC%88%98%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
