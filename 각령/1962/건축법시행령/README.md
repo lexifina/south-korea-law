@@ -1,0 +1,7 @@
+# 건축법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002118&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-04-10 | 각령 제650호, 1962. 4. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3d8cc486c35b0efc36bc0a07828617109d53e572/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
