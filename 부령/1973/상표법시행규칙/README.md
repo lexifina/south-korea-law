@@ -16,3 +16,4 @@
 | 1992-11-01 | 상공부령 제786호, 1992. 10. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1541d4b69b69257ff70312a3cdc58ea4561041e1/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1994-01-01 | 상공자원부령 제23호, 1993. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1760c38140d0e8475965e47a898781b57f62e592/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1996-01-01 | 통상산업부령 제26호, 1995. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a56e3c9b99aed379fe9211258ca5d32dfe1f83e7/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-03-01 | 통상산업부령 제83호, 1998. 2. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1710367d16c3cb8c59e92507aa4255f006df7800/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
