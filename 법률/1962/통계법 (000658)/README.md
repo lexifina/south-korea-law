@@ -1,0 +1,7 @@
+# 통계법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000658&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-01-15 | 법률 제980호, 1962. 1. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f4a966ec11862132175e07a1e2d99ecad78f620e/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
