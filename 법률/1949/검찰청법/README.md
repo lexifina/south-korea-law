@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1949-12-20 | 법률 제81호, 1949. 12. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/88ef5e18c4685ccd5e7065e898ec9a5e26a57d83/kr/%EA%B2%80%EC%B0%B0%EC%B2%AD%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1962-08-20 | 법률 제1130호, 1962. 8. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/65ac5a8482b20c7111341ecf9a66f5e1e814e0a3/kr/%EA%B2%80%EC%B0%B0%EC%B2%AD%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1962-11-21 | 법률 제1179호, 1962. 11. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/64af126fb08b56b8964622bd88f5c1de3e92d3c7/kr/%EA%B2%80%EC%B0%B0%EC%B2%AD%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
