@@ -1,0 +1,7 @@
+# 재정차관자금관리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008022&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1977-09-05 | 재무부령 제1286호, 1977. 9. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e98d891e7a340b89b998321d24fb50ad560efb21/kr/%EC%9E%AC%EC%A0%95%EC%B0%A8%EA%B4%80%EC%9E%90%EA%B8%88%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EC%9E%AC%EC%A0%95%EA%B2%BD%EC%A0%9C%EB%B6%80%EB%A0%B9.md) |
