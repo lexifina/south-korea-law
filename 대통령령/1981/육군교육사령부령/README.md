@@ -1,0 +1,7 @@
+# 육군교육사령부령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004400&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-01-07 | 대통령령 제10159호, 1981. 1. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f61d52291f52e4d46f6c19549686236dc106296c/kr/%EC%9C%A1%EA%B5%B0%EA%B5%90%EC%9C%A1%EC%82%AC%EB%A0%B9%EB%B6%80%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
