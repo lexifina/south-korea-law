@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1990-01-03 | 대통령령 제12897호, 1990. 1. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aa880b8d2876a2569f7d1c471077f9f4f403bf54/kr/%EC%98%88%EC%88%A0%EC%9B%90%EC%82%AC%EB%AC%B4%EA%B5%AD%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
+| 1993-03-06 | 대통령령 제13869호, 1993. 3. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/47a60d7081fd8fcf06e2ff8acb3e112fee9f9c6d/kr/%EC%98%88%EC%88%A0%EC%9B%90%EC%82%AC%EB%AC%B4%EA%B5%AD%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
