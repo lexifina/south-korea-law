@@ -13,3 +13,4 @@
 | 1981-04-08 | 법률 제3422호, 1981. 4. 8. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7734636c93d4bda1980e5ac95c85edbe25f6b46e/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1984-12-31 | 법률 제3770호, 1984. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6d9487153dd49627aaa5c0cf40eca385602e1786/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1997-03-01 | 법률 제5246호, 1996. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3917eec06e8845f65fc492ab54993cad164f00b9/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1997-03-13 | 법률 제5307호, 1997. 3. 13. | 폐지 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7939ffddabf8682f74c7e5599a745ad24e7549ad/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
