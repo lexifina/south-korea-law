@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1969-06-16 | 대통령령 제3960호, 1969. 6. 16. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3db0cae6eedd0ed81af47a39acf0acf63d6b88d0/kr/%ED%95%99%EC%83%9D%EA%B5%B0%EC%82%AC%EA%B5%90%EC%9C%A1%EC%8B%A4%EC%8B%9C%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
 | 1969-12-05 | 대통령령 제4410호, 1969. 12. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/acd4ffa89218f77340eed6aadbf8177df30c2fc0/kr/%ED%95%99%EC%83%9D%EA%B5%B0%EC%82%AC%EA%B5%90%EC%9C%A1%EC%8B%A4%EC%8B%9C%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1970-03-19 | 대통령령 제4755호, 1970. 3. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9a23c90a3091e403a33ee4fb1f1f7f1c9d6fa431/kr/%ED%95%99%EC%83%9D%EA%B5%B0%EC%82%AC%EA%B5%90%EC%9C%A1%EC%8B%A4%EC%8B%9C%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
