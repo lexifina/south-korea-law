@@ -1,0 +1,7 @@
+# 근로기준법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006859&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-04-07 | 노동부령 제115호, 1997. 4. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f02e20b066abb6fcba2ba19926cfb9d59c2e664a/kr/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
