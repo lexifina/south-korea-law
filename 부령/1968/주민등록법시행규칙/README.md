@@ -14,3 +14,4 @@
 | 1970-11-25 | 내무부령 제87호, 1970. 11. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/be444078e7e17caeebf045f36872948a2efeadc0/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1970-12-10 | 내무부령 제89호, 1970. 12. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/106b623f2bea8af99808434d9cf4e0e49f47a157/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1970-12-24 | 내무부령 제90호, 1970. 12. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e973c52843975b2641ce4a186be3447558aebdde/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1971-01-20 | 내무부령 제92호, 1971. 1. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d76a11530a76f89a4f22fb5d01a890ec0c5f763b/kr/%EC%A3%BC%EB%AF%BC%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
