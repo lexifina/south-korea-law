@@ -1,0 +1,7 @@
+# 청소년활동진흥법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009684&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-02-10 | 법률 제7163호, 2004. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cff059879659986723e3dec726fc1511c46d7705/kr/%EC%B2%AD%EC%86%8C%EB%85%84%ED%99%9C%EB%8F%99%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
