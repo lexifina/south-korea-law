@@ -1,0 +1,7 @@
+# 국민경제자문회의운영에관한규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002816&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-09-30 | 대통령령 제16561호, 1999. 9. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b18c532578a060aa5643fcd35ee20a75c2a6e936/kr/%EA%B5%AD%EB%AF%BC%EA%B2%BD%EC%A0%9C%EC%9E%90%EB%AC%B8%ED%9A%8C%EC%9D%98%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
