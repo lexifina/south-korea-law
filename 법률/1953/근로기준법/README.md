@@ -15,3 +15,4 @@
 | 1989-03-29 | 법률 제4099호, 1989. 3. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/df2f7b70be64de079f98cfc5cbc219983bfd7054/kr/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1990-07-14 | 법률 제4220호, 1990. 1. 13. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/00b72a7698dce5e3146ed548ee17257f06e2a715/kr/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1997-03-01 | 법률 제5245호, 1996. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b742d873e1373832fdf960027a326a765b17b006/kr/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1997-03-13 | 법률 제5305호, 1997. 3. 13. | 폐지 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f0e8837ac6a4c8e5e796514dc58819747ed0a2ed/kr/%EA%B7%BC%EB%A1%9C%EA%B8%B0%EC%A4%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
