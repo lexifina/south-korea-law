@@ -1,0 +1,7 @@
+# 농수산물품질관리법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003205&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-07-01 | 대통령령 제16444호, 1999. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/261bcfd0b9c5640d26f8eae4d2e9e6d12ff801e8/kr/%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%ED%92%88%EC%A7%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
