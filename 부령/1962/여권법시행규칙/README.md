@@ -37,3 +37,4 @@
 | 1994-08-31 | 외무부령 제176호, 1994. 8. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f8075c1b86b4db7bef01e09d48e6b2f0c2f0d5d9/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1995-09-23 | 외무부령 제181호, 1995. 9. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f6b25541039282e1fc7bbbcb837df04167287ac1/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1996-10-01 | 외무부령 제187호, 1996. 9. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/26012b249037b2ebd10a57b692bd7c207f6fb5c4/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1997-08-01 | 외무부령 제192호, 1997. 7. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8fc023f4ba7eed5a9c3981361522fb9097eb9cf5/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
