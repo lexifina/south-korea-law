@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1967-11-09 | 내무부령 제22호, 1967. 11. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4ededdb172851fd42baf47a1a81e3cb1636b265b/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-12-30 | 내무부령 제69호, 1969. 12. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8f9c8139dbc59e4e8e0b8179e1a8e0dcf087a06b/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
