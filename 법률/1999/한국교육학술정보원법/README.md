@@ -1,0 +1,7 @@
+# 한국교육학술정보원법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002012&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-04-22 | 법률 제5686호, 1999. 1. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ef8d3ccc53ef6f6e1776e0420241e14e425cce6a/kr/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9C%A1%ED%95%99%EC%88%A0%EC%A0%95%EB%B3%B4%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
