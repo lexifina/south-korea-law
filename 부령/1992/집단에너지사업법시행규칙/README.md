@@ -1,0 +1,7 @@
+# 집단에너지사업법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008396&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-06-15 | 동력자원부령 제126호, 1992. 6. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c75c16447b1d3e3b96ac766a2d954b9a6b089d6c/kr/%EC%A7%91%EB%8B%A8%EC%97%90%EB%84%88%EC%A7%80%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
