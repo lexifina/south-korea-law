@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1962-12-27 | 각령 제1091호, 1962. 12. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/47f70af7e6236af0e5259e976206bfd6dc99aaad/kr/%ED%96%A5%EA%B5%90%EC%9E%AC%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1970-06-30 | 대통령령 제5143호, 1970. 6. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6c39c47320bd0497c1f34c853147c3dace8e623/kr/%ED%96%A5%EA%B5%90%EC%9E%AC%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
