@@ -15,3 +15,4 @@
 | 1966-02-23 | 재무부령 제394호, 1966. 2. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6026c672b60cbe94fded5d33a18493a125bc7f2a/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1966-03-16 | 재무부령 제405호, 1966. 3. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e10748fe2418fa7515b4073127cf7626b698c33e/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1966-07-01 | 재무부령 제415호, 1966. 5. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/534e9d97e8cdd31b28e61e46dd80a5a9de921f38/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1966-07-23 | 재무부령 제431호, 1966. 7. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cb75a889f40a5bd5b3cc995d38fe73a9ba562a83/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
