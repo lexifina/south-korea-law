@@ -1,0 +1,7 @@
+# 징발법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000918&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-05-01 | 법률 제1336호, 1963. 5. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c83e56e41def85ed927d1c582973df12aa34f120/kr/%EC%A7%95%EB%B0%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
