@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2003-01-01 | 재정경제부령 제289호, 2002. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a2833b729e95409eed0cd1fac8d54b88a07407eb/kr/%EA%B5%AD%EA%B3%A0%EA%B8%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2004-01-01 | 재정경제부령 제343호, 2003. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/707da756da0adf4f9973084eb1a0889c57f408b8/kr/%EA%B5%AD%EA%B3%A0%EA%B8%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
