@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1981-03-06 | 총리령 제245호, 1981. 3. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9f92b57daf8e970c024ef433912727ba228d062e/kr/%EC%A0%95%EB%B6%80%EC%B2%AD%EC%82%AC%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1991-03-19 | 총리령 제383호, 1991. 3. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a3e19fc363d23ff31b613216fae577c74d6ee5d6/kr/%EC%A0%95%EB%B6%80%EC%B2%AD%EC%82%AC%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
