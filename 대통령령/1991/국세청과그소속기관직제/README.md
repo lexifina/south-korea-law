@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1991-02-01 | 대통령령 제13277호, 1991. 2. 1. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a20858c66e9e9d5512caed43dfb75954c03d6fc3/kr/%EA%B5%AD%EC%84%B8%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1991-11-11 | 대통령령 제13503호, 1991. 11. 11. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/89d0a35002a7c508ed0bb83f22717ee49abf7bdd/kr/%EA%B5%AD%EC%84%B8%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
