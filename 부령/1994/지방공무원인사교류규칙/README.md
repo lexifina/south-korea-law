@@ -1,0 +1,7 @@
+# 지방공무원인사교류규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008315&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-02-19 | 내무부령 제610호, 1994. 2. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/043a06f9dd93780659c2cd0ab55114db208cf452/kr/%EC%A7%80%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9D%B8%EC%82%AC%EA%B5%90%EB%A5%98%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
