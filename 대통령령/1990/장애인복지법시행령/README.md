@@ -1,0 +1,7 @@
+# 장애인복지법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004628&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-12-01 | 대통령령 제13173호, 1990. 12. 1. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c4d596b3b7d79d040f095b5d1e8b168d5da3037f/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EB%B3%B5%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
