@@ -1,0 +1,7 @@
+# 공증인의정원및신원보증금에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006365&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-01-16 | 법무부령 제30호, 1962. 1. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7d985e69c60ab7fa11787e14d398a6975b2a79bd/kr/%EA%B3%B5%EC%A6%9D%EC%9D%B8%EC%9D%98%EC%A0%95%EC%9B%90%EB%B0%8F%EC%8B%A0%EC%9B%90%EB%B3%B4%EC%A6%9D%EA%B8%88%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
