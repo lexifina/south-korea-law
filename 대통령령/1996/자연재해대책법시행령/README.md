@@ -1,0 +1,7 @@
+# 자연재해대책법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004607&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-06-21 | 대통령령 제15033호, 1996. 6. 21. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/845f03cde6d63de75376eea0c48c0ca0e4a58acb/kr/%EC%9E%90%EC%97%B0%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
