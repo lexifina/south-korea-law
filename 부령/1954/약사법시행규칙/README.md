@@ -14,3 +14,4 @@
 | 1962-08-01 | 보건사회부령 제88호, 1962. 8. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/113856dddfd843ca5ae1e017391bd1dc7a267411/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1965-10-29 | 보건사회부령 제163호, 1965. 10. 29. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4a0ce061a98ec42740c2b802b4061055d5a91b06/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1965-11-13 | 보건사회부령 제165호, 1965. 11. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cc0252389d25d36b4838592a3a58dc1fe9fb702f/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1965-12-31 | 보건사회부령 제167호, 1965. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/160103292c4b1e34bf3f93d2445c1954f90ad04b/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
