@@ -1,0 +1,7 @@
+# 국방대학교설치법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002854&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-01-01 | 대통령령 제16626호, 1999. 12. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f4cf7358b8ad7c7a71b4897d3179a4cdc6b01617/kr/%EA%B5%AD%EB%B0%A9%EB%8C%80%ED%95%99%EA%B5%90%EC%84%A4%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
