@@ -1,0 +1,7 @@
+# 한의약육성법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009749&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-08-07 | 대통령령 제18513호, 2004. 8. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7b63a92402258716d2639f4ac3cb29ce23356abf/kr/%ED%95%9C%EC%9D%98%EC%95%BD%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
