@@ -1,0 +1,7 @@
+# 인구주택총조사규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007885&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-07-01 | 재정경제부령 제143호, 2000. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e2a3526e24ca11ef30e20faa81059e40851a58d2/kr/%EC%9D%B8%EA%B5%AC%EC%A3%BC%ED%83%9D%EC%B4%9D%EC%A1%B0%EC%82%AC%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
