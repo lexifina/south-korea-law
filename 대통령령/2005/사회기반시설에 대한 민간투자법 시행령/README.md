@@ -1,0 +1,7 @@
+# 사회기반시설에 대한 민간투자법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003750&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-03-08 | 대통령령 제18736호, 2005. 3. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/48fdd9aa0d2a14b9defba9f1471ea3fd21876f04/kr/%EC%82%AC%ED%9A%8C%EA%B8%B0%EB%B0%98%EC%8B%9C%EC%84%A4%EC%97%90%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B0%84%ED%88%AC%EC%9E%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
