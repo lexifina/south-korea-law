@@ -15,3 +15,4 @@
 | 1982-05-22 | 문화공보부령 제74호, 1982. 5. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/081c4b342b653638ebef94d06f6f4a15c98de393/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1983-03-12 | 문화공보부령 제76호, 1983. 3. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c0e0da3c562bd38f2edf330ea0d84eb3e266c728/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1988-12-27 | 문화공보부령 제98호, 1988. 12. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f46f5fbbe92ae38a5b773b528a625b8f5aa6ad06/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1989-02-22 | 문화공보부령 제99호, 1989. 2. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1cfe89aa944da213adb0061d0ebaa8cf5b5bce55/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
