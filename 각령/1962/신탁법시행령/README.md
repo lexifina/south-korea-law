@@ -1,0 +1,7 @@
+# 신탁법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004109&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-02-09 | 각령 제428호, 1962. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ac07ccf650a6015ae05ff8aef85810c1e96919c2/kr/%EC%8B%A0%ED%83%81%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
