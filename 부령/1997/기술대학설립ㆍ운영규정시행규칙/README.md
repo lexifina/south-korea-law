@@ -1,0 +1,7 @@
+# 기술대학설립ㆍ운영규정시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006886&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-07-11 | 교육부령 제697호, 1997. 7. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/28f58fea6c13900c7a6d959c73e507eec525ef4e/kr/%EA%B8%B0%EC%88%A0%EB%8C%80%ED%95%99%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
