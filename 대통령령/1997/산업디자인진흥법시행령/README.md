@@ -1,0 +1,7 @@
+# 산업디자인진흥법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003783&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-04-15 | 대통령령 제15349호, 1997. 4. 15. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e7345bd969999f04c0b446f35f8cafa6cbed154d/kr/%EC%82%B0%EC%97%85%EB%94%94%EC%9E%90%EC%9D%B8%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
