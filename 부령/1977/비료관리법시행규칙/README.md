@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1977-07-04 | 농수산부령 제689호, 1977. 6. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/95136aae5e110acaa51a7a42450cdd14b39bdfb0/kr/%EB%B9%84%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1978-01-17 | 농수산부령 제706호, 1978. 1. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7783e5f5e3b90afec954846cfb40d50dd050570c/kr/%EB%B9%84%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
