@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1962-02-06 | 각령 제426호, 1962. 2. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6c18034fe420272bf1c66feedb9a87b2c0412ee/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1962-07-04 | 각령 제859호, 1962. 7. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/498eb104c05a7041aad46c42683e01afbb16239c/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
