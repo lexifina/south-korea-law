@@ -1,0 +1,7 @@
+# 대외경제장관회의규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009247&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-09-12 | 대통령령 제17354호, 2001. 9. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b928a75b2c1ce16d561c744bf8aa59d0adeab501/kr/%EB%8C%80%EC%99%B8%EA%B2%BD%EC%A0%9C%EC%9E%A5%EA%B4%80%ED%9A%8C%EC%9D%98%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
