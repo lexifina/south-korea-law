@@ -23,3 +23,4 @@
 | 2002-03-01 | 산업자원부령 제159호, 2002. 2. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f8dff824dca242e976b78a208af8bb275c45202d/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2002-12-27 | 산업자원부령 제190호, 2002. 12. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/797fdec45a2300b1aa7aecc6a6b80cbc529e86e8/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2003-05-12 | 산업자원부령 제199호, 2003. 5. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/21667f3539a6b4281e4e5fb4c8e8bdb4c8b1d3f6/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2004-05-01 | 산업자원부령 제232호, 2004. 5. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cf16760f3c1477afab5cc1910e7b78215d00906b/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
