@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1967-11-30 | 대통령령 제3285호, 1967. 11. 30. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7bf2148fbd73d03cc69f9b2f59666e5e196d1b39/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1970-08-27 | 대통령령 제5302호, 1970. 8. 27. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5c71787779d04b5a51d802e4b13eb8db4da44bf6/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
