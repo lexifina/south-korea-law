@@ -1,0 +1,7 @@
+# 집단에너지사업법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005157&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-06-15 | 대통령령 제13644호, 1992. 5. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3768ffdd92e4b0ab45addc59abc503971b871fc5/kr/%EC%A7%91%EB%8B%A8%EC%97%90%EB%84%88%EC%A7%80%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
