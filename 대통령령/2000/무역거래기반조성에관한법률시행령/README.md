@@ -1,0 +1,7 @@
+# 무역거래기반조성에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003489&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-07-29 | 대통령령 제16920호, 2000. 7. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/44b9a5e3dcb03a3e700d695b24da650c88e369c9/kr/%EB%AC%B4%EC%97%AD%EA%B1%B0%EB%9E%98%EA%B8%B0%EB%B0%98%EC%A1%B0%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
