@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1969-01-09 | 대통령령 제3723호, 1969. 1. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/56c9a10c925574058b48a7f52d719d802c83831c/kr/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A7%95%EA%B3%84%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1970-06-19 | 대통령령 제5095호, 1970. 6. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/679fd3f8f68841bbc6454d4fc9b2ccf091e49406/kr/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A7%95%EA%B3%84%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
