@@ -1,0 +1,7 @@
+# 한국철도공사법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000112&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-03-01 | 법률 제4456호, 1991. 12. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/393684fa4fe8bc19dc0e75d45c7cd7ba9b9712e0/kr/%ED%95%9C%EA%B5%AD%EC%B2%A0%EB%8F%84%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
