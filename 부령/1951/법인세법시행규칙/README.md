@@ -57,3 +57,4 @@
 | 1990-04-04 | 재무부령 제1818호, 1990. 4. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c57a4c86b73e7af37834fcd3a25caa97a2bba078/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1990-10-22 | 재무부령 제1835호, 1990. 10. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c5c8f44a00fac487327908c0a49efedeb26a2e4e/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1991-02-28 | 재무부령 제1844호, 1991. 2. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a1a3d20ca94a2f2c5e5a6aea926976860ae639e8/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1991-12-28 | 재무부령 제1866호, 1991. 12. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f809ef2ad4e3b51d823d23afff71c091e28a759/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
