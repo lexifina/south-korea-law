@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1996-08-10 | 교육부령 제685호, 1996. 8. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4d69ec6f389dad6cecc6096d2f642c71dfbd6b71/kr/%EB%8C%80%ED%95%99%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-05-25 | 교육부령 제718호, 1998. 5. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/88bc6a32c1b100a390e54af6b698c59a509fcd9c/kr/%EB%8C%80%ED%95%99%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
