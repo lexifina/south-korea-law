@@ -8,3 +8,4 @@
 | 1963-07-24 | 각령 제1354호, 1963. 6. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/db34ac24df52b03ef3c35f3c9ecb425784d9590f/kr/%EC%82%AC%EB%B0%A9%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1964-12-06 | 대통령령 제1986호, 1964. 11. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e5b7cf2a5180d42a92efd281d887f233e7959bbd/kr/%EC%82%AC%EB%B0%A9%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1968-10-11 | 대통령령 제3611호, 1968. 10. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1a5c725931236f054317a6b8c48b5c6838d4cccc/kr/%EC%82%AC%EB%B0%A9%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1970-03-19 | 대통령령 제4756호, 1970. 3. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1bda055e7a5503d8446bf20f974f70b8c878ccc2/kr/%EC%82%AC%EB%B0%A9%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
