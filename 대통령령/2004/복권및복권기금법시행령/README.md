@@ -1,0 +1,7 @@
+# 복권및복권기금법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009653&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-04-01 | 대통령령 제18316호, 2004. 3. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9ff8279042214eef4af06b4f5c3dd7d1a22fecc9/kr/%EB%B3%B5%EA%B6%8C%EB%B0%8F%EB%B3%B5%EA%B6%8C%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
