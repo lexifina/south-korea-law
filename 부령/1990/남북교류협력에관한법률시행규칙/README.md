@@ -1,0 +1,7 @@
+# 남북교류협력에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006910&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-11-09 | 총리령 제371호, 1990. 11. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4d039b7e7795aaa34e25f80b8a24d0bbd97ecf26/kr/%EB%82%A8%EB%B6%81%EA%B5%90%EB%A5%98%ED%98%91%EB%A0%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
