@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1962-10-10 | 보건사회부령 제91호, 1962. 10. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e046fee13f042daac08db8fc6f1539c32186b965/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1963-01-08 | 보건사회부령 제100호, 1963. 1. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4d8b29f44ff8d363f29c7e6e44cf3dbb2a1a1db7/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1963-03-02 | 보건사회부령 제101호, 1963. 3. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/53ce7b8d0e808eb0c8db8620cc3fba9182447a6b/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
