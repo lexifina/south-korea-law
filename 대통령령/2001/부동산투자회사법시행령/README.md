@@ -1,0 +1,7 @@
+# 부동산투자회사법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009236&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-08-25 | 대통령령 제17346호, 2001. 8. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8860ce162ba1d08cca36cd6f36f7db36a3adbbcd/kr/%EB%B6%80%EB%8F%99%EC%82%B0%ED%88%AC%EC%9E%90%ED%9A%8C%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
