@@ -136,3 +136,5 @@
 | 제130조 | [art-0130.md](art-0130.md) | 2 | 1988-02-25 |
 | 부칙 (1987.10.29, 제10호) | [buchik-19871029-00010.md](buchik-19871029-00010.md) | 1 | 1988-02-25 |
 | 편장절관 (headings) | [structure.md](structure.md) | 5 | 1988-02-25 |
+
+- `notes.json`: the official 제정·개정문 and 제정·개정이유 of each of the ten versions (헌법 제1호 to 제10호) from law.go.kr, written by `tools/constitution/revision_notes.py`.
