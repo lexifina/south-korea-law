@@ -1,0 +1,7 @@
+# 도서관법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007089&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1966-03-23 | 문교부령 제172호, 1966. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/331a18642837cdf149b059ac815576309f1ec260/kr/%EB%8F%84%EC%84%9C%EA%B4%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
