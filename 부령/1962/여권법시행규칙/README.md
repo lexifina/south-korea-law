@@ -21,3 +21,4 @@
 | 1979-09-04 | 외무부령 제104호, 1979. 9. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f5e3e6cf278b7e8c2391e394061fed2c5635447d/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1981-04-01 | 외무부령 제107호, 1981. 4. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2bbb1b4109a91b01ca8932c0e8718deda80402ff/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1981-08-03 | 외무부령 제110호, 1981. 8. 3. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5ab1c3524e0515740eb603f5e535a86ccdad19d3/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1982-08-18 | 외무부령 제114호, 1982. 8. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4f9498bd74575a38161913f413e532dfcd846e04/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
