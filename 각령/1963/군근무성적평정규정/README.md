@@ -1,0 +1,7 @@
+# 군근무성적평정규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002967&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-11-11 | 각령 제1629호, 1963. 11. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/16a452797786f640fc4e251cb3479649f00a52c6/kr/%EA%B5%B0%EA%B7%BC%EB%AC%B4%EC%84%B1%EC%A0%81%ED%8F%89%EC%A0%95%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
