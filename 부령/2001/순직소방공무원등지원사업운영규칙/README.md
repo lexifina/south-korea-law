@@ -1,0 +1,7 @@
+# 순직소방공무원등지원사업운영규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009239&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-09-17 | 행정자치부령 제148호, 2001. 9. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9abca873a7dba16754276d5f5db07b1a6971f2bc/kr/%EC%88%9C%EC%A7%81%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%93%B1%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85%EC%9A%B4%EC%98%81%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
