@@ -1,0 +1,7 @@
+# 검사의법복에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006194&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-11-19 | 법무부령 제248호, 1982. 11. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a70a4751ede2bda15b31d1484231b29884e250cc/kr/%EA%B2%80%EC%82%AC%EC%9D%98%EB%B2%95%EB%B3%B5%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
