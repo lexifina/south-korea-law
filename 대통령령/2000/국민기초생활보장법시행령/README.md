@@ -1,0 +1,7 @@
+# 국민기초생활보장법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002820&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-10-01 | 대통령령 제16924호, 2000. 7. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2ef0eb5cb6773bbe7ca8b1aa32326c084320c5e2/kr/%EA%B5%AD%EB%AF%BC%EA%B8%B0%EC%B4%88%EC%83%9D%ED%99%9C%EB%B3%B4%EC%9E%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
