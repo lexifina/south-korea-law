@@ -32,3 +32,4 @@
 | 1994-09-30 | 국방부령 제449호, 1994. 9. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c63511339f575968f7305a375302218a323a3baa/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1995-10-24 | 국방부령 제462호, 1995. 10. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2a37da0ebdf6d72327a65cb7557a46f0c4c98d9a/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1996-03-04 | 국방부령 제468호, 1996. 3. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/20f57dc7ea88432aac7c0c30bf07db22f135615d/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1996-10-07 | 국방부령 제472호, 1996. 10. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/64acfe81692aeb7e18bd751485835a755f74173a/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
