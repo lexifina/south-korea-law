@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1976-03-01 | 체신부령 제569호, 1976. 3. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/98711a8308ef93904fca156915e1f5dfb8c745b7/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1976-11-16 | 체신부령 제585호, 1976. 10. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0c25304fe0039f09f819ec351d3d21b4dcb8ff2c/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1977-01-01 | 체신부령 제588호, 1976. 11. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/68b2cbd21837a612eefcdc038ab545c5c9b2b7e4/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
