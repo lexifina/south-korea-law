@@ -1,0 +1,7 @@
+# 공인회계사법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006350&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1966-09-12 | 재무부령 제437호, 1966. 9. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ff6029dd84f1199f53828f6f3c9750aa8e387349/kr/%EA%B3%B5%EC%9D%B8%ED%9A%8C%EA%B3%84%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
