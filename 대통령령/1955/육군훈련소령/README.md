@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1955-07-01 | 대통령령 제1042호, 1955. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/645174dbac5fddb25b7b4f4687ded80d53a285d3/kr/%EC%9C%A1%EA%B5%B0%ED%9B%88%EB%A0%A8%EC%86%8C%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1965-09-29 | 대통령령 제2241호, 1965. 9. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a4c6c9981263f4b878fd0dc25c3b9fd1939828bf/kr/%EC%9C%A1%EA%B5%B0%ED%9B%88%EB%A0%A8%EC%86%8C%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
