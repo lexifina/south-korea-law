@@ -1,0 +1,7 @@
+# 해외자원개발촉진법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000297&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1979-03-06 | 법률 제3135호, 1978. 12. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fd618015db5936f2fbf7d593f330ceff8eccc5f/kr/%ED%95%B4%EC%99%B8%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EC%82%AC%EC%97%85%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
