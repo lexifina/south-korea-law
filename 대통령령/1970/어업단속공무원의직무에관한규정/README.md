@@ -1,0 +1,7 @@
+# 어업단속공무원의직무에관한규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004163&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-07-09 | 대통령령 제5191호, 1970. 7. 9. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/36e58dc7f33d93192f66cd10d136ab9d8e06587e/kr/%EC%96%B4%EC%97%85%EB%8B%A8%EC%86%8D%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9D%98%EC%A7%81%EB%AC%B4%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
