@@ -1,0 +1,7 @@
+# 재난및안전관리기본법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009708&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-06-01 | 대통령령 제18407호, 2004. 5. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/df8e8e84ea7e5bcb4d8ca4d240f66873dc9207f5/kr/%EC%9E%AC%EB%82%9C%EB%B0%8F%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
