@@ -1,0 +1,7 @@
+# 전기공사공제조합법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004685&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-05-19 | 대통령령 제11130호, 1983. 5. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a2f6b68326b872385cc36d6dcfe3a2ada4c2c7ca/kr/%EC%A0%84%EA%B8%B0%EA%B3%B5%EC%82%AC%EA%B3%B5%EC%A0%9C%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
