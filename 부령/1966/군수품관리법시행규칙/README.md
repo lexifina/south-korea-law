@@ -1,0 +1,7 @@
+# 군수품관리법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006815&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1967-01-30 | 국방부령 제120호, 1966. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b7a20596cc3449fbc0f964cb2e776e81940a997/kr/%EA%B5%B0%EC%88%98%ED%92%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
