@@ -1,0 +1,7 @@
+# 사관학교설치법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003718&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1958-09-04 | 대통령령 제1385호, 1958. 9. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4ad5c5949dd3c415bbf244aa469cde0d914326ee/kr/%EC%82%AC%EA%B4%80%ED%95%99%EA%B5%90%EC%84%A4%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
