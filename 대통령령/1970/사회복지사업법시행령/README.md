@@ -1,0 +1,7 @@
+# 사회복지사업법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003759&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-04-15 | 대통령령 제4916호, 1970. 4. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f11922bf9e439dfabc17d7b6bb00ec2d36561412/kr/%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
