@@ -1,0 +1,7 @@
+# 박물관및미술관진흥법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003552&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-06-01 | 대통령령 제13653호, 1992. 5. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/10fcf26f887c6e52574951520e4d1fe9c7f53fa1/kr/%EB%B0%95%EB%AC%BC%EA%B4%80%EB%B0%8F%EB%AF%B8%EC%88%A0%EA%B4%80%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
