@@ -1,0 +1,7 @@
+# 마약류보상금지급규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007125&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-03-19 | 법무부령 제341호, 1990. 3. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ddfb1f902305fd0a76ddb98c239d608dd1d26cc4/kr/%EB%A7%88%EC%95%BD%EB%A5%98%EB%B3%B4%EC%83%81%EA%B8%88%EC%A7%80%EA%B8%89%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
