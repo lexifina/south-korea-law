@@ -1,0 +1,7 @@
+# 임업및산촌진흥촉진에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007918&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2002-07-24 | 농림부령 제1422호, 2002. 7. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/95d110a866c7cf9964e27a6517e344f1a293852d/kr/%EC%9E%84%EC%97%85%EB%B0%8F%EC%82%B0%EC%B4%8C%EC%A7%84%ED%9D%A5%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
