@@ -1,0 +1,7 @@
+# 법관인사위원회규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005795&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-11-17 | 대법원규칙 제1236호, 1992. 11. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dafb1147235fe68a901f807ad81c4a7b3466c76b/kr/%EB%B2%95%EA%B4%80%EC%9D%B8%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
