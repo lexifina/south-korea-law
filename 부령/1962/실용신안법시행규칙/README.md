@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1962-10-19 | 상공부령 제100호, 1962. 10. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/407e49d8f04383c99338aef8d3434f8e912df399/kr/%EC%8B%A4%EC%9A%A9%EC%8B%A0%EC%95%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-06-16 | 상공부령 제259호, 1969. 6. 16. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/304eb4f2f34c4bb347f0e06ae40781dbfd3941bb/kr/%EC%8B%A4%EC%9A%A9%EC%8B%A0%EC%95%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
