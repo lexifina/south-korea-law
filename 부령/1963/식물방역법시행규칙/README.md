@@ -1,0 +1,7 @@
+# 식물방역법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007628&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-04-27 | 농림부령 제126호, 1963. 4. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8fc3f4f9b9c303a2079aa254752eb8ce173bc5c2/kr/%EC%8B%9D%EB%AC%BC%EB%B0%A9%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
