@@ -1,0 +1,7 @@
+# 의료기사등에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007861&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-10-31 | 보건복지부령 제34호, 1996. 10. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0c1106cf6331ae1cdc473813e6a957e476097353/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EC%82%AC%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
