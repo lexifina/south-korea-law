@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1993-07-16 | 문화체육부령 제5호, 1993. 7. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/00dafd6151953ab4e10e43560be042d4d427f96b/kr/%EA%B2%BD%EB%A5%9C%E3%86%8D%EA%B2%BD%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2000-02-10 | 문화관광부령 제35호, 2000. 2. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b279bafc6267a548f23312926dfed89f729be7dd/kr/%EA%B2%BD%EB%A5%9C%E3%86%8D%EA%B2%BD%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
