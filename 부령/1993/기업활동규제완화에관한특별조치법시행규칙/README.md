@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1993-11-09 | 상공자원부령 제17호, 1993. 11. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c2188272c1294416e92d9bbe220fa87ff3c9f476/kr/%EA%B8%B0%EC%97%85%ED%99%9C%EB%8F%99%EA%B7%9C%EC%A0%9C%EC%99%84%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1995-04-10 | 통상산업부령 제10호, 1995. 4. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/000a078bd9ca73b8e024a6610904adccd36e5092/kr/%EA%B8%B0%EC%97%85%ED%99%9C%EB%8F%99%EA%B7%9C%EC%A0%9C%EC%99%84%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
