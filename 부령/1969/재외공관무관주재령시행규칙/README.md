@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1969-08-04 | 국방부령 제169호, 1969. 8. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/010ece2953f3322ab22b1ef0fa00b6ba6cf9875a/kr/%EC%9E%AC%EC%99%B8%EA%B3%B5%EA%B4%80%EB%AC%B4%EA%B4%80%EC%A3%BC%EC%9E%AC%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1974-01-08 | 국방부령 제248호, 1974. 1. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/937640486f94838a4381abb57cf0fd9657801db7/kr/%EC%9E%AC%EC%99%B8%EA%B3%B5%EA%B4%80%EB%AC%B4%EA%B4%80%EC%A3%BC%EC%9E%AC%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
