@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1976-01-01 | 대법원규칙 제594호, 1975. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/06dac2c94095f41b1bc1ed4e7a44dcf8d0966acd/kr/%EB%B2%95%EC%9B%90%EC%82%AC%EB%AC%B4%EA%B8%B0%EA%B5%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1977-04-01 | 대법원규칙 제621호, 1977. 2. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9f550d922461c0e79052f58c692551577cab11a5/kr/%EB%B2%95%EC%9B%90%EC%82%AC%EB%AC%B4%EA%B8%B0%EA%B5%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
