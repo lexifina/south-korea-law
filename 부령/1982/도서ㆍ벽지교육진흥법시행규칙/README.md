@@ -1,0 +1,7 @@
+# 도서ㆍ벽지교육진흥법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007087&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-03-31 | 문교부령 제503호, 1982. 3. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6e4ff19e33af7b1a87e64dc87c28cbe586a20cc/kr/%EB%8F%84%EC%84%9C%E3%86%8D%EB%B2%BD%EC%A7%80%EA%B5%90%EC%9C%A1%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
