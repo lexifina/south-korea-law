@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1990-12-27 | 농림수산부령 제1059호, 1990. 12. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5e0b7ddce322be086e7bdee7d556808d8d6f844e/kr/%EB%86%8D%EC%96%B4%EC%97%85%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1993-09-14 | 농림수산부령 제1127호, 1993. 9. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/18819a8f87d58619ddf2917dad286dd1d5033662/kr/%EB%86%8D%EC%96%B4%EC%97%85%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1997-03-17 | 해양수산부령 제13호, 1997. 3. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f367ef77774a81a30b2a219e94feb2b5d72003b4/kr/%EB%86%8D%EC%96%B4%EC%97%85%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
