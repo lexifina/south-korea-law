@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-12-01 | 대통령령 제15934호, 1998. 12. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1c682f79cae618aa5a8fb9ef358b89d0ca71eae9/kr/%EA%B3%84%EB%A3%A1%EB%8C%80%EA%B7%BC%EB%AC%B4%EC%A7%80%EC%9B%90%EB%8B%A8%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 2001-03-27 | 대통령령 제17158호, 2001. 3. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ceab6f313ce2b45dd608714d1a338449c31e90cb/kr/%EA%B3%84%EB%A3%A1%EB%8C%80%EA%B7%BC%EB%AC%B4%EC%A7%80%EC%9B%90%EB%8B%A8%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
