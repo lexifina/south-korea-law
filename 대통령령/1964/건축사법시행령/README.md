@@ -8,3 +8,4 @@
 | 1965-03-04 | 대통령령 제2069호, 1965. 3. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d9699f351171e2753aa068ff10d1a64b25d8cc5e/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1965-11-10 | 대통령령 제2292호, 1965. 11. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a0e109422fc6cdc8baeb040be7df94ee5631b73c/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1967-03-08 | 대통령령 제2934호, 1967. 3. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/798af746b72243b3af5217e4ccd42c881026f4e3/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1969-10-20 | 대통령령 제4151호, 1969. 10. 20. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ea663cfc11b69847b51528fb9511a2668c6d4d9c/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
