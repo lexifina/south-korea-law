@@ -19,3 +19,4 @@
 | 1967-11-07 | 재무부령 제478호, 1967. 11. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5e779dff2d102b506d088acc5492680d8464dee2/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1968-01-01 | 재무부령 제507호, 1968. 3. 20. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8112b484ce68dabc6a924c123b12a6f8d8dda202/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-02-17 | 재무부령 제570호, 1969. 2. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0a7df4a51d9d78cc47c0e1661f1d4a17a7d7a1b1/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-07-03 | 재무부령 제616호, 1969. 7. 3. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/12a5bbd46796f3688b0aa4df02fb10035155a667/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
