@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1989-04-29 | 내무부령 제490호, 1989. 4. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f000b4fa5513efb66b15ac7e0a6510b1f9ab289d/kr/%EC%A7%91%ED%9A%8C%EB%B0%8F%EC%8B%9C%EC%9C%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-10-23 | 행정자치부령 제71호, 1999. 10. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/448956e9294b506bcbf9cac3d1b9dd9b6788106d/kr/%EC%A7%91%ED%9A%8C%EB%B0%8F%EC%8B%9C%EC%9C%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2004-09-23 | 행정자치부령 제252호, 2004. 9. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dde2e03f7d2ab0f47458e22e8b93f3b88d15291b/kr/%EC%A7%91%ED%9A%8C%EB%B0%8F%EC%8B%9C%EC%9C%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
