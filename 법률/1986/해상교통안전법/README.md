@@ -1,0 +1,7 @@
+# 해상교통안전법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000058&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1988-01-01 | 법률 제3909호, 1986. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7755b6406f0bc513be5d8c2281c20d196bb4b302/kr/%ED%95%B4%EC%82%AC%EC%95%88%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
