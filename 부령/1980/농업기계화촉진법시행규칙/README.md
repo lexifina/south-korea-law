@@ -1,0 +1,7 @@
+# 농업기계화촉진법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006993&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1980-02-07 | 농수산부령 제784호, 1980. 2. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9b1bc9f39f005603f123e8b6bdfbb7eb8cc58330/kr/%EB%86%8D%EC%97%85%EA%B8%B0%EA%B3%84%ED%99%94%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
