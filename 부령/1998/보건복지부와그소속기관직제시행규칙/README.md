@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-02-28 | 보건복지부령 제61호, 1998. 2. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8c0550b5cc0423688d5995c259078e04f6b8d30e/kr/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-09-23 | 보건복지부령 제76호, 1998. 9. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/13893818e3c1d3a865b7a22d8af6375f99eaceee/kr/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
