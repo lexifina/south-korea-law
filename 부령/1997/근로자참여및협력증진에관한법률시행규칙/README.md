@@ -1,0 +1,7 @@
+# 근로자참여및협력증진에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006866&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-04-07 | 노동부령 제116호, 1997. 4. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a3c73c6eea314acb886e8788479a7f080cc95422/kr/%EA%B7%BC%EB%A1%9C%EC%9E%90%EC%B0%B8%EC%97%AC%EB%B0%8F%ED%98%91%EB%A0%A5%EC%A6%9D%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
