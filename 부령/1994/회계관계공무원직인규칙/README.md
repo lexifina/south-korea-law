@@ -1,0 +1,7 @@
+# 회계관계공무원직인규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008761&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-04-18 | 재무부령 제1972호, 1994. 4. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a9fe34dcac60f441032aa8856fee3aac2a696885/kr/%ED%9A%8C%EA%B3%84%EA%B4%80%EA%B3%84%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A7%81%EC%9D%B8%EA%B7%9C%EC%B9%99/%EC%9E%AC%EC%A0%95%EA%B2%BD%EC%A0%9C%EB%B6%80%EB%A0%B9.md) |
