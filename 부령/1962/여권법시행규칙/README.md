@@ -43,3 +43,4 @@
 | 2000-11-29 | 외교통상부령 제23호, 2000. 11. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c7f854e24bd3e9dfc4b50580d49897d94e782f47/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2001-04-16 | 외교통상부령 제25호, 2001. 3. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/21181c93221fc0e05484cc1ca9b8fc90c71eea42/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2003-08-25 | 외교통상부령 제43호, 2003. 8. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bf6bdc2a8940bcfb107d28e117cd3cd9452e6bf5/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2004-11-13 | 외교통상부령 제51호, 2004. 11. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5b17bbef85e423a93fa5fd6cbb18d82abb2ff359/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
