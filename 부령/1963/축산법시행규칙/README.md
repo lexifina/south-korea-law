@@ -31,3 +31,4 @@
 | 1990-01-19 | 농림수산부령 제1038호, 1990. 1. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/20cc8e19b2ff551e53df562f874f2e2f3c72277b/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1994-06-29 | 농림수산부령 제1146호, 1994. 6. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f5ec548b7b2adc8f17a2c110f48ed63094e41cdf/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1995-01-23 | 농림수산부령 제1168호, 1995. 1. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/121aa38145251a3ca373c96327c8dc384e5d05c4/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1995-07-28 | 농림수산부령 제1203호, 1995. 7. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/adc086e3a5d78ae8facae3060a1b363281e12256/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
