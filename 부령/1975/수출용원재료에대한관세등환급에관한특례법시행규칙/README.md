@@ -1,0 +1,7 @@
+# 수출용원재료에대한관세등환급에관한특례법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007591&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1975-07-01 | 재무부령 제1099호, 1975. 4. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c15383c330db0465dd4b966e92f6d9072cf8398e/kr/%EC%88%98%EC%B6%9C%EC%9A%A9%EC%9B%90%EC%9E%AC%EB%A3%8C%EC%97%90%EB%8C%80%ED%95%9C%EA%B4%80%EC%84%B8%EB%93%B1%ED%99%98%EA%B8%89%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%A1%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
