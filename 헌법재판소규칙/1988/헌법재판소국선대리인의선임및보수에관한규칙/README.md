@@ -1,0 +1,7 @@
+# 헌법재판소국선대리인의선임및보수에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006085&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1988-10-15 | 헌법재판소규칙 제6호, 1988. 10. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e15cc7aa5b9dc9dd363922d53e931bd789838563/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B5%AD%EC%84%A0%EB%8C%80%EB%A6%AC%EC%9D%B8%EC%9D%98%EC%84%A0%EC%9E%84%EB%B0%8F%EB%B3%B4%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
