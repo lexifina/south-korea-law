@@ -1,0 +1,7 @@
+# 신항만건설촉진법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004113&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-04-15 | 대통령령 제15352호, 1997. 4. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8017e3c60518f41ebce43d159c95ff1e77235884/kr/%EC%8B%A0%ED%95%AD%EB%A7%8C%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
