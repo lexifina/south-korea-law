@@ -1,0 +1,7 @@
+# 건설근로자의고용개선등에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006173&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-01-01 | 노동부령 제120호, 1997. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2e0aad44abbc2ce23b71da4df2a5a3fed385cfde/kr/%EA%B1%B4%EC%84%A4%EA%B7%BC%EB%A1%9C%EC%9E%90%EC%9D%98%EA%B3%A0%EC%9A%A9%EA%B0%9C%EC%84%A0%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
