@@ -1,0 +1,7 @@
+# 축산법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008486&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-12-23 | 농림부령 제149호, 1963. 12. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f2fa3bd2d6c32920b50f9be57b72a4bc482f159c/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
