@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1976-04-24 | 대통령령 제8103호, 1976. 4. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4cd5150b2aafd934d4c9929bb04d2b3d8ef905e7/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1977-04-10 | 대통령령 제8521호, 1977. 3. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/304f3befbbcc100bc4fb7c341254b5e73cba638f/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
