@@ -1,0 +1,7 @@
+# 한국보건산업진흥원법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005440&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-02-05 | 대통령령 제16105호, 1999. 2. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0cde290a69e5aea8f046439b73a1f8ad0820cc7e/kr/%ED%95%9C%EA%B5%AD%EB%B3%B4%EA%B1%B4%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
