@@ -1,0 +1,7 @@
+# 농어가목돈마련저축에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003212&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1986-05-13 | 대통령령 제11895호, 1986. 5. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d3da1a871193008f31c2fe3cba1b3c282fddde60/kr/%EB%86%8D%EC%96%B4%EA%B0%80%EB%AA%A9%EB%8F%88%EB%A7%88%EB%A0%A8%EC%A0%80%EC%B6%95%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
