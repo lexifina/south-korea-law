@@ -1,0 +1,7 @@
+# 국적법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002922&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1951-11-18 | 대통령령 제567호, 1951. 11. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f44487eea319c266d0c24ef0602737ad5ba5b673/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
