@@ -1,0 +1,7 @@
+# 산업재해보상보험법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007373&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-07-01 | 보건사회부령 제139호, 1964. 6. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b35801276fb71778ef50c5782f5edcdc9490800e/kr/%EC%82%B0%EC%97%85%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
