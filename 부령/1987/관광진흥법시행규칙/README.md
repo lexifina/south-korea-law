@@ -7,3 +7,4 @@
 | 1987-07-07 | 교통부령 제857호, 1987. 7. 7. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/19ef28c23a790a4170a8539e9ca8b3aacd192ec9/kr/%EA%B4%80%EA%B4%91%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1987-11-11 | 교통부령 제870호, 1987. 11. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cdd5c6022964f9c867bc0d86cff78ecafe389e63/kr/%EA%B4%80%EA%B4%91%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1989-03-07 | 교통부령 제900호, 1989. 3. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0e614defda810b26153de50ee5bc0e6a90eb4133/kr/%EA%B4%80%EA%B4%91%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1989-07-13 | 교통부령 제910호, 1989. 7. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8f1228da7a0bb19b8f9e869c95a3334bbd69c0c0/kr/%EA%B4%80%EA%B4%91%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
