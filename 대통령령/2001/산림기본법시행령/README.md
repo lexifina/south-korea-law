@@ -1,0 +1,7 @@
+# 산림기본법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009266&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2002-01-01 | 대통령령 제17451호, 2001. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/64b408e44866c51bb4f4c3f11a25c650328edc35/kr/%EC%82%B0%EB%A6%BC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
