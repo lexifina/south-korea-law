@@ -11,3 +11,4 @@
 | 1998-01-08 | 해양수산부령 제41호, 1998. 1. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2b68455ae6f870fb368bbac906f42d0a71fe63d9/kr/%ED%95%AD%EB%A7%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-05-21 | 해양수산부령 제119호, 1999. 5. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c638bd19330981c5b52de7425f0edc7889c2ecc7/kr/%ED%95%AD%EB%A7%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-09-30 | 해양수산부령 제143호, 1999. 9. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/516c1cc12509ae4963b4cb14b1844c1b725bb023/kr/%ED%95%AD%EB%A7%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2000-08-14 | 해양수산부령 제173호, 2000. 8. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fd7608c20fed1ba79cc02102b60a8c0b84299e4c/kr/%ED%95%AD%EB%A7%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
