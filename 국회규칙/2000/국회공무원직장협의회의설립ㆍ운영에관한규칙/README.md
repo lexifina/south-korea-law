@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-10-13 | 국회규칙 제112호, 2000. 10. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cd4d8fb24c8bbdc096a64382a5852e7fcaed7ac5/kr/%EA%B5%AD%ED%9A%8C%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A7%81%EC%9E%A5%ED%98%91%EC%9D%98%ED%9A%8C%EC%9D%98%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
+| 2003-10-28 | 국회규칙 제123호, 2003. 10. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3d443b5b13a2c8eb2071bcd98bdd1172721b85c0/kr/%EA%B5%AD%ED%9A%8C%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A7%81%EC%9E%A5%ED%98%91%EC%9D%98%ED%9A%8C%EC%9D%98%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
