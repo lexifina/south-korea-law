@@ -11,3 +11,4 @@
 | 1991-02-01 | 대통령령 제13282호, 1991. 2. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/666eff9cd25c9298e9d18a7b05e9bae3c8be05fc/kr/%EC%9E%AC%ED%95%B4%EA%B5%AC%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1994-12-23 | 대통령령 제14438호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3ecd2b349887be8adde704c3cc21c19cb386805b/kr/%EC%9E%AC%ED%95%B4%EA%B5%AC%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1994-12-23 | 대통령령 제14446호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/04f345bb5d39f3657fa56fc17299273d2ee6d693/kr/%EC%9E%AC%ED%95%B4%EA%B5%AC%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1994-12-23 | 대통령령 제14447호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2924aa4b5def9e00ff3a00d57ada21d13cd276b5/kr/%EC%9E%AC%ED%95%B4%EA%B5%AC%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
