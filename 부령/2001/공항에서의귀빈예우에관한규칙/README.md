@@ -1,0 +1,7 @@
+# 공항에서의귀빈예우에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006774&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-03-29 | 건설교통부령 제274호, 2001. 3. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/16f1391e3da721fc48391a76a404dd3b8d116973/kr/%EA%B3%B5%ED%95%AD%EC%97%90%EC%84%9C%EC%9D%98%EA%B7%80%EB%B9%88%EC%98%88%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
