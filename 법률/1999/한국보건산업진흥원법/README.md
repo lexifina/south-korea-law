@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1999-01-21 | 법률 제5671호, 1999. 1. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/91d9428ebdc54dd1053f06405a4cb6768038da41/kr/%ED%95%9C%EA%B5%AD%EB%B3%B4%EA%B1%B4%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2004-05-30 | 법률 제6909호, 2003. 5. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7bc3d8e20d9d5f706151d4f49587688f96237434/kr/%ED%95%9C%EA%B5%AD%EB%B3%B4%EA%B1%B4%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
