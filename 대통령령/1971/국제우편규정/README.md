@@ -1,0 +1,7 @@
+# 국제우편규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002937&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1971-07-01 | 대통령령 제5690호, 1971. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3568aa484f8ddf5a2f85839db4d2f8f6d8848bc0/kr/%EA%B5%AD%EC%A0%9C%EC%9A%B0%ED%8E%B8%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
