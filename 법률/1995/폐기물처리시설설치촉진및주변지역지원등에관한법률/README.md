@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-07-06 | 법률 제4907호, 1995. 1. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e27057c9fbaa6b1cb0e68a7084e843ad380f843a/kr/%ED%8F%90%EA%B8%B0%EB%AC%BC%EC%B2%98%EB%A6%AC%EC%8B%9C%EC%84%A4%EC%84%A4%EC%B9%98%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A3%BC%EB%B3%80%EC%A7%80%EC%97%AD%EC%A7%80%EC%9B%90%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
+| 1998-01-01 | 법률 제5396호, 1997. 8. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c560f47a09f14ddb5fb104e8913344751dd7562e/kr/%ED%8F%90%EA%B8%B0%EB%AC%BC%EC%B2%98%EB%A6%AC%EC%8B%9C%EC%84%A4%EC%84%A4%EC%B9%98%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A3%BC%EB%B3%80%EC%A7%80%EC%97%AD%EC%A7%80%EC%9B%90%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
