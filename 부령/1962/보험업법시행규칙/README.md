@@ -1,0 +1,7 @@
+# 보험업법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007282&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-04-17 | 재무부령 제252호, 1962. 4. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/48b5b7c6a3f786b0cabf398c54193e12f3ae594a/kr/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
