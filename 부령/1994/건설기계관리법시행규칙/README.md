@@ -1,0 +1,7 @@
+# 건설기계관리법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006174&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-03-24 | 건설부령 제550호, 1994. 3. 24. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/22268c1768692ec26f0c4f7ed67cc443961261a6/kr/%EA%B1%B4%EC%84%A4%EA%B8%B0%EA%B3%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
