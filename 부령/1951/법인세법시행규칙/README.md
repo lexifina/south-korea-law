@@ -87,3 +87,4 @@
 | 2003-03-26 | 재정경제부령 제307호, 2003. 3. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fde890f21494e7a03c6ceb4e1fcb7cb6ee6d5691/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2003-12-15 | 건설교통부령 제382호, 2003. 12. 15. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fc139651a6dc71124c4f65be8905b23909baf19a/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2004-03-01 | 재정경제부령 제352호, 2004. 2. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bf43105bb41c73ef9ba0f60e6745419295348465/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2004-03-05 | 재정경제부령 제356호, 2004. 3. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8abb93265d21a3fb11d4cc51ac6d67a714b5afd6/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
