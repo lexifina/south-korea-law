@@ -1,0 +1,7 @@
+# 서울대학교치과병원설치법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009647&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-05-30 | 대통령령 제18307호, 2004. 3. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e512054d445befe1d17e912cfce7cfda919d3c3a/kr/%EC%84%9C%EC%9A%B8%EB%8C%80%ED%95%99%EA%B5%90%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90%EC%84%A4%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
