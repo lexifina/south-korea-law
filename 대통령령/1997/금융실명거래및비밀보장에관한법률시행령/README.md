@@ -1,0 +1,7 @@
+# 금융실명거래및비밀보장에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003086&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-12-31 | 대통령령 제15604호, 1997. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7273e3255ac962aa9c204565521f57ea48690b26/kr/%EA%B8%88%EC%9C%B5%EC%8B%A4%EB%AA%85%EA%B1%B0%EB%9E%98%EB%B0%8F%EB%B9%84%EB%B0%80%EB%B3%B4%EC%9E%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
