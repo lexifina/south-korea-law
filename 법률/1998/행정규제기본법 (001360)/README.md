@@ -1,0 +1,7 @@
+# 행정규제기본법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001360&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-02-28 | 법률 제5529호, 1998. 2. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/483dc81151e6c8fd535f481fe1d9ca8e92919e80/kr/%ED%96%89%EC%A0%95%EA%B7%9C%EC%A0%9C%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
