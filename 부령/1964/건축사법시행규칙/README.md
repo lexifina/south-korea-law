@@ -14,3 +14,4 @@
 | 1982-08-24 | 건설부령 제336호, 1982. 8. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/664271b00ed536688a3d5c6397e502855fedba2e/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1985-07-12 | 건설부령 제389호, 1985. 7. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9941ba9fc4f014107279201967605133e29297ae/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1988-10-14 | 건설부령 제441호, 1988. 10. 14. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7f175db90279e3264bd35d1c85c7a04c70412bed/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1989-07-24 | 건설부령 제451호, 1989. 7. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ab5d16d0189f877ab42da537926a2dc5cfa7e3d1/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
