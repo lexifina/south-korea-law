@@ -1,0 +1,7 @@
+# 가사소송수수료규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005695&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-01-01 | 대법원규칙 제1140호, 1990. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8cf63bf4b78e036f7e0bd22662ccfcbc23da9c99/kr/%EA%B0%80%EC%82%AC%EC%86%8C%EC%86%A1%EC%88%98%EC%88%98%EB%A3%8C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
