@@ -1,0 +1,7 @@
+# 자동차관리의특례에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007930&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-10-17 | 교통부령 제868호, 1987. 10. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/239f3c5b594a7e8508ea59a4fa2a81e83a6e694b/kr/%EC%9E%90%EB%8F%99%EC%B0%A8%EA%B4%80%EB%A6%AC%EC%9D%98%ED%8A%B9%EB%A1%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
