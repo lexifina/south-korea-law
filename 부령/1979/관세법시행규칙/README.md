@@ -68,3 +68,4 @@
 | 1996-07-01 | 총리령 제572호, 1996. 6. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e94f63b965b785e90f522b08c78f087df5d24c78/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-01-01 | 총리령 제607호, 1996. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d23a2ed50d7b4e7edc3cd3720f8aa7bfda3662cd/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-07-01 | 총리령 제643호, 1997. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ce810bf3736b4fc9e9ad9d4fd37414da55b44ca0/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1997-08-21 | 총리령 제651호, 1997. 8. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f651df4ccdba18f52a13b5c0e3b3569fb12f8b7d/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
