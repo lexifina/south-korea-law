@@ -1,0 +1,7 @@
+# 성매매알선등행위의처벌에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009820&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-12-10 | 법무부령 제560호, 2004. 12. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8042f581f23a5b3c360256cbd6a899db5f84b817/kr/%EC%84%B1%EB%A7%A4%EB%A7%A4%EC%95%8C%EC%84%A0%EB%93%B1%ED%96%89%EC%9C%84%EC%9D%98%EC%B2%98%EB%B2%8C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
