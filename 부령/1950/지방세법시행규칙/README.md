@@ -59,3 +59,4 @@
 | 1999-01-01 | 행정자치부령 제25호, 1998. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/27e44a581452e34cb9ba70119ee0a6254e0aeba2/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2000-01-01 | 행정자치부령 제81호, 1999. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2ccda2d50e2c7b70ff4a845e9a0c0e37bc8584d3/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2001-01-01 | 행정자치부령 제116호, 2000. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/747bce07341674cfcbfa8b24b98c72479fe4ce83/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2001-05-01 | 행정자치부령 제133호, 2001. 4. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a45f8225e99242d9a1ca4e7565b662f96b8d47a5/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
