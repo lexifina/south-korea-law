@@ -1,0 +1,7 @@
+# 재외동포의출입국과법적지위에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008011&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-12-03 | 법무부령 제490호, 1999. 12. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4e9375b67deecb6e17f9830f468fa20843960d45/kr/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%9D%98%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B3%BC%EB%B2%95%EC%A0%81%EC%A7%80%EC%9C%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
