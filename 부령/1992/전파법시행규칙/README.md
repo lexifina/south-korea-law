@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1992-07-25 | 체신부령 제845호, 1992. 7. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8cda8b32cd0e46b1f1e9110b0cdefe772d734e08/kr/%EC%A0%84%ED%8C%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1993-10-27 | 체신부령 제865호, 1993. 10. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/230cb5d63b518d19bb3297b14d9442655ef7272c/kr/%EC%A0%84%ED%8C%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1996-01-30 | 정보통신부령 제15호, 1996. 1. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c74f8686c7aea22cb1b27321848c45c2e5231f04/kr/%EC%A0%84%ED%8C%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
