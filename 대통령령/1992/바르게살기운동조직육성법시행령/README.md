@@ -1,0 +1,7 @@
+# 바르게살기운동조직육성법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003551&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-02-29 | 대통령령 제13599호, 1992. 2. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b39f6bd0ab5160c1095ae6cb5d27f44f25d51be7/kr/%EB%B0%94%EB%A5%B4%EA%B2%8C%EC%82%B4%EA%B8%B0%EC%9A%B4%EB%8F%99%EC%A1%B0%EC%A7%81%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
