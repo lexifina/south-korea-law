@@ -1,0 +1,7 @@
+# 군무회의규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006804&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1979-04-10 | 국방부령 제310호, 1979. 4. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/052cbd18dea4549b5dfcfea0a2faa5d6603f6654/kr/%EA%B5%B0%EB%AC%B4%ED%9A%8C%EC%9D%98%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
