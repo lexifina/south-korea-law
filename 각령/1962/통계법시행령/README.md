@@ -1,0 +1,7 @@
+# 통계법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005288&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-03-10 | 각령 제512호, 1962. 3. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f799903b740d8a68e716606f7f5fe64aa562f306/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
