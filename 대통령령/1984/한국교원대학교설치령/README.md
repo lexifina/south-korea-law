@@ -1,0 +1,7 @@
+# 한국교원대학교설치령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005415&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1984-03-15 | 대통령령 제11382호, 1984. 3. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/182bd3699335435eefb734f72059d9a8e38628f0/kr/%ED%95%9C%EA%B5%AD%EA%B5%90%EC%9B%90%EB%8C%80%ED%95%99%EA%B5%90%EC%84%A4%EC%B9%98%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
