@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1970-11-08 | 법률 제2229호, 1970. 8. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b727a49e54164d88df6859e155c5889f958c3033/kr/%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1976-12-31 | 법률 제2972호, 1976. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/55c0786dd58a063ed148def5b2e3d97c03b13c37/kr/%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
