@@ -1,0 +1,7 @@
+# 신용협동조합법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004108&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1972-09-01 | 대통령령 제6341호, 1972. 9. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ff48c5c4ba3103246d9b718758557c8b04c090e7/kr/%EC%8B%A0%EC%9A%A9%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
