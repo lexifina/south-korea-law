@@ -1,0 +1,7 @@
+# 기술사법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003115&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-05-27 | 대통령령 제1819호, 1964. 5. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7440b46dc39f6bd179b863f8963a9e70fbf34515/kr/%EA%B8%B0%EC%88%A0%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
