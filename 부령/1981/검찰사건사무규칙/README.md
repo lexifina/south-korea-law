@@ -1,0 +1,7 @@
+# 검찰사건사무규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006204&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-01-01 | 법무부령 제230호, 1981. 12. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5db18e442b69bab7741c7b74cfbb6a06946e584f/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EC%82%AC%EA%B1%B4%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
