@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1949-12-20 | 법률 제81호, 1949. 12. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/88ef5e18c4685ccd5e7065e898ec9a5e26a57d83/kr/%EA%B2%80%EC%B0%B0%EC%B2%AD%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1962-08-20 | 법률 제1130호, 1962. 8. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/65ac5a8482b20c7111341ecf9a66f5e1e814e0a3/kr/%EA%B2%80%EC%B0%B0%EC%B2%AD%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
