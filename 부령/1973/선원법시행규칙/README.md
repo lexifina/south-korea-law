@@ -14,3 +14,4 @@
 | 1985-12-20 | 교통부령 제830호, 1985. 12. 20. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6979a625745651d3ac3b589f3f1f975f2d5d64c9/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1987-12-07 | 교통부령 제871호, 1987. 12. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8e3a2bce468c756939c7ca395172e5ddf389c3e2/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1988-11-08 | 교통부령 제891호, 1988. 11. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2e4fad5378d118c4b8cc7846200ceddd6674ac7e/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1990-01-03 | 교통부령 제917호, 1990. 1. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b723a40b450c47ee1029ad73e3e92ee4eaf0024b/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
