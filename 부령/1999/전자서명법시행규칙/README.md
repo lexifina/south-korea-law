@@ -1,0 +1,7 @@
+# 전자서명법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008089&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-08-12 | 정보통신부령 제81호, 1999. 8. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fc18373d5db268cf7060c3b6ecbee58023c283b/kr/%EC%A0%84%EC%9E%90%EC%84%9C%EB%AA%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
