@@ -1,0 +1,7 @@
+# 해운법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008695&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1993-06-23 | 교통부령 제1004호, 1993. 6. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/95872b8e97fc577842cd30796e2b2a8b6e6c713a/kr/%ED%95%B4%EC%9A%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
