@@ -1,0 +1,7 @@
+# 건널목개량촉진법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002101&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1973-10-11 | 대통령령 제6902호, 1973. 10. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/00a82bf52fd89b2aecb925cbded4f80be8ba10af/kr/%EA%B1%B4%EB%84%90%EB%AA%A9%EA%B0%9C%EB%9F%89%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
