@@ -29,3 +29,4 @@
 | 2001-09-29 | 대통령령 제17381호, 2001. 9. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ff36986139d3cfc0f9d0aa29bbdf1f47dc1690f/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2002-08-08 | 대통령령 제17698호, 2002. 8. 8. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/93ae3a7cd6518d2877dcef5f993cc598b35d063f/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2003-01-01 | 대통령령 제17854호, 2002. 12. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/926c58ae2a6ff9027c80c0d913129d5c5a7578fb/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2003-07-01 | 대통령령 제18039호, 2003. 6. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dc5a2ef5b7fc5ba2a4d19a1f9743dfad58bfe32d/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
