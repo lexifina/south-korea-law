@@ -20,3 +20,4 @@
 | 1980-12-22 | 건설부령 제279호, 1980. 12. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e2e94313e1cb4a9a9dfc78c46679fe75bd91d1fd/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1982-10-30 | 건설부령 제340호, 1982. 10. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/44e45342448158dca53d706bd210ea7da498b056/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1984-03-28 | 건설부령 제366호, 1984. 3. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/098e03b10484b234aa8a81e002b15b9ad4f80409/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1984-12-15 | 건설부령 제378호, 1984. 12. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/78e5850dacc63e3979a05139f42dfbd4feba13fc/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
