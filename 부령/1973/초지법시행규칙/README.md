@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1973-08-21 | 농수산부령 제540호, 1973. 8. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3370f24b6467f6ca7f2b4cca5a3d5afa159d33d7/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1980-06-10 | 농수산부령 제788호, 1980. 6. 10. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f6543ac74e3938b6583e019b564b8d9913fe95e2/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1981-04-21 | 농수산부령 제825호, 1981. 4. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/65e3da5c84229fd9b8ac2fd4dc973f28a21dda80/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
