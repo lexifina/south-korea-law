@@ -1,0 +1,7 @@
+# 평생교육법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003751&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-03-13 | 대통령령 제16750호, 2000. 3. 13. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/460c8564cf47f250841cd4f5e916da7b27e12a50/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
