@@ -1,0 +1,7 @@
+# 한국마사회법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008613&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-02-10 | 문화체육부령 제19호, 1995. 1. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0295c9058d2e2a30b6e0227744945c69c95d86ba/kr/%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
