@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1991-02-01 | 대통령령 제13280호, 1991. 2. 1. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/69f91a76f9cdede0d9d1d77d313f7cff3f17012d/kr/%EA%B5%AD%EB%B0%A9%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
 | 1991-03-28 | 대통령령 제13335호, 1991. 3. 28. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4ac51f280b337836a6d97afe057c319f79fc28c6/kr/%EA%B5%AD%EB%B0%A9%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1992-07-09 | 대통령령 제13694호, 1992. 7. 9. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/775aaaf5a27ec589c9c2ed16832613f15d107890/kr/%EA%B5%AD%EB%B0%A9%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
