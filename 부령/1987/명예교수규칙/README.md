@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1987-12-30 | 문교부령 제561호, 1987. 12. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f78780e13d9e22cef10e0d7792cb336c07478b2/kr/%EB%AA%85%EC%98%88%EA%B5%90%EC%88%98%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
 | 1991-03-16 | 교육부령 제594호, 1991. 3. 16. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/125526ac70699c4c100e137e282c9bd29252c3c7/kr/%EB%AA%85%EC%98%88%EA%B5%90%EC%88%98%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
+| 1993-01-26 | 교육부령 제627호, 1993. 1. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b7c2c1876b456bc27ba5b4e3071d83148ae8e7e0/kr/%EB%AA%85%EC%98%88%EA%B5%90%EC%88%98%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
