@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1961-06-20 | 법률 제625호, 1961. 6. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/919741fc2fdbecde7b9df4f8525827ba0e884194/kr/%ED%8F%AD%EB%A0%A5%ED%96%89%EC%9C%84%EB%93%B1%EC%B2%98%EB%B2%8C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0%28%EB%B2%95%EB%A5%A0%29.md) |
+| 1962-07-14 | 법률 제1108호, 1962. 7. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d683b19972a229f7cc243b328e39a4ad03c7506c/kr/%ED%8F%AD%EB%A0%A5%ED%96%89%EC%9C%84%EB%93%B1%EC%B2%98%EB%B2%8C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0%28%EB%B2%95%EB%A5%A0%29.md) |
