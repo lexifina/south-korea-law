@@ -1,0 +1,7 @@
+# 법원조사관등규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009548&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2003-09-03 | 대법원규칙 제1841호, 2003. 9. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/45b9d7e1bb6b56324723f8723a602879152b3d32/kr/%EB%B2%95%EC%9B%90%EC%A1%B0%EC%82%AC%EA%B4%80%EB%93%B1%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
