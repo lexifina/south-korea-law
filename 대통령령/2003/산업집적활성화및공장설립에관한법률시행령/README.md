@@ -1,0 +1,7 @@
+# 산업집적활성화및공장설립에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002351&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2003-07-01 | 대통령령 제18039호, 2003. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f321f9f89f271328c5377931fa667302952b32c2/kr/%EC%82%B0%EC%97%85%EC%A7%91%EC%A0%81%ED%99%9C%EC%84%B1%ED%99%94%EB%B0%8F%EA%B3%B5%EC%9E%A5%EC%84%A4%EB%A6%BD%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
