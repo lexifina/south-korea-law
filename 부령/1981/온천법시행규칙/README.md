@@ -10,3 +10,4 @@
 | 2000-06-16 | 행정자치부령 제99호, 2000. 6. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/43992fc29115edeed9bdae63630a49a56b448efc/kr/%EC%98%A8%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2001-06-27 | 행정자치부령 제137호, 2001. 6. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6e2bcd3f31fe435abb0e526935827b834266de0e/kr/%EC%98%A8%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2003-12-30 | 행정자치부령 제212호, 2003. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e397b2813a5a2f30761bbf53dd585753bbdd592c/kr/%EC%98%A8%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2005-02-11 | 행정자치부령 제267호, 2005. 2. 11. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/79a46f21c6b5e51a8df2358e249dfe0e6937a2b2/kr/%EC%98%A8%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
