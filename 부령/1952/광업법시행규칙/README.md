@@ -26,3 +26,4 @@
 | 1995-06-08 | 통상산업부령 제11호, 1995. 5. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/93a78c069b76d105fbade275bd8bd2488f128b1f/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-12-02 | 산업자원부령 제91호, 1999. 12. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f6ddfe55962267fa6b7f8fc077e6dd7cf5bdf3d4/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2002-08-08 | 산업자원부령 제174호, 2002. 8. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa2224f4bad8b62741be6718e7733ebff0ce1056/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2004-07-30 | 산업자원부령 제242호, 2004. 7. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/56db9ae5a700ec3b92d5be32f827b0cb71770074/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
