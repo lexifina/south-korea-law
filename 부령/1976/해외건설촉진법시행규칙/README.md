@@ -1,0 +1,7 @@
+# 해외건설촉진법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008684&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1976-05-13 | 건설부령 제171호, 1976. 5. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e9c5b44af9af0669e61d369b3a1fcf7246ca498d/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
