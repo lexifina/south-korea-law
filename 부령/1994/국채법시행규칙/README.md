@@ -1,0 +1,7 @@
+# 국채법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006788&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-01-21 | 재무부령 제1961호, 1994. 1. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/664c79a5d1ab9349ce2a9dff970b35b0c0650cf7/kr/%EA%B5%AD%EC%B1%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
