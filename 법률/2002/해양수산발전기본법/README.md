@@ -1,0 +1,7 @@
+# 해양수산발전기본법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009323&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2002-11-14 | 법률 제6700호, 2002. 5. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/147da374c74362aab61fb8691da8d1390b5b9092/kr/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B0%9C%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
