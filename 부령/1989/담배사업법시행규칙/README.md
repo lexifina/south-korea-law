@@ -8,3 +8,4 @@
 | 1992-07-24 | 재무부령 제1890호, 1992. 7. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/18149326ccdb9cff683c10da75dea783e2065e17/kr/%EB%8B%B4%EB%B0%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1993-08-12 | 재무부령 제1944호, 1993. 8. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cc8cea66b2d1ba010be3fe81696a411ca2d4cdb4/kr/%EB%8B%B4%EB%B0%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1993-12-31 | 재무부령 제1960호, 1993. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/843ec7cf4b757de481157621c933b72ccbb0ad69/kr/%EB%8B%B4%EB%B0%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1996-07-09 | 총리령 제579호, 1996. 7. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/caaf42156b7847aa13c2782ccefd5321163d32a5/kr/%EB%8B%B4%EB%B0%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
