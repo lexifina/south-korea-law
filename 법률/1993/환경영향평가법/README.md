@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1993-12-12 | 법률 제4567호, 1993. 6. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bece4ee226ebb6110284ce37e0443fe728510e21/kr/%ED%99%98%EA%B2%BD%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1997-09-08 | 법률 제5302호, 1997. 3. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/599315b2081bc5831de1ec250a830b8eba2dc1b5/kr/%ED%99%98%EA%B2%BD%EC%98%81%ED%96%A5%ED%8F%89%EA%B0%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
