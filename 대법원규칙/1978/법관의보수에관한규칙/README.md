@@ -1,0 +1,7 @@
+# 법관의보수에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005786&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1978-01-01 | 대법원규칙 제639호, 1978. 1. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b95414f5c0fc1cf97090e71f2d97d24b49d5327a/kr/%EB%B2%95%EA%B4%80%EC%9D%98%EB%B3%B4%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
