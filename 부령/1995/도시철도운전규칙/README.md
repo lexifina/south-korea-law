@@ -1,0 +1,7 @@
+# 도시철도운전규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007102&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-07-27 | 건설교통부령 제23호, 1995. 7. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/21259b17d234971b323039edfdbeafbdf9b38e94/kr/%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%EC%9A%B4%EC%A0%84%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
