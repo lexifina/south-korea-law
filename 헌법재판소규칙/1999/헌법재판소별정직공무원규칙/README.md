@@ -1,0 +1,7 @@
+# 헌법재판소별정직공무원규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006091&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-04-20 | 헌법재판소규칙 제103호, 1999. 4. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6260bb6495a8f329c1e68a45bdad916d2487981d/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EB%B3%84%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
