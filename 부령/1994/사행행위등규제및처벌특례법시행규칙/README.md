@@ -1,0 +1,7 @@
+# 사행행위등규제및처벌특례법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007334&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-08-03 | 내무부령 제623호, 1994. 8. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/42c8be673889974447e877725c5852dbdaa7a3a9/kr/%EC%82%AC%ED%96%89%ED%96%89%EC%9C%84%EB%93%B1%EA%B7%9C%EC%A0%9C%EB%B0%8F%EC%B2%98%EB%B2%8C%ED%8A%B9%EB%A1%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
