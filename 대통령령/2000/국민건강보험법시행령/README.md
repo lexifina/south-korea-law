@@ -1,0 +1,7 @@
+# 국민건강보험법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002813&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-07-01 | 대통령령 제16853호, 2000. 6. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cccc12b8a2ae421168edb13a50d241db2b5617c2/kr/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
