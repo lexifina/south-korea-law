@@ -1,0 +1,7 @@
+# 사도법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007312&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-04-12 | 경제기획원령 제9호, 1962. 4. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/66ae1ac9a9c143d9bc6d4c1c5fcfdd51f2c9cb8e/kr/%EC%82%AC%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
