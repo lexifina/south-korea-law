@@ -1,0 +1,7 @@
+# 조세범처벌절차법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004914&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1951-06-07 | 대통령령 제511호, 1951. 7. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7241fdc678f4331207b6351e5ece008222ba2fd3/kr/%EC%A1%B0%EC%84%B8%EB%B2%94%EC%B2%98%EB%B2%8C%EC%A0%88%EC%B0%A8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
