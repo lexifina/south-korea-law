@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1969-06-12 | 보건사회부령 제276호, 1969. 6. 12. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ea0c7ea95fa3882f57a19c3783dc40b40a580f6f/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1970-08-28 | 보건사회부령 제355호, 1970. 8. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/95b78a37942333569d45c5f628e1ebee00e35027/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
