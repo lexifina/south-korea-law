@@ -1,0 +1,7 @@
+# 공군본부직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002274&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1949-10-01 | 대통령령 제254호, 1949. 10. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/468b91ba2c42f5f8eb07207b45a9a13cf81b0889/kr/%EA%B3%B5%EA%B5%B0%EB%B3%B8%EB%B6%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
