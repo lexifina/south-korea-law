@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1973-07-05 | 교통부령 제449호, 1973. 7. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d8e7f749dd1cddf507013195aba3126f97b1243e/kr/%EA%B4%80%EA%B4%91%EC%A7%84%ED%9D%A5%EA%B0%9C%EB%B0%9C%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1977-09-30 | 교통부령 제581호, 1977. 9. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d3fae9837e77bd9d8b8bf4d29647011b1410ff99/kr/%EA%B4%80%EA%B4%91%EC%A7%84%ED%9D%A5%EA%B0%9C%EB%B0%9C%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
