@@ -1,0 +1,7 @@
+# 수의사법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007570&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1957-06-05 | 농림부령 제53호, 1957. 6. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b63c18de78863f4e0c5553faed9a5dec1228fdf1/kr/%EC%88%98%EC%9D%98%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
