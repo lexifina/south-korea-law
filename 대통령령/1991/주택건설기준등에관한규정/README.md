@@ -1,0 +1,7 @@
+# 주택건설기준등에관한규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004948&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-03-16 | 대통령령 제13252호, 1991. 1. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/55a4ba502a377391eb00cc2067854d15b87637bc/kr/%EC%A3%BC%ED%83%9D%EA%B1%B4%EC%84%A4%EA%B8%B0%EC%A4%80%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
