@@ -1,0 +1,7 @@
+# 징발재산정리에관한특별조치법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005167&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-02-28 | 대통령령 제4690호, 1970. 2. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/19af8e9c9b09aaefeecc71d37b0c469756cba73d/kr/%EC%A7%95%EB%B0%9C%EC%9E%AC%EC%82%B0%EC%A0%95%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
