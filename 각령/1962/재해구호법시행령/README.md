@@ -1,0 +1,7 @@
+# 재해구호법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004678&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-01-01 | 각령 제1072호, 1962. 12. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/77542ef8ed93cd2a0fea3a9367da487c5c1d3806/kr/%EC%9E%AC%ED%95%B4%EA%B5%AC%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
