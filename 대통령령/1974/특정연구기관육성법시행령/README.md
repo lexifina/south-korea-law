@@ -1,0 +1,7 @@
+# 특정연구기관육성법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005329&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1974-06-13 | 대통령령 제7178호, 1974. 6. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eccf9c29b7c435c94f4a38859de8a1b216f86dbf/kr/%ED%8A%B9%EC%A0%95%EC%97%B0%EA%B5%AC%EA%B8%B0%EA%B4%80%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
