@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1991-04-08 | 건설부령 제477호, 1991. 4. 8. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0390aaa73ba0639956a75ecdcc273ff34ac5d41c/kr/%ED%91%9C%EC%A4%80%EC%84%A4%EA%B3%84%EB%8F%84%EC%84%9C%EB%93%B1%EC%9D%98%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
+| 1996-02-09 | 건설교통부령 제52호, 1996. 2. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d7ea4b2437343737e853b4e55c3f8f1128ce634/kr/%ED%91%9C%EC%A4%80%EC%84%A4%EA%B3%84%EB%8F%84%EC%84%9C%EB%93%B1%EC%9D%98%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
