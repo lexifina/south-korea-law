@@ -22,3 +22,4 @@
 | 1999-08-21 | 건설교통부령 제207호, 1999. 8. 21. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9c9f49bcf3e4121e79df4d999effc63c2714e619/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2001-08-04 | 건설교통부령 제291호, 2001. 8. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/59b49a9bac68a047c075bd791b7282ba73fda6d8/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2004-07-30 | 건설교통부령 제406호, 2004. 7. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/451dbfc207c1de28b8b9a38e7076c7e68728d4c5/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2004-11-29 | 건설교통부령 제411호, 2004. 11. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/32196251d74b3ce4c0532d256c79b4998957c782/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
