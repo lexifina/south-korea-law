@@ -1,0 +1,7 @@
+# 새마을운동조직육성법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003831&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-03-02 | 대통령령 제10226호, 1981. 3. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2b0ac5b631215ab8def7079680c3339a7af1354a/kr/%EC%83%88%EB%A7%88%EC%9D%84%EC%9A%B4%EB%8F%99%EC%A1%B0%EC%A7%81%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
