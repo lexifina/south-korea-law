@@ -1,0 +1,7 @@
+# 군무원인사법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006803&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-10-27 | 국방부령 제348호, 1982. 10. 27. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eb1e67376427a1c92d2bd5887da67815a4d96972/kr/%EA%B5%B0%EB%AC%B4%EC%9B%90%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
