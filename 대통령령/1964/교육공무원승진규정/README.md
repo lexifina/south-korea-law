@@ -1,0 +1,7 @@
+# 교육공무원승진규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002580&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-07-08 | 대통령령 제1863호, 1964. 7. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/92791c44f611ab7773037a24f6123e07ee1d7cb5/kr/%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%8A%B9%EC%A7%84%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
