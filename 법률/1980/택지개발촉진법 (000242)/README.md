@@ -1,0 +1,7 @@
+# 택지개발촉진법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000242&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-01-01 | 법률 제3315호, 1980. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2cd116eb0e34f6be16f2fa8bc7e361d151cf56c9/kr/%ED%83%9D%EC%A7%80%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
