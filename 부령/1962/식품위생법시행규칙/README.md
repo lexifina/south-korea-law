@@ -1,0 +1,7 @@
+# 식품위생법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007634&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-10-10 | 보건사회부령 제91호, 1962. 10. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e046fee13f042daac08db8fc6f1539c32186b965/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
