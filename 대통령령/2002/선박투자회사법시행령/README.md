@@ -1,0 +1,7 @@
+# 선박투자회사법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009358&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2002-09-26 | 대통령령 제17750호, 2002. 9. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7f25b685903d55175e36ac7bcbd603ef4a64f547/kr/%EC%84%A0%EB%B0%95%ED%88%AC%EC%9E%90%ED%9A%8C%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
