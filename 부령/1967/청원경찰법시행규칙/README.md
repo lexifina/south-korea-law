@@ -13,3 +13,4 @@
 | 1991-09-19 | 내무부령 제543호, 1991. 9. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8cca7a4e8c3c3e01d8d529f066fcb2e52be69255/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1994-10-01 | 내무부령 제627호, 1994. 10. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/038f29f1ad395960fc87ad72695221de795e80e7/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-12-15 | 내무부령 제726호, 1997. 12. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4a2b8895d67ca37f1facdb218ff05d82481a7d9a/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-10-02 | 행정자치부령 제68호, 1999. 10. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c2b48d8de1eda722c2553afe468d874fb76b95cc/kr/%EC%B2%AD%EC%9B%90%EA%B2%BD%EC%B0%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
