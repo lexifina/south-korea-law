@@ -7,3 +7,4 @@
 | 1962-03-09 | 법률 제1030호, 1962. 3. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/32add9cc5eab03b5cedf9b28bc535f24987ef2f6/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1963-02-09 | 법률 제1271호, 1963. 2. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/54c851d10c1c6cd163bee370cdba1c8e4cdbfc9b/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1963-12-06 | 법률 제1439호, 1963. 11. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9b07c3e715b1f518e58e091bd3f1f4048193b5d5/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1973-02-16 | 법률 제2531호, 1973. 2. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d8343c45f88c10bce5f8fa18445c434b7e855f95/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
