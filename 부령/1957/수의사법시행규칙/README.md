@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1957-06-05 | 농림부령 제53호, 1957. 6. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b63c18de78863f4e0c5553faed9a5dec1228fdf1/kr/%EC%88%98%EC%9D%98%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1959-01-01 | 농림부령 제69호, 1958. 12. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/84551c22898ee44248a6f54cd31b608b721a98e3/kr/%EC%88%98%EC%9D%98%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1962-04-25 | 농림부령 제93호, 1962. 4. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9a814eb0c2116ee5dfff4b6a841046b108e47f71/kr/%EC%88%98%EC%9D%98%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
