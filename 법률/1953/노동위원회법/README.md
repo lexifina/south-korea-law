@@ -1,0 +1,7 @@
+# 노동위원회법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000138&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1953-03-08 | 법률 제281호, 1953. 3. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3c00a15522cb808dd1f834568fe0b2620ecff6b8/kr/%EB%85%B8%EB%8F%99%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
