@@ -1,0 +1,7 @@
+# 화염병사용등의처벌에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001134&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-07-07 | 법률 제4129호, 1989. 6. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6ee7c5617f55ca78cb7737ec1d944c9743f62d7d/kr/%ED%99%94%EC%97%BC%EB%B3%91%EC%82%AC%EC%9A%A9%EB%93%B1%EC%9D%98%EC%B2%98%EB%B2%8C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
