@@ -1,0 +1,7 @@
+# 국새규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002883&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1949-05-05 | 대통령령 제83호, 1949. 5. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/27f9d7e80cb4aa809ac61adbb43a3f24e47bc1d8/kr/%EA%B5%AD%EC%83%88%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
