@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1963-12-19 | 국회규칙 제1호, 1963. 12. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e0f07c96ef094af8d45c305411676e150f8221c0/kr/%EA%B5%AD%ED%9A%8C%EC%83%81%EC%9E%84%EC%9C%84%EC%9B%90%ED%9A%8C%EC%9C%84%EC%9B%90%EC%A0%95%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
+| 1965-12-22 | 국회규칙 제1호, 1965. 12. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9e2a561b29a68a4acf4aa10f280a1614fbcc6da9/kr/%EA%B5%AD%ED%9A%8C%EC%83%81%EC%9E%84%EC%9C%84%EC%9B%90%ED%9A%8C%EC%9C%84%EC%9B%90%EC%A0%95%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
