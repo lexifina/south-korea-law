@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1952-09-09 | 국방부령 제15호, 1952. 9. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/250f8a5a62b50b020b84751d983eb4d27d15da37/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1963-05-10 | 국방부령 제79호, 1963. 5. 10. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e3867a5c6297184333d21a79377522ce6fc96cfb/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
