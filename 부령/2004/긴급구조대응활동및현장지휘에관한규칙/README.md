@@ -1,0 +1,7 @@
+# 긴급구조대응활동및현장지휘에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006894&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-10-30 | 행정자치부령 제255호, 2004. 10. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d0361f7403fb4b895a9480797c77381973536885/kr/%EA%B8%B4%EA%B8%89%EA%B5%AC%EC%A1%B0%EB%8C%80%EC%9D%91%ED%99%9C%EB%8F%99%EB%B0%8F%ED%98%84%EC%9E%A5%EC%A7%80%ED%9C%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
