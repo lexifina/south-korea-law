@@ -1,0 +1,7 @@
+# 군인및군무원의해외파견근무수당지급규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003015&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-02-18 | 대통령령 제13307호, 1991. 2. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/17558a0e8e03b8030a43f57c121b430ec48765ab/kr/%EA%B5%B0%EC%9D%B8%EB%B0%8F%EA%B5%B0%EB%AC%B4%EC%9B%90%EC%9D%98%ED%95%B4%EC%99%B8%ED%8C%8C%EA%B2%AC%EA%B7%BC%EB%AC%B4%EC%88%98%EB%8B%B9%EC%A7%80%EA%B8%89%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
