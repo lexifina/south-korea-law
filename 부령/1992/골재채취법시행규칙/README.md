@@ -1,0 +1,7 @@
+# 골재채취법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006292&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-08-08 | 건설부령 제511호, 1992. 8. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fed063a8b8fc02890737997d2a56a77b1675c4ac/kr/%EA%B3%A8%EC%9E%AC%EC%B1%84%EC%B7%A8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
