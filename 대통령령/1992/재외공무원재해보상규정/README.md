@@ -1,0 +1,7 @@
+# 재외공무원재해보상규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004653&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-01-03 | 대통령령 제13566호, 1992. 1. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f74c5affd167d8ea137bba51936e73d143569bb9/kr/%EC%9E%AC%EC%99%B8%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
