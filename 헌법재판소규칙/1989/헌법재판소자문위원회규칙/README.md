@@ -1,0 +1,7 @@
+# 헌법재판소자문위원회규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006097&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-07-21 | 헌법재판소규칙 제21호, 1989. 7. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7d76fe6ccdbc5dda541e075f9bc10897f4167b9d/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9E%90%EB%AC%B8%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
