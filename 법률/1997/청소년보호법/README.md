@@ -8,3 +8,4 @@
 | 1998-02-28 | 법률 제5529호, 1998. 2. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/27909929a632519fc0038c8f8b0de4672173a12b/kr/%EC%B2%AD%EC%86%8C%EB%85%84%EB%B3%B4%ED%98%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1999-07-01 | 법률 제5817호, 1999. 2. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/784ae8dba128092e8945037c4563c7578e94ea25/kr/%EC%B2%AD%EC%86%8C%EB%85%84%EB%B3%B4%ED%98%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1999-07-01 | 법률 제5942호, 1999. 3. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b0d812eaceab83d46d99a6c87a8f76ec6af05059/kr/%EC%B2%AD%EC%86%8C%EB%85%84%EB%B3%B4%ED%98%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2000-07-01 | 법률 제6146호, 2000. 1. 12. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/322ef4bdb382ed44cae922f3f27beb2313e7b158/kr/%EC%B2%AD%EC%86%8C%EB%85%84%EB%B3%B4%ED%98%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
