@@ -1,0 +1,7 @@
+# 한국전력공사법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000286&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1980-12-31 | 법률 제3304호, 1980. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/49b4bd2e13fabd7b38de59444b3f9503028b3017/kr/%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
