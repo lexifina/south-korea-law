@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1994-03-24 | 건설부령 제550호, 1994. 3. 24. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/22268c1768692ec26f0c4f7ed67cc443961261a6/kr/%EA%B1%B4%EC%84%A4%EA%B8%B0%EA%B3%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1994-11-05 | 건설부령 제569호, 1994. 11. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/40aba888898402f5518de2eb2de016e755cea728/kr/%EA%B1%B4%EC%84%A4%EA%B8%B0%EA%B3%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1995-10-28 | 건설교통부령 제38호, 1995. 10. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/42fa79d2f06058d12322df63b434862740000714/kr/%EA%B1%B4%EC%84%A4%EA%B8%B0%EA%B3%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
