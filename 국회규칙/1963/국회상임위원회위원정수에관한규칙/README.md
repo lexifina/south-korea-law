@@ -1,0 +1,7 @@
+# 국회상임위원회위원정수에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006015&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-12-19 | 국회규칙 제1호, 1963. 12. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e0f07c96ef094af8d45c305411676e150f8221c0/kr/%EA%B5%AD%ED%9A%8C%EC%83%81%EC%9E%84%EC%9C%84%EC%9B%90%ED%9A%8C%EC%9C%84%EC%9B%90%EC%A0%95%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
