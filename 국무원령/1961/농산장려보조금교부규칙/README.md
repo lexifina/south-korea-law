@@ -1,0 +1,7 @@
+# 농산장려보조금교부규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003194&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1961-02-11 | 국무원령 제195호, 1961. 2. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dcc7e67f1d7e31b0260833827e5301ed5d567768/kr/%EB%86%8D%EC%82%B0%EC%9E%A5%EB%A0%A4%EB%B3%B4%EC%A1%B0%EA%B8%88%EA%B5%90%EB%B6%80%EA%B7%9C%EC%B9%99/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
