@@ -10,3 +10,4 @@
 | 1969-07-28 | 국방부령 제160호, 1969. 7. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fd5bb3d65fadaf4c75e1d108775fcb22b5d06e3/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-12-19 | 국방부령 제201호, 1969. 12. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/87cebdd6501f5cacabfdc7235d713b3c7949f28f/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1971-08-10 | 국방부령 제217호, 1971. 8. 10. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1b1f50b4f16be396a12c99c0221d403af8bf7ff9/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1972-06-07 | 국방부령 제226호, 1972. 6. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c403019d4973d909bfe322011658c6596112fc7f/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
