@@ -1,0 +1,7 @@
+# 환경정책기본법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000173&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-02-02 | 법률 제4257호, 1990. 8. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1bd0cb3e5504622f9d8e1c3366cf723b48bb6777/kr/%ED%99%98%EA%B2%BD%EC%A0%95%EC%B1%85%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
