@@ -41,3 +41,4 @@
 | 1996-09-01 | 내무부령 제695호, 1996. 8. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2d66ae82f6bd1c99d55313d66d7c9091299dd46d/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-01-01 | 내무부령 제702호, 1996. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8f73a8d173700cd08538119059e58acd5f735138/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-03-14 | 내무부령 제707호, 1997. 3. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d4c2e38e4cd38dfb6fa2942b601fad3475859820/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1997-12-06 | 내무부령 제724호, 1997. 12. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dfbbd1a3c9276dd8df4750adaecc8a0f53d5de7e/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
