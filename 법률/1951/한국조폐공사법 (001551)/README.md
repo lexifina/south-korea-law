@@ -1,0 +1,7 @@
+# 한국조폐공사법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001551&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1951-09-02 | 법률 제215호, 1951. 9. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b3baa0332ab83d2dbc9eb5654428e89ab2c5ee4/kr/%ED%95%9C%EA%B5%AD%EC%A1%B0%ED%8F%90%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
