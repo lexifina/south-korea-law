@@ -1,0 +1,7 @@
+# 동물용의약품등취급규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007119&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-10-13 | 농림수산부령 제1107호, 1992. 10. 13. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b16c995c4249f74565ad4c49bbf79f0b5c6264fa/kr/%EB%8F%99%EB%AC%BC%EC%9A%A9%EC%9D%98%EC%95%BD%ED%92%88%EB%93%B1%EC%B7%A8%EA%B8%89%EA%B7%9C%EC%B9%99/%EB%86%8D%EB%A6%BC%EC%B6%95%EC%82%B0%EC%8B%9D%ED%92%88%EB%B6%80%EB%A0%B9.md) |
