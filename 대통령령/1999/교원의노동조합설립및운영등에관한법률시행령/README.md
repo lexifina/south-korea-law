@@ -1,0 +1,7 @@
+# 교원의노동조합설립및운영등에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002567&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-07-01 | 대통령령 제16389호, 1999. 6. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7457f51b5a013088efbca6218918f5afc20c927c/kr/%EA%B5%90%EC%9B%90%EC%9D%98%EB%85%B8%EB%8F%99%EC%A1%B0%ED%95%A9%EC%84%A4%EB%A6%BD%EB%B0%8F%EC%9A%B4%EC%98%81%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
