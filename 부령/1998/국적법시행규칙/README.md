@@ -1,0 +1,7 @@
+# 국적법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006766&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-06-14 | 법무부령 제461호, 1998. 6. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/218e66b350ba3319c540d1c60eaf961f1f270244/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
