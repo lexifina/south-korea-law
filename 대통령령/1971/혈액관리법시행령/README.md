@@ -1,0 +1,7 @@
+# 혈액관리법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005646&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1971-06-24 | 대통령령 제5680호, 1971. 6. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e35f7a7014c0b0a64752049746830e5fa69995f/kr/%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
