@@ -1,0 +1,7 @@
+# 외무관인규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007784&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-09-01 | 외무부령 제147호, 1990. 6. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/68924a663fe0e8414aa770417142b12320d6c987/kr/%EC%99%B8%EB%AC%B4%EA%B4%80%EC%9D%B8%EA%B7%9C%EC%B9%99/%EC%99%B8%EA%B5%90%EB%B6%80%EB%A0%B9.md) |
