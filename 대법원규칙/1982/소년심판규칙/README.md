@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1983-03-01 | 대법원규칙 제823호, 1982. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c2e2c237ee2adb8e84596b1e8e8dbba14e760ede/kr/%EC%86%8C%EB%85%84%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1985-07-01 | 대법원규칙 제910호, 1985. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d08ceadd50d3e5a3fbf50c906bdb1ebf1535aafa/kr/%EC%86%8C%EB%85%84%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
