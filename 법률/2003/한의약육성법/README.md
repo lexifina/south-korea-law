@@ -1,0 +1,7 @@
+# 한의약육성법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009543&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-08-07 | 법률 제6965호, 2003. 8. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3ac834ae118c65020e6dec936340096ce5e34374/kr/%ED%95%9C%EC%9D%98%EC%95%BD%EC%9C%A1%EC%84%B1%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
