@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1986-12-31 | 대통령령 제12044호, 1986. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5ebf32dda8a5f6652cbdf0700fca96cf80ebda29/kr/%EC%84%9D%ED%83%84%EC%82%B0%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1987-12-31 | 대통령령 제12337호, 1987. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/61f486333f880740271201358e86e249396e6838/kr/%EC%84%9D%ED%83%84%EC%82%B0%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
