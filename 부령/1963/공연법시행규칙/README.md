@@ -7,3 +7,4 @@
 | 1963-08-05 | 공보부령 제14호, 1963. 8. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec26eeb2088edb9f21dab8411bb739d1ad225c74/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1967-07-25 | 공보부령 제21호, 1967. 7. 25. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a9f05ef4dfe9f6208a3dad6aba30308337569540/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-06-19 | 문화공보부령 제8호, 1969. 6. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/78ba7f78532f6300f88a7c7f554c6bb27b8693b8/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1971-04-07 | 문화공보부령 제23호, 1971. 4. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7833390d056021257fc835e3d8e34b7796c8fde3/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
