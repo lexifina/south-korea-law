@@ -10,3 +10,4 @@
 | 1992-12-15 | 건설부령 제519호, 1992. 12. 15. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa28fd15d51b2c4ecc37bd947168039a796b537a/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1995-07-01 | 환경부령 제13호, 1995. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4942d0f6a699e1873b1530bf5a28e76ca80f19b3/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1998-03-01 | 환경부령 제39호, 1998. 2. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/52cda01b6f44fbbe7e646177c7e8394853cf1af6/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-01-02 | 환경부령 제51호, 1999. 1. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/671331a0b36dee6983d581c2504a1a6b3a5a1089/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
