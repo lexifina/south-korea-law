@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1978-05-10 | 건설부령 제202호, 1978. 5. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c67ec6d5fb69539a53bfdd3c3974e61678070d80/kr/%EC%A3%BC%ED%83%9D%EA%B3%B5%EA%B8%89%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
 | 1978-09-05 | 건설부령 제209호, 1978. 9. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0858460d561c38ac8a5b6df184ac8d2573b81ca8/kr/%EC%A3%BC%ED%83%9D%EA%B3%B5%EA%B8%89%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
+| 1979-12-08 | 건설부령 제255호, 1979. 12. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ed8ab76d9dbfafced7754c90caa566c10c92322e/kr/%EC%A3%BC%ED%83%9D%EA%B3%B5%EA%B8%89%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
