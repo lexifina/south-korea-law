@@ -1,0 +1,7 @@
+# 우편법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007807&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1975-08-17 | 체신부령 제555호, 1975. 8. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f566001292e7a331e9658457ac1e905b9ffa2dd1/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
