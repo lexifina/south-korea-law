@@ -1,0 +1,7 @@
+# 교도관직무규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006524&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-10-14 | 법무부령 제498호, 2000. 10. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ea2fc4892838874c26222a9b14756cc3daf5f37/kr/%EA%B5%90%EB%8F%84%EA%B4%80%EC%A7%81%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
