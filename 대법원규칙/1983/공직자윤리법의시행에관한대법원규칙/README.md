@@ -1,0 +1,7 @@
+# 공직자윤리법의시행에관한대법원규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005710&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-01-13 | 대법원규칙 제829호, 1983. 1. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ccc1c80b6168d2fbb9b04d47d7295b7823a187a2/kr/%EA%B3%B5%EC%A7%81%EC%9E%90%EC%9C%A4%EB%A6%AC%EB%B2%95%EC%9D%98%EC%8B%9C%ED%96%89%EC%97%90%EA%B4%80%ED%95%9C%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
