@@ -1,0 +1,7 @@
+# 진폐의예방과진폐근로자의보호등에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008392&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1985-06-20 | 노동부령 제31호, 1985. 6. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c0b072fd177319a6a186b864a6795de0f21a9790/kr/%EC%A7%84%ED%8F%90%EC%9D%98%EC%98%88%EB%B0%A9%EA%B3%BC%EC%A7%84%ED%8F%90%EA%B7%BC%EB%A1%9C%EC%9E%90%EC%9D%98%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
