@@ -1,0 +1,7 @@
+# 농어촌주민의보건복지증진을위한특별법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009697&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-04-30 | 대통령령 제18378호, 2004. 4. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a710d60211472a887d76bd78083a4a7d56cd3cbd/kr/%EB%86%8D%EC%96%B4%EC%B4%8C%EC%A3%BC%EB%AF%BC%EC%9D%98%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EC%A6%9D%EC%A7%84%EC%9D%84%EC%9C%84%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
