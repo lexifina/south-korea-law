@@ -1,0 +1,7 @@
+# 장학금규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004631&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1957-02-28 | 대통령령 제1258호, 1957. 2. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b3c2a968898f8f06ab565995c0f0c7736916a956/kr/%EC%9E%A5%ED%95%99%EA%B8%88%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
