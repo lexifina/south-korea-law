@@ -14,3 +14,4 @@
 | 2000-01-01 | 농림부령 제1355호, 1999. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0325bafef7b85d8a6b61546d7d71d24af67e9d79/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2000-07-01 | 농림부령 제1360호, 2000. 3. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/15676d05cd7a706b3459c0c1e3cb85e5f4bf1e63/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2002-04-11 | 농림부령 제1412호, 2002. 4. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec80800c4b0a8613950b002104c4f5c24e6b97f8/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2002-12-31 | 농림부령 제1431호, 2002. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fcad0eaaff14b2af0bbb06e629ddd73b9a6eecd5/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
