@@ -1,0 +1,7 @@
+# 금융지주회사법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009155&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-12-20 | 대통령령 제17014호, 2000. 12. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d1bda5d3f8aac90a4de80a3f1354f49c335212e9/kr/%EA%B8%88%EC%9C%B5%EC%A7%80%EC%A3%BC%ED%9A%8C%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
