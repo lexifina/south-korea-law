@@ -1,0 +1,7 @@
+# 주세법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004938&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1949-11-11 | 대통령령 제213호, 1949. 11. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4835364fb2137fa593471cc8608df97c25384a4f/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
