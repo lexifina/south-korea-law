@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1999-04-26 | 재정경제부령 제76호, 1999. 4. 26. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7d0e3b2d010b9401b1196b2a88ee4f5e16b4fe69/kr/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-05-24 | 재정경제부령 제87호, 1999. 5. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/34bb183a3cce23da632c94803a28cc050fecba45/kr/%EC%A1%B0%EC%84%B8%ED%8A%B9%EB%A1%80%EC%A0%9C%ED%95%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
