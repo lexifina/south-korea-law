@@ -1,0 +1,7 @@
+# 노동조합및노동관계조정법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006935&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-04-07 | 노동부령 제114호, 1997. 4. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8b7afefca871c5f5a74153bea85ca3bb93ace1af/kr/%EB%85%B8%EB%8F%99%EC%A1%B0%ED%95%A9%EB%B0%8F%EB%85%B8%EB%8F%99%EA%B4%80%EA%B3%84%EC%A1%B0%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
