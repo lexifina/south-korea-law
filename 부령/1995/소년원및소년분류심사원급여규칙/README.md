@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-01-20 | 법무부령 제397호, 1995. 1. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6d2c25fa62f1d5ec77c109c7aa817195772d5c99/kr/%EC%86%8C%EB%85%84%EC%9B%90%EB%B0%8F%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90%EA%B8%89%EC%97%AC%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
+| 1997-07-19 | 법무부령 제449호, 1997. 7. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/239b76819aa5b9edafca3442578ca6ca118842c5/kr/%EC%86%8C%EB%85%84%EC%9B%90%EB%B0%8F%EC%86%8C%EB%85%84%EB%B6%84%EB%A5%98%EC%8B%AC%EC%82%AC%EC%9B%90%EA%B8%89%EC%97%AC%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
