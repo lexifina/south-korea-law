@@ -1,0 +1,7 @@
+# 산업발전법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007360&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-05-18 | 산업자원부령 제50호, 1999. 5. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c91b848a1033834b5564588c0ab300975ca44fc2/kr/%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
