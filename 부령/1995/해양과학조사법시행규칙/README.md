@@ -1,0 +1,7 @@
+# 해양과학조사법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008674&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-11-28 | 총리령 제529호, 1995. 11. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6cc25c6e69cee733507811a05dd4691bc7b345c7/kr/%ED%95%B4%EC%96%91%EA%B3%BC%ED%95%99%EC%A1%B0%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
