@@ -1,0 +1,7 @@
+# 전통소싸움경기에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009496&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2003-02-27 | 농림부령 제1435호, 2003. 2. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/418bd46c85f1a3ac71a67874f1dc35539f3c5425/kr/%EC%A0%84%ED%86%B5%EC%86%8C%EC%8B%B8%EC%9B%80%EA%B2%BD%EA%B8%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
