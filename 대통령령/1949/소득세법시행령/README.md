@@ -60,3 +60,4 @@
 | 1981-07-23 | 대통령령 제10412호, 1981. 7. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a1f72190a5a24084e5a49cf3611734fc1111ecbe/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1981-07-23 | 대통령령 제10419호, 1981. 7. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6d2df91bc7e05597b5b205d8d7529690d4080d06/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1982-01-01 | 대통령령 제10665호, 1981. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ee6e24bded4b02317faf82a259b6d31344257ef0/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1982-02-18 | 대통령령 제10736호, 1982. 2. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/33fa7bf24f764954b7b2750233219c5fec8b7c0f/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
