@@ -1,0 +1,7 @@
+# 골재채취법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002252&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-08-08 | 대통령령 제13706호, 1992. 8. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e3f3df6bd72db369ea03c12ee6b02b637cefb86c/kr/%EA%B3%A8%EC%9E%AC%EC%B1%84%EC%B7%A8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
