@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1962-05-04 | 경제기획원령 제11호, 1962. 5. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/240f4c4f0217646d2ebf321c640810fcc46b0fd7/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1965-05-02 | 건설부령 제18호, 1965. 4. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8d6c9947adc6b76cd7d1f681cfa723ca4784b41b/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
