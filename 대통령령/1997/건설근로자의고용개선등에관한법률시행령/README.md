@@ -1,0 +1,7 @@
+# 건설근로자의고용개선등에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002108&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-01-01 | 대통령령 제15457호, 1997. 8. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2ac6ef7373aa605c0b35db8ae6dad41845225958/kr/%EA%B1%B4%EC%84%A4%EA%B7%BC%EB%A1%9C%EC%9E%90%EC%9D%98%EA%B3%A0%EC%9A%A9%EA%B0%9C%EC%84%A0%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
