@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1962-08-21 | 경제기획원령 제19호, 1962. 8. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1e6290bc8f67b5bdfd55be282320d4b86e4f1f1f/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1964-04-16 | 경제기획원령 제31호, 1964. 4. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/55a5a71e7ab42769151293858d76312b02a6c228/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1970-09-16 | 경제기획원령 제53호, 1970. 9. 16. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/68e78ec82e6ae62fca20b132cd05a82dfde5f8f8/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
