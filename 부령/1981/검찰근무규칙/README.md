@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1982-01-01 | 법무부령 제236호, 1981. 12. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8ee404b015614283b4ac68ca190bb045e1d010d6/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EA%B7%BC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
+| 1989-01-01 | 법무부령 제322호, 1988. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1af2b5739bc4950ded73a3173eaa571a336d21eb/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EA%B7%BC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
