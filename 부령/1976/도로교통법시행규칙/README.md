@@ -23,3 +23,4 @@
 | 1987-08-01 | 내무부령 제861호, 1987. 8. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a76155a90e42381258a6a4f18d25ba16c9b7122d/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1987-09-28 | 내무부령 제866호, 1987. 9. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/492be282efb2e764a95119fea7c683897a4fe6e3/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1987-11-23 | 내무부령 제463호, 1987. 11. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6c9b6aa3c7727bc1ebe04b2da69a5a16cb5b30a2/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1988-09-06 | 내무부령 제475호, 1988. 9. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de24cd4828c13935e30935a96986170b58fd9586/kr/%EB%8F%84%EB%A1%9C%EA%B5%90%ED%86%B5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
