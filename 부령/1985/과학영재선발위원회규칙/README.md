@@ -1,0 +1,7 @@
+# 과학영재선발위원회규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006380&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1985-07-26 | 총리령 제303호, 1985. 7. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0476db287437fc70c905d1f9603359d6b85eba09/kr/%EA%B3%BC%ED%95%99%EC%98%81%EC%9E%AC%EC%84%A0%EB%B0%9C%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%B9%99/%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EB%B6%80%EB%A0%B9.md) |
