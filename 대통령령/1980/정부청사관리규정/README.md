@@ -1,0 +1,7 @@
+# 정부청사관리규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004817&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1980-08-26 | 대통령령 제10015호, 1980. 8. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9c3e3102a19ab67bcad92f377e9d2ae5d3739c7e/kr/%EC%A0%95%EB%B6%80%EC%B2%AD%EC%82%AC%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
