@@ -1,0 +1,7 @@
+# 소방시설공사업법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009695&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-05-30 | 대통령령 제18405호, 2004. 5. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a901e44a8e47dc882474bc4edb4d97e8540f16ae/kr/%EC%86%8C%EB%B0%A9%EC%8B%9C%EC%84%A4%EA%B3%B5%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
