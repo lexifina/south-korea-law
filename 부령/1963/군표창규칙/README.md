@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1963-02-25 | 국방부령 제73호, 1963. 2. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9476edf210e54adffbd93c7725dd8714450bb1bd/kr/%EA%B5%B0%ED%91%9C%EC%B0%BD%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
 | 1964-02-05 | 국방부령 제95호, 1964. 2. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d0176f04a36e1d1dea861a2c254d22713f932e3a/kr/%EA%B5%B0%ED%91%9C%EC%B0%BD%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
+| 1969-09-02 | 국방부령 제190호, 1969. 9. 2. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0a92e522394a8988a546c0154a546149ebfb68c3/kr/%EA%B5%B0%ED%91%9C%EC%B0%BD%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
