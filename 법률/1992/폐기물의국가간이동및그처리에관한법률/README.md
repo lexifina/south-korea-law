@@ -1,0 +1,7 @@
+# 폐기물의국가간이동및그처리에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000154&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-05-29 | 법률 제4534호, 1992. 12. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4a123532baaf94a6bca717ef00e1307d0229533b/kr/%ED%8F%90%EA%B8%B0%EB%AC%BC%EC%9D%98%EA%B5%AD%EA%B0%80%EA%B0%84%EC%9D%B4%EB%8F%99%EB%B0%8F%EA%B7%B8%EC%B2%98%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
