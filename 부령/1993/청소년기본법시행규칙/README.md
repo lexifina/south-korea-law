@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1993-02-01 | 체육청소년부령 제21호, 1993. 2. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/510a23f402ea9cc08ad015468d63b3891284e0ad/kr/%EC%B2%AD%EC%86%8C%EB%85%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1993-10-19 | 문화체육부령 제7호, 1993. 10. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/07176b480bc25a314e079a824e4d0bfee1115d2e/kr/%EC%B2%AD%EC%86%8C%EB%85%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
