@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-12-06 | 법률 제5002호, 1995. 12. 6. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/df3b46b2c3d5d225663dc5f8393cffba65eee55c/kr/%EC%A7%91%ED%96%89%EA%B4%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2002-01-01 | 법률 제6524호, 2001. 12. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5a8dd9ee8e5d564ad961431b3f84996ef48e8ed8/kr/%EC%A7%91%ED%96%89%EA%B4%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
