@@ -1,0 +1,7 @@
+# 자동차등록규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007934&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-05-25 | 교통부령 제119호, 1962. 5. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7df62d83cfe456b12658ea56b4dad3e0ba337807/kr/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
