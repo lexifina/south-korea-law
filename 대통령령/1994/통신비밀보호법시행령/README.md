@@ -1,0 +1,7 @@
+# 통신비밀보호법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005292&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-06-28 | 대통령령 제14289호, 1994. 6. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e0190edc5db2c1b0c96816c57bc1bdd8edac86ed/kr/%ED%86%B5%EC%8B%A0%EB%B9%84%EB%B0%80%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
