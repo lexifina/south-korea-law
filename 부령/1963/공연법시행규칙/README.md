@@ -21,3 +21,4 @@
 | 1993-12-30 | 문화체육부령 제9호, 1993. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec62e663a61476980e7a5ac519215be82c9cc9fd/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1996-07-03 | 문화체육부령 제28호, 1996. 7. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/385a5b793f0152e7ee63e99b8607cf30805b939c/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-10-11 | 문화체육부령 제42호, 1997. 10. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ab903d5839fff6027f3b2abe672afc27716748f7/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-05-31 | 문화관광부령 제25호, 1999. 5. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/539d39bff97014878744da422db47cb534fc3f1c/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
