@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-07-01 | 대통령령 제16889호, 2000. 7. 1. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2afd069fb82155ac72dbd29dc81d6fa7bb9ba796/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A7%81%EC%97%85%EC%9E%AC%ED%99%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2001-01-29 | 대통령령 제17115호, 2001. 1. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f0069c2ae11e776522bcb41c9093b6cc4b7e1f76/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B0%8F%EC%A7%81%EC%97%85%EC%9E%AC%ED%99%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
