@@ -1,0 +1,7 @@
+# 헌법재판소공무원명예퇴직수당등지급규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006078&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-04-17 | 헌법재판소규칙 제96호, 1998. 4. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/821348828bbb3245feffe417e2508189fac83108/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%AA%85%EC%98%88%ED%87%B4%EC%A7%81%EC%88%98%EB%8B%B9%EB%93%B1%EC%A7%80%EA%B8%89%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
