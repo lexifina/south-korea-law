@@ -12,3 +12,4 @@
 | 1997-05-01 | 총리령 제635호, 1997. 5. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c922eb62629dbe3af9c9c41aa71d9a4f7fda5de7/kr/%EB%8B%B4%EB%B0%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1998-04-08 | 재정경제부령 제15호, 1998. 4. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/52a4710ce2cb4fe62005c454058d27c29d2c4fac/kr/%EB%8B%B4%EB%B0%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2000-02-03 | 재정경제부령 제119호, 2000. 2. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/85df2c328455450e6b99d18819ee1c11608e0763/kr/%EB%8B%B4%EB%B0%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2001-07-05 | 재정경제부령 제209호, 2001. 7. 5. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/91cc16af513ec0870c79b8ab077bfa36365bd991/kr/%EB%8B%B4%EB%B0%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
