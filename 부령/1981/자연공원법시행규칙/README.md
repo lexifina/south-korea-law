@@ -1,0 +1,7 @@
+# 자연공원법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007948&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-01-06 | 건설부령 제282호, 1981. 1. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2098ce3f9f06bc71372bc464335213dfb032a58c/kr/%EC%9E%90%EC%97%B0%EA%B3%B5%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
