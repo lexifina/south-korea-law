@@ -1,0 +1,7 @@
+# 협동연구개발촉진법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005647&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-04-01 | 대통령령 제14197호, 1994. 3. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/598ad339c3eb60cc1e9afcbcff44b7e39e462e00/kr/%ED%98%91%EB%8F%99%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
