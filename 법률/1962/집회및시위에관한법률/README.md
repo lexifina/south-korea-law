@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1963-01-01 | 법률 제1245호, 1962. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9f3dddc212a4421b3ae2b8ad2198a6a5e1c8f807/kr/%EC%A7%91%ED%9A%8C%EB%B0%8F%EC%8B%9C%EC%9C%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
+| 1973-03-12 | 법률 제2592호, 1973. 3. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/814b31a691a05fe0629d115860e499f8554f08f5/kr/%EC%A7%91%ED%9A%8C%EB%B0%8F%EC%8B%9C%EC%9C%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
