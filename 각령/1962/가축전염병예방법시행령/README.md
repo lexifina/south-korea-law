@@ -1,0 +1,7 @@
+# 가축전염병예방법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002058&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-03-22 | 각령 제554호, 1962. 3. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/11cc10eb140f05f2b463eed8b991b31893512b66/kr/%EA%B0%80%EC%B6%95%EC%A0%84%EC%97%BC%EB%B3%91%EC%98%88%EB%B0%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
