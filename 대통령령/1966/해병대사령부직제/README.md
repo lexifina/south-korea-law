@@ -1,0 +1,7 @@
+# 해병대사령부직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005559&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1966-08-01 | 대통령령 제2689호, 1966. 8. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/95e6934a76664de286f0ac1d4ea8e829c9e8ad29/kr/%ED%95%B4%EB%B3%91%EB%8C%80%EC%82%AC%EB%A0%B9%EB%B6%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
