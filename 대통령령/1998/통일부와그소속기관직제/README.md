@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-02-28 | 대통령령 제15709호, 1998. 2. 28. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0b2bfc8f969fd2f72dadd0da11017fbde2955a63/kr/%ED%86%B5%EC%9D%BC%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1999-01-01 | 대통령령 제16004호, 1998. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/706f32933abf7803633018628647b4d47d7e0499/kr/%ED%86%B5%EC%9D%BC%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
