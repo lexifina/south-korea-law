@@ -1,0 +1,7 @@
+# 생명윤리및안전에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009836&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-01-01 | 대통령령 제18621호, 2004. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ed11133dc4bb640c304b451323736521ed60a160/kr/%EC%83%9D%EB%AA%85%EC%9C%A4%EB%A6%AC%EB%B0%8F%EC%95%88%EC%A0%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
