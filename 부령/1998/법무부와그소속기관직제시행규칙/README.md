@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-02-28 | 법무부령 제455호, 1998. 2. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c6875cc2b22e6a8ec71ef56d808ff064a56ddd89/kr/%EB%B2%95%EB%AC%B4%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-04-01 | 법무부령 제460호, 1998. 4. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e0348ac31450dfb464b1a1193f5330f0543daa1c/kr/%EB%B2%95%EB%AC%B4%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
