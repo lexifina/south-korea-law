@@ -1,0 +1,7 @@
+# 산림청과그소속기관직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003773&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-02-01 | 대통령령 제13287호, 1991. 2. 1. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5598dfc4df24711740b10824f69514dcee3fd8fb/kr/%EC%82%B0%EB%A6%BC%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
