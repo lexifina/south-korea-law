@@ -1,0 +1,7 @@
+# 군인연금법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006833&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-06-25 | 국방부령 제80호, 1963. 6. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/93eec662ef21fca8af8e78288ceb940d9f3b4a8e/kr/%EA%B5%B0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
