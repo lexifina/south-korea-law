@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1978-07-12 | 내무부령 제264호, 1978. 7. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/15b9ca7b4f86650c4dd816104c7814c210cf741c/kr/%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9E%84%EC%9A%A9%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1980-03-26 | 내무부령 제313호, 1980. 3. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/02f8f9ff2a4df2d705f238c447c73c8c6cf34456/kr/%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9E%84%EC%9A%A9%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
