@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1973-09-01 | 대법원규칙 제530호, 1973. 7. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3150d8056ce56851052c20370d3423bbb6e50c4a/kr/%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
 | 1974-02-01 | 대법원규칙 제547호, 1974. 1. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1aa8f7c618ff8f9f11076a44f2e6b94edb245eab/kr/%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1975-01-01 | 대법원규칙 제565호, 1974. 12. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c4e0216913abc4c0929572b6efcdc124612b8088/kr/%EC%86%8C%EC%95%A1%EC%82%AC%EA%B1%B4%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
