@@ -1,0 +1,7 @@
+# 항만시설장비관리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008655&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-08-14 | 해양수산부령 제174호, 2000. 8. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3f8ff4f20590dad675a2860aaf5c4438af3712f5/kr/%ED%95%AD%EB%A7%8C%EC%8B%9C%EC%84%A4%EC%9E%A5%EB%B9%84%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EB%A0%B9.md) |
