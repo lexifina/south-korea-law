@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1975-12-01 | 건설부령 제161호, 1975. 9. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/09cfdf7bb4bfc8558de0576cd6e9eac89112037e/kr/%EA%B1%B4%EC%B6%95%EB%AC%BC%EC%B0%A9%EA%B3%B5%ED%86%B5%EA%B3%84%EC%A1%B0%EC%82%AC/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1981-01-01 | 건설부령 제280호, 1980. 12. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/60f1b2ad119761ab7899aad51ac1a33f97c73709/kr/%EA%B1%B4%EC%B6%95%EB%AC%BC%EC%B0%A9%EA%B3%B5%ED%86%B5%EA%B3%84%EC%A1%B0%EC%82%AC/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
