@@ -10,3 +10,4 @@
 | 1954-04-01 | 내무부령 제39호, 1954. 6. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4328ca8cf018b82d58df125307cde3f23d87670d/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1957-02-12 | 내무부령 제54호, 1957. 3. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cb849c9bf71dcc7bd3bc6583b9be4c0a370aacd2/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1962-05-07 | 내무부령 제77호, 1962. 5. 7. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fb2d11edc5f23b24f2f789b553d303e0ff9d8358/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1963-03-25 | 내무부령 제88호, 1963. 2. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ab9df1640d7a44cf9bfbb9da734cb79ce5f7f5a0/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
