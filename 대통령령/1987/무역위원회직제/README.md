@@ -1,0 +1,7 @@
+# 무역위원회직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003494&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-07-01 | 대통령령 제12165호, 1987. 5. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/80cdacc1a78cfec0eda7961fd07d1c20d3f4184c/kr/%EB%AC%B4%EC%97%AD%EC%9C%84%EC%9B%90%ED%9A%8C%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
