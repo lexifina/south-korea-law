@@ -1,0 +1,7 @@
+# 가축전염병예방법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006128&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-08-29 | 농림부령 제108호, 1962. 8. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b17c3e8ef65718ecb1fef434ce3e4328e5a44d4e/kr/%EA%B0%80%EC%B6%95%EC%A0%84%EC%97%BC%EB%B3%91%EC%98%88%EB%B0%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
