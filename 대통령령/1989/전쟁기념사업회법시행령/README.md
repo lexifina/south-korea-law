@@ -1,0 +1,7 @@
+# 전쟁기념사업회법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004760&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-01-28 | 대통령령 제12612호, 1989. 1. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c98d9b43bc78129f6874873ffd1ed7e61b73add1/kr/%EC%A0%84%EC%9F%81%EA%B8%B0%EB%85%90%EC%82%AC%EC%97%85%ED%9A%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
