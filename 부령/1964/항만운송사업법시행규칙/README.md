@@ -1,0 +1,7 @@
+# 항만운송사업법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008656&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-05-16 | 교통부령 제178호, 1964. 5. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5ed618f3c676dd28003445f300a1a76385ee08a5/kr/%ED%95%AD%EB%A7%8C%EC%9A%B4%EC%86%A1%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
