@@ -1,0 +1,7 @@
+# 직업교육훈련촉진법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000864&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-04-01 | 법률 제5316호, 1997. 3. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/84f095ea66d18e69866979c52218b107e99abe02/kr/%EC%A7%81%EC%97%85%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
