@@ -20,3 +20,4 @@
 | 1994-01-01 | 재무부령 제1954호, 1993. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/00d16688585ec3c21b09de4a50451d108aa5ab47/kr/%EA%B5%AD%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1995-01-01 | 총리령 제479호, 1994. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c676c57169c21e4b6f8941ce40698fc149711c3e/kr/%EA%B5%AD%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1995-03-30 | 총리령 제491호, 1995. 3. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4b5e06aabe6f3f4a3cf63f886d14a449b5c4ca98/kr/%EA%B5%AD%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1996-03-30 | 총리령 제564호, 1996. 3. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3ee1385ae30d8b6351eaf724e79cdca51ab94a8a/kr/%EA%B5%AD%EC%84%B8%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
