@@ -1,0 +1,7 @@
+# 국민연금법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006709&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1988-01-01 | 보건사회부령 제807호, 1987. 10. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/59347296fe2800215955c424fb7acb7cfc88a332/kr/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
