@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-07-27 | 건설교통부령 제23호, 1995. 7. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/21259b17d234971b323039edfdbeafbdf9b38e94/kr/%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%EC%9A%B4%EC%A0%84%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
+| 2005-03-05 | 건설교통부령 제413호, 2004. 12. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/433c8039078536f1523e9b376e81d840d76fc7a8/kr/%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%EC%9A%B4%EC%A0%84%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
