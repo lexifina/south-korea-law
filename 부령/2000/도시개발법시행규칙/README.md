@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-08-30 | 건설교통부령 제260호, 2000. 8. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bebe36db200e6e2f5d99f6c03ba7d28e840e18e0/kr/%EB%8F%84%EC%8B%9C%EA%B0%9C%EB%B0%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2003-01-01 | 건설교통부령 제345호, 2002. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d80293088f82825a3ff368f3a146a9a6481a70e8/kr/%EB%8F%84%EC%8B%9C%EA%B0%9C%EB%B0%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
