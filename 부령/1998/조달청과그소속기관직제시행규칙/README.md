@@ -1,0 +1,7 @@
+# 조달청과그소속기관직제시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008201&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-03-03 | 재정경제부령 제5호, 1998. 3. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3520b775e3c50b50cada54016b9ac2f69ce63701/kr/%EC%A1%B0%EB%8B%AC%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
