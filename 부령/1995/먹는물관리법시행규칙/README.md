@@ -1,0 +1,7 @@
+# 먹는물관리법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007133&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-05-01 | 환경부령 제10호, 1995. 5. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5c652dca0a611d7344b9dfbf044fe521c5de9f45/kr/%EB%A8%B9%EB%8A%94%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
