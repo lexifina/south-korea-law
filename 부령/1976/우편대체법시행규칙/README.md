@@ -23,3 +23,4 @@
 | 1991-08-31 | 체신부령 제836호, 1991. 8. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7c07fa4fd49b8e71732d3352d411c0770381bd67/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1992-03-02 | 체신부령 제842호, 1992. 3. 2. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8773ae01a263c582da2fedd864c25ce834c7626c/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1998-01-01 | 정보통신부령 제41호, 1997. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0399a8df82475bdafcc5189dd0cff537b552ad8d/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2000-04-04 | 정보통신부령 제89호, 2000. 4. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a41d41314079290e0af269afc5c6b451d005c29c/kr/%EC%9A%B0%ED%8E%B8%EB%8C%80%EC%B2%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
