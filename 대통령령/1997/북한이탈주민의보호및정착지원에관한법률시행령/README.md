@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1997-07-14 | 대통령령 제15436호, 1997. 7. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ac5c643a98372bab7ce7ee4a5818c3599a6fa6de/kr/%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC%EC%9D%98%EB%B3%B4%ED%98%B8%EB%B0%8F%EC%A0%95%EC%B0%A9%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1998-12-31 | 대통령령 제15984호, 1998. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9a4d2672307350ca8cf2234c3bec4438a492084e/kr/%EB%B6%81%ED%95%9C%EC%9D%B4%ED%83%88%EC%A3%BC%EB%AF%BC%EC%9D%98%EB%B3%B4%ED%98%B8%EB%B0%8F%EC%A0%95%EC%B0%A9%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
