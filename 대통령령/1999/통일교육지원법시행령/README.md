@@ -1,0 +1,7 @@
+# 통일교육지원법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005299&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-08-06 | 대통령령 제16501호, 1999. 8. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a8e4ce2f1cb224b202801a7bfcfab494e3f9dd9/kr/%ED%86%B5%EC%9D%BC%EA%B5%90%EC%9C%A1%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
