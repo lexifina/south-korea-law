@@ -1,0 +1,7 @@
+# 지방자치법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005092&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1949-08-15 | 대통령령 제158호, 1949. 8. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/042f27c44bdc92007e25cdd3e756eacc32a34e00/kr/%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
