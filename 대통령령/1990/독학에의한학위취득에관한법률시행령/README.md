@@ -1,0 +1,7 @@
+# 독학에의한학위취득에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003441&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-05-03 | 대통령령 제13000호, 1990. 5. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b0c9e6bbd2a5bc5f52e1e72a48baec8ca8f8c079/kr/%EB%8F%85%ED%95%99%EC%97%90%EC%9D%98%ED%95%9C%ED%95%99%EC%9C%84%EC%B7%A8%EB%93%9D%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
