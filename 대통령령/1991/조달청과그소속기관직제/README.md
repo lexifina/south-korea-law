@@ -1,0 +1,7 @@
+# 조달청과그소속기관직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004867&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-02-01 | 대통령령 제13266호, 1991. 2. 1. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e328ee35cb1cb9264d80b4dda699d5ef0aa83a8d/kr/%EC%A1%B0%EB%8B%AC%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
