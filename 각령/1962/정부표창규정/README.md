@@ -1,0 +1,7 @@
+# 정부표창규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004826&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-08-22 | 각령 제940호, 1962. 8. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4786fba42a94c92ceb707b4657aa82bfed2e08c2/kr/%EC%A0%95%EB%B6%80%ED%91%9C%EC%B0%BD%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
