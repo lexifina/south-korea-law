@@ -1,0 +1,7 @@
+# 전문의의수련및자격인정등에관한규정시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008075&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1979-03-02 | 보건사회부령 제622호, 1979. 3. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c8025cc0bc429a2419f391160e9767b4d6359594/kr/%EC%A0%84%EB%AC%B8%EC%9D%98%EC%9D%98%EC%88%98%EB%A0%A8%EB%B0%8F%EC%9E%90%EA%B2%A9%EC%9D%B8%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
