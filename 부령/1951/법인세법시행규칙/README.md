@@ -75,3 +75,4 @@
 | 1997-03-29 | 총리령 제622호, 1997. 3. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5830e8cbedc02d9eed00f473975306305c12095a/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-12-31 | 총리령 제675호, 1997. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/13943ca02e991ee94160176ffaeb7f289faf2c09/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1998-03-21 | 재정경제부령 제12호, 1998. 3. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5cbb4a03e271f60950f7c12bf8c1f59d7477908a/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-08-22 | 재정경제부령 제41호, 1998. 8. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/60400d44928b0d476d15e91024b579898d05207a/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
