@@ -1,0 +1,7 @@
+# 우편법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=201682&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1916-03-06 | 조선총독부법률 제17호, 1916. 3. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/416f0d4e2d3893ec71178f78d11e0b47b72f1ff2/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%A1%B0%EC%84%A0%EC%B4%9D%EB%8F%85%EB%B6%80%EB%B2%95%EB%A5%A0.md) |
