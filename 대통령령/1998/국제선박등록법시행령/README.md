@@ -1,0 +1,7 @@
+# 국제선박등록법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002936&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-02-24 | 대통령령 제15679호, 1998. 2. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b3778182ee6a9c11fd72d5c9a62d6aba24f6dead/kr/%EA%B5%AD%EC%A0%9C%EC%84%A0%EB%B0%95%EB%93%B1%EB%A1%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
