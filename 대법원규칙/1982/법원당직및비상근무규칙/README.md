@@ -1,0 +1,7 @@
+# 법원당직및비상근무규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005823&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-09-13 | 대법원규칙 제816호, 1982. 9. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0c1a8a418906d606af3fb8aa062c69eab47e765b/kr/%EB%B2%95%EC%9B%90%EB%8B%B9%EC%A7%81%EB%B0%8F%EB%B9%84%EC%83%81%EA%B7%BC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
