@@ -17,3 +17,4 @@
 | 1973-10-17 | 보건사회부령 제426호, 1973. 10. 17. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c3d7f7f298061001b447790c264f4f4572a61967/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1974-04-10 | 보건사회부령 제437호, 1974. 4. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5331a41a58af247c1b7ca2c4102e39f7545adb6d/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1975-12-02 | 보건사회부령 제502호, 1975. 12. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/732d979291e399af61c9571c14402e8fc685a764/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1977-01-09 | 보건사회부령 제543호, 1976. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/53e6256f076317060200ac6fd6f3885ce75508f9/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
