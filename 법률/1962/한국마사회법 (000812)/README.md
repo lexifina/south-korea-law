@@ -1,0 +1,7 @@
+# 한국마사회법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000812&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-01-20 | 법률 제1012호, 1962. 1. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0602eb619319f111e622c11ca0d1d1789e5ff082/kr/%ED%95%9C%EA%B5%AD%EB%A7%88%EC%82%AC%ED%9A%8C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
