@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1953-07-06 | 각령 제796호, 1953. 7. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/701955381f641186b86a52a12673658f295de52c/kr/%EA%B4%91%EC%97%85%EB%93%B1%EB%A1%9D%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1962-07-30 | 각령 제906호, 1962. 7. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/96ee2382376130ed0a74068fde86ed3132487b9a/kr/%EA%B4%91%EC%97%85%EB%93%B1%EB%A1%9D%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
