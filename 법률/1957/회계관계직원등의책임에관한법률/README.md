@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1957-07-25 | 법률 제441호, 1957. 7. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2af7145f25063b58bf2f870ddb46b0a663f12149/kr/%ED%9A%8C%EA%B3%84%EA%B4%80%EA%B3%84%EC%A7%81%EC%9B%90%EB%93%B1%EC%9D%98%EC%B1%85%EC%9E%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
+| 1962-02-07 | 법률 제1017호, 1962. 2. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2229e1a2ebc0a5c49d45bf6881d96e8ccfc2145c/kr/%ED%9A%8C%EA%B3%84%EA%B4%80%EA%B3%84%EC%A7%81%EC%9B%90%EB%93%B1%EC%9D%98%EC%B1%85%EC%9E%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
