@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1973-09-27 | 대법원규칙 제541호, 1973. 9. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b0487d03cdc438b3ba53c5d6c122530323834551/kr/%EB%B2%95%EC%9B%90%EA%B3%B5%EB%AC%B4%EC%9B%90%ED%8F%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1979-06-22 | 대법원규칙 제686호, 1979. 6. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9a340e3c568497616ca0256cff211977e95c972f/kr/%EB%B2%95%EC%9B%90%EA%B3%B5%EB%AC%B4%EC%9B%90%ED%8F%89%EC%A0%95%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
