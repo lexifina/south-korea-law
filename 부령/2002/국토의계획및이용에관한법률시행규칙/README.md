@@ -1,0 +1,7 @@
+# 국토의계획및이용에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009469&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2003-01-01 | 건설교통부령 제345호, 2002. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2b38d268d4eb76234e4e0548901e0ee6be2eb122/kr/%EA%B5%AD%ED%86%A0%EC%9D%98%EA%B3%84%ED%9A%8D%EB%B0%8F%EC%9D%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
