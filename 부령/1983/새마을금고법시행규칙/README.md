@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1983-06-04 | 내무부령 제396호, 1983. 6. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bc3566616a88e701f4886a12511357b86b270c02/kr/%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1990-05-19 | 내무부령 제507호, 1990. 5. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a222ac75ecda4ee020a830396f1f3439c4016d8/kr/%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1991-03-14 | 내무부령 제528호, 1991. 3. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9a5110d2002933f14171aedc5c87ab8a4574231d/kr/%EC%83%88%EB%A7%88%EC%9D%84%EA%B8%88%EA%B3%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
