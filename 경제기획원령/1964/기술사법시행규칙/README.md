@@ -1,0 +1,7 @@
+# 기술사법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006887&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-07-11 | 경제기획원령 제36호, 1964. 7. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7505a7acb12b2786fa663099197e0c71f1ba707b/kr/%EA%B8%B0%EC%88%A0%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
