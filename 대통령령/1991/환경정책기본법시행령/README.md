@@ -1,0 +1,7 @@
+# 환경정책기본법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005685&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-02-02 | 대통령령 제13303호, 1991. 2. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e4f5beb6b9398fa4947db2b147b1cd2668dfd4c4/kr/%ED%99%98%EA%B2%BD%EC%A0%95%EC%B1%85%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
