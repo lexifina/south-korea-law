@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1992-09-01 | 총리령 제408호, 1992. 8. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/05b25f36ec8eab7d6e45c82aa46df3abd65ffe73/kr/%EC%9E%90%EC%97%B0%ED%99%98%EA%B2%BD%EB%B3%B4%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1995-04-04 | 환경부령 제8호, 1995. 4. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/970b2ca509b0eda5bd0ebb68e11831c06aed401b/kr/%EC%9E%90%EC%97%B0%ED%99%98%EA%B2%BD%EB%B3%B4%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-04-01 | 환경부령 제46호, 1998. 4. 1. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/663567ae2ade83fd95bcd1f11a04fd527fcb9207/kr/%EC%9E%90%EC%97%B0%ED%99%98%EA%B2%BD%EB%B3%B4%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
