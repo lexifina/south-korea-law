@@ -1,0 +1,7 @@
+# 공증인수수료규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006364&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1979-07-01 | 법무부령 제211호, 1979. 6. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/10d91dd7d9e1944bc50ccd30bdf83e073c4ddb55/kr/%EA%B3%B5%EC%A6%9D%EC%9D%B8%EC%88%98%EC%88%98%EB%A3%8C%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
