@@ -1,0 +1,7 @@
+# 약관의규제에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004135&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-07-01 | 대통령령 제12197호, 1987. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3856cd0e350d371c5ec282a1bf17670737e7e3fa/kr/%EC%95%BD%EA%B4%80%EC%9D%98%EA%B7%9C%EC%A0%9C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
