@@ -1,0 +1,7 @@
+# 국민건강증진법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002814&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-09-01 | 대통령령 제14757호, 1995. 9. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2620bb82ba90fb9b9cfe3ff126477fc621b0a87e/kr/%EA%B5%AD%EB%AF%BC%EA%B1%B4%EA%B0%95%EC%A6%9D%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
