@@ -1,0 +1,7 @@
+# 하천법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008580&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-05-30 | 경제기획원령 제13호, 1962. 5. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7de5ffe982e141e92268f3166ffcf7378f9306bd/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
