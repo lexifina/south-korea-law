@@ -1,0 +1,7 @@
+# 민주평화통일자문회의법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003546&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-09-01 | 대통령령 제13092호, 1990. 9. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/02ba23a2e5250be667d7f60275dc43ec91da7a33/kr/%EB%AF%BC%EC%A3%BC%ED%8F%89%ED%99%94%ED%86%B5%EC%9D%BC%EC%9E%90%EB%AC%B8%ED%9A%8C%EC%9D%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
