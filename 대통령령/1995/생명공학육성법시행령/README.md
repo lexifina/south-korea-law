@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-07-13 | 대통령령 제14731호, 1995. 7. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f7d2322f5739fe04d6ed2fad7ece22808369b27/kr/%EC%83%9D%EB%AA%85%EA%B3%B5%ED%95%99%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1999-05-24 | 대통령령 제16326호, 1999. 5. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e674906865b510051f77b24349c2cb9dfa5399a9/kr/%EC%83%9D%EB%AA%85%EA%B3%B5%ED%95%99%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
