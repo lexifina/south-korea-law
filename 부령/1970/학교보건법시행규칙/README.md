@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1970-09-14 | 문교부령 제268호, 1970. 9. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/228f351661c19948690c057249678e1c4e6ff8ad/kr/%ED%95%99%EA%B5%90%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1971-12-06 | 문교부령 제287호, 1971. 12. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a651d8fc2d741057f5bd7fed8f1a216ed31b5874/kr/%ED%95%99%EA%B5%90%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1974-01-24 | 문교부령 제333호, 1974. 1. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b95ee900c542d4e8faf0a828d356e0d5c27437b8/kr/%ED%95%99%EA%B5%90%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
