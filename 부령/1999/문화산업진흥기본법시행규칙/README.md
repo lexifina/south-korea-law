@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1999-07-20 | 문화관광부령 제28호, 1999. 7. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/18042b07aa6e7b3d28dcef943ae57f4f89dcf9de/kr/%EB%AC%B8%ED%99%94%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2002-09-06 | 문화관광부령 제69호, 2002. 9. 6. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/127fcd0033bd6abb3230786b8a2470252dca7b33/kr/%EB%AC%B8%ED%99%94%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
