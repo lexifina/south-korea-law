@@ -1,0 +1,7 @@
+# 문화예술진흥법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003501&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1972-09-29 | 대통령령 제6357호, 1972. 9. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ff3388cac946bb09bf5d5388f3c5c82b9b5d309f/kr/%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
