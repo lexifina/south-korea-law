@@ -1,0 +1,7 @@
+# 환경개선비용부담법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000171&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-07-01 | 법률 제4493호, 1991. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51703f6c54de3ee4c5d1a0542d41b3c2a25469fc/kr/%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EB%B9%84%EC%9A%A9%EB%B6%80%EB%8B%B4%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
