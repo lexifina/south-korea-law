@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1992-07-21 | 대통령령 제13699호, 1992. 7. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/091c3734e1c7b0e50ed209e2d4b84dd2b3c645a4/kr/%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EB%B9%84%EC%9A%A9%EB%B6%80%EB%8B%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1992-12-31 | 대통령령 제13823호, 1992. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/880bd9aa730550f577ed127bd0a54f2a518e478b/kr/%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EB%B9%84%EC%9A%A9%EB%B6%80%EB%8B%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
