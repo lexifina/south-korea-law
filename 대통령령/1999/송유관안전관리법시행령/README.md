@@ -1,0 +1,7 @@
+# 송유관안전관리법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003994&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-08-09 | 대통령령 제16379호, 1999. 6. 8. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/be7e84c89e6abd29ab3ad9f6e0aa81bd7c6ddc88/kr/%EC%86%A1%EC%9C%A0%EA%B4%80%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
