@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1993-10-18 | 체신부령 제864호, 1993. 10. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d3d49e745df6ff8d34d9eaa5d259969a78ecc989/kr/%EC%9A%B0%ED%8E%B8%ED%99%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-01-01 | 정보통신부령 제44호, 1997. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1086dc086eee8f3f9419c3cce7a1d3d1ff70190d/kr/%EC%9A%B0%ED%8E%B8%ED%99%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
