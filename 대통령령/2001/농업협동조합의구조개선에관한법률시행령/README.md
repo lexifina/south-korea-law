@@ -1,0 +1,7 @@
+# 농업협동조합의구조개선에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009260&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-12-15 | 대통령령 제17422호, 2001. 12. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/576bb53639e5dd0b38ed2f753c9dab044df13815/kr/%EB%86%8D%EC%97%85%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EC%9D%98%EA%B5%AC%EC%A1%B0%EA%B0%9C%EC%84%A0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
