@@ -7,3 +7,4 @@
 | 1981-07-01 | 내무부령 제350호, 1981. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c25a31c940f59e54e5531e6d27c9e1a5a89beaad/kr/%EC%98%A8%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1996-07-03 | 내무부령 제686호, 1996. 7. 3. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7092d441059b0d45394f5fd1aebc90f44c604133/kr/%EC%98%A8%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-02-05 | 행정자치부령 제34호, 1999. 2. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/82abe02d5b48301e52c2ef91971b46c4610baddc/kr/%EC%98%A8%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2000-06-16 | 행정자치부령 제99호, 2000. 6. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/43992fc29115edeed9bdae63630a49a56b448efc/kr/%EC%98%A8%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
