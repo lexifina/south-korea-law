@@ -1,0 +1,7 @@
+# 사도장학금에관한규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003722&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-07-05 | 대통령령 제13041호, 1990. 7. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a836eb2a2f740e84da254c8c61e94197847aa5e5/kr/%EC%82%AC%EB%8F%84%EC%9E%A5%ED%95%99%EA%B8%88%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
