@@ -1,0 +1,7 @@
+# 학점인정등에관한법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000891&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-03-01 | 법률 제5275호, 1997. 1. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3b02a6177d40ea29d8b9d6081c2af7a5a93c4311/kr/%ED%95%99%EC%A0%90%EC%9D%B8%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
