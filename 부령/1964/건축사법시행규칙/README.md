@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1964-07-04 | 건설부령 제15호, 1964. 7. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1e304aa19a4466f23f55df98a20f7514f5e65d8e/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1969-06-30 | 건설부령 제77호, 1969. 6. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d437b91a9323a3b30bff7c1a3a00e1cca1dda71e/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
