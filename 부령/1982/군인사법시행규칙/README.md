@@ -10,3 +10,4 @@
 | 1989-10-27 | 국방부령 제405호, 1989. 10. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/465fc47ece763446e829f5646db6cdd706977d70/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1990-04-09 | 국방부령 제413호, 1990. 4. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0ecaf001e9e69963551081ce7a389e3ff5f78a67/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1991-06-03 | 국방부령 제868호, 1991. 6. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0cdf85f25f1d17b9dd63d4be6975bcdd1d833a1d/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1992-01-11 | 국방부령 제429호, 1992. 1. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e4ea9ce7919d5bf91d625c3f171c8dc34a9fb651/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
