@@ -1,0 +1,7 @@
+# 검찰압수물사무규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006205&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-01-01 | 법무부령 제231호, 1981. 12. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3a676f806933ce130e2e670ab1d5a3566f719eb4/kr/%EA%B3%B5%EC%86%8C%EC%B2%AD%EC%95%95%EC%88%98%EB%AC%BC%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
