@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1984-09-01 | 대통령령 제11494호, 1984. 9. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0e79e8921113d9c34b3f1baa9a2dc6ff3911dd66/kr/%EC%A0%84%EA%B8%B0%ED%86%B5%EC%8B%A0%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1987-01-01 | 대통령령 제12025호, 1986. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/198f4aa017edb319f1031051b806da9137726c32/kr/%EC%A0%84%EA%B8%B0%ED%86%B5%EC%8B%A0%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
