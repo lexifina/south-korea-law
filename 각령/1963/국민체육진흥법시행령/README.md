@@ -1,0 +1,7 @@
+# 국민체육진흥법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002845&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-03-18 | 각령 제1233호, 1963. 3. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e0b23c741bd17ac4d93c7d8ac845d4e118434f81/kr/%EA%B5%AD%EB%AF%BC%EC%B2%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
