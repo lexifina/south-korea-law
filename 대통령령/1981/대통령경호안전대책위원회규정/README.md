@@ -1,0 +1,7 @@
+# 대통령경호안전대책위원회규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003330&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-03-02 | 대통령령 제10233호, 1981. 3. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/930983e5fc037d06c1a11e7f20ff4df0aeac7863/kr/%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B2%BD%ED%98%B8%EC%95%88%EC%A0%84%EB%8C%80%EC%B1%85%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
