@@ -1,0 +1,7 @@
+# 의료기사등에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004481&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-04-19 | 대통령령 제14983호, 1996. 4. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3faf04a8a8709905ca4b7af4075859cafebe474d/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EC%82%AC%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
