@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1951-11-18 | 대통령령 제567호, 1951. 11. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f44487eea319c266d0c24ef0602737ad5ba5b673/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1962-12-12 | 각령 제1068호, 1962. 12. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7d9a768d673c25c2e0c71ef1ad3f40d6e354d883/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1964-01-01 | 각령 제1564호, 1963. 9. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dd1f23bbf60f9bb33a0b631aba74dc564879e1f7/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
