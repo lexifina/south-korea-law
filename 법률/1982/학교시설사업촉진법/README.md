@@ -1,0 +1,7 @@
+# 학교시설사업촉진법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000895&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1983-04-01 | 법률 제3634호, 1982. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3881373ba9ae856948cdbb6fa927dd91dd046bfe/kr/%ED%95%99%EA%B5%90%EC%8B%9C%EC%84%A4%EC%82%AC%EC%97%85%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
