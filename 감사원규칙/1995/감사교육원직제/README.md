@@ -1,0 +1,7 @@
+# 감사교육원직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008771&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-02-16 | 감사원규칙 제105호, 1995. 2. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ba3684cc9d555ceeec2d3272c3087f229557eecb/kr/%EA%B0%90%EC%82%AC%EA%B5%90%EC%9C%A1%EC%9B%90%EC%A7%81%EC%A0%9C/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
