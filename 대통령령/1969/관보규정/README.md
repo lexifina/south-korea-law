@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1969-02-01 | 대통령령 제3759호, 1969. 2. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0d3c4ef3562f643695452ec06483b90d0b86cbfe/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1994-12-23 | 대통령령 제14438호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9b22e985b4859283a317b90a1d0730b6b09e5176/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
