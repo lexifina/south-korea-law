@@ -11,3 +11,4 @@
 | 1978-01-01 | 상공부령 제532호, 1977. 12. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c83f0ae78668e0580a740c4bb1dafce0270760e0/kr/%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1978-01-01 | 동력자원부령 제1호, 1978. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/32af09f80ae52f70f073b82f5d470ff8fe11f11e/kr/%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1982-07-19 | 동력자원부령 제51호, 1982. 7. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f96a4a0cb771d3bf7ea24e7074554c529a85634a/kr/%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1982-12-11 | 동력자원부령 제54호, 1982. 9. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8524081bd397ce86103821469e92fe2b3393d7ae/kr/%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
