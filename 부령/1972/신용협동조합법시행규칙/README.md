@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1972-09-11 | 재무부령 제912호, 1972. 9. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e9b8467279983f1419f8b06c96ed2af34cf80957/kr/%EC%8B%A0%EC%9A%A9%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1974-06-04 | 재무부령 제1030호, 1974. 6. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/892ee259c44171ac3b49b1659d04ddf882252d37/kr/%EC%8B%A0%EC%9A%A9%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
