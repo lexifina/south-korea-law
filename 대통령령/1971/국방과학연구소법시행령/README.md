@@ -1,0 +1,7 @@
+# 국방과학연구소법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002850&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1971-01-22 | 대통령령 제5490호, 1971. 1. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cec6acb15deb659fdef3a0078f9e79ef8691ce7e/kr/%EA%B5%AD%EB%B0%A9%EA%B3%BC%ED%95%99%EC%97%B0%EA%B5%AC%EC%86%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
