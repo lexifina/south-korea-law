@@ -1,0 +1,7 @@
+# 재외공관의분관ㆍ출장소의명칭ㆍ위치및관할구역등에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008002&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-08-02 | 외무부령 제186호, 1996. 8. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d5be348575026732813632debc2fe157ae8922d/kr/%EC%9E%AC%EC%99%B8%EA%B3%B5%EA%B4%80%EC%9D%98%EB%B6%84%EA%B4%80%E3%86%8D%EC%B6%9C%EC%9E%A5%EC%86%8C%EC%9D%98%EB%AA%85%EC%B9%AD%E3%86%8D%EC%9C%84%EC%B9%98%EB%B0%8F%EA%B4%80%ED%95%A0%EA%B5%AC%EC%97%AD%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EC%99%B8%EA%B5%90%EB%B6%80%EB%A0%B9.md) |
