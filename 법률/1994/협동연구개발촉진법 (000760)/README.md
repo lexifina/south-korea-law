@@ -1,0 +1,7 @@
+# 협동연구개발촉진법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000760&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-04-01 | 법률 제4710호, 1994. 1. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b071ed3d110ca0fdbbc54aa564ccc80a8e0fd4d2/kr/%ED%98%91%EB%8F%99%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
