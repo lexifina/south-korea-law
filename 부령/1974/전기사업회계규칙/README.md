@@ -1,0 +1,7 @@
+# 전기사업회계규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008040&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1974-01-09 | 상공부령 제410호, 1974. 1. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7860454e334fbc601cfcd95139d447c6d95066c3/kr/%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%ED%9A%8C%EA%B3%84%EA%B7%9C%EC%B9%99/%EA%B8%B0%ED%9B%84%EC%97%90%EB%84%88%EC%A7%80%ED%99%98%EA%B2%BD%EB%B6%80%EB%A0%B9.md) |
