@@ -1,0 +1,7 @@
+# 국가인권위원회법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009297&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2002-02-09 | 대통령령 제17517호, 2002. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fc6c40e64d9514274eb862ac5a364db02cfa1c6c/kr/%EA%B5%AD%EA%B0%80%EC%9D%B8%EA%B6%8C%EC%9C%84%EC%9B%90%ED%9A%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
