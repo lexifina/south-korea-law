@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-03-03 | 통일부령 제1호, 1998. 3. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec584e54b5ba6161fef841502acc29b9c26b95b7/kr/%ED%86%B5%EC%9D%BC%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1998-04-18 | 통일부령 제2호, 1998. 4. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/627c9fc1a2ff11020e23968a4246f2524631c044/kr/%ED%86%B5%EC%9D%BC%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
