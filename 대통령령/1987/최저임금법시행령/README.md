@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1987-07-01 | 대통령령 제12207호, 1987. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7b5975616582fc471c75fb0de03a27eca33493b0/kr/%EC%B5%9C%EC%A0%80%EC%9E%84%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1988-07-07 | 대통령령 제12488호, 1988. 7. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6761706627089379f747e4cb4960b0fa12e3c0c/kr/%EC%B5%9C%EC%A0%80%EC%9E%84%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1989-07-04 | 대통령령 제12746호, 1989. 7. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e1ee595e302a0a2dc0c8495a297c2a07d950bf22/kr/%EC%B5%9C%EC%A0%80%EC%9E%84%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
