@@ -1,0 +1,7 @@
+# 우체국예금ㆍ보험에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009746&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-07-30 | 대통령령 제18500호, 2004. 7. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/21411308c69c76fb1c7bc9579ce3d1d4438223d2/kr/%EC%9A%B0%EC%B2%B4%EA%B5%AD%EC%98%88%EA%B8%88%E3%86%8D%EB%B3%B4%ED%97%98%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
