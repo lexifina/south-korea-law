@@ -1,0 +1,7 @@
+# 장기등이식에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004623&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-02-09 | 대통령령 제16704호, 2000. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/664f0221356f87aa12906c97c04bcd386a079854/kr/%EC%9E%A5%EA%B8%B0%EB%93%B1%EC%9D%B4%EC%8B%9D%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
