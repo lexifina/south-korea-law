@@ -9,3 +9,4 @@
 | 1998-01-01 | 대통령령 제15598호, 1997. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7c0dece2338540fda761edbc403784097ef373c7/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
 | 1999-02-08 | 대통령령 제16116호, 1999. 2. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e789ebec94c73c8e4cafef445392c9a37bf55f51/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
 | 2001-07-01 | 대통령령 제17275호, 2001. 6. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f5507298da9679500f969096087700eae26ccc44/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 2003-02-11 | 대통령령 제17900호, 2003. 2. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/47678b13d6bdbff522d71ff8bcb6739a7a847c37/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
