@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1974-12-31 | 총리령 제142호, 1974. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3953e4268b2a74943c57c009adde260bfc5dee1d/kr/%EA%B5%AD%EA%B0%80%EA%B8%B0%EC%88%A0%EC%9E%90%EA%B2%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1976-02-28 | 총리령 제165호, 1976. 2. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d8f207c320c94933590850608108fa346708d07/kr/%EA%B5%AD%EA%B0%80%EA%B8%B0%EC%88%A0%EC%9E%90%EA%B2%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1976-06-28 | 총리령 제173호, 1976. 6. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/835b746d55cf02e449d7fccee8dd71e04560ecbf/kr/%EA%B5%AD%EA%B0%80%EA%B8%B0%EC%88%A0%EC%9E%90%EA%B2%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
