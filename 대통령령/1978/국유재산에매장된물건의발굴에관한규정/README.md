@@ -1,0 +1,7 @@
+# 국유재산에매장된물건의발굴에관한규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002909&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1978-12-30 | 대통령령 제9247호, 1978. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31359c42ec677f6904b6910bdd7c12ee4eeb16ae/kr/%EA%B5%AD%EC%9C%A0%EC%9E%AC%EC%82%B0%EC%97%90%EB%A7%A4%EC%9E%A5%EB%90%9C%EB%AC%BC%EA%B1%B4%EC%9D%98%EB%B0%9C%EA%B5%B4%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
