@@ -9,3 +9,4 @@
 | 1963-02-27 | 상공부령 제116호, 1963. 2. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1e172a0f3d60862371424fdfb87f5fb764ac5ad5/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1965-10-07 | 상공부령 제144호, 1965. 10. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c513da7557cfe866f92c59349562ea700b837da7/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-06-23 | 상공부령 제274호, 1969. 6. 23. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d57fd1cb24e43b2c94ea62ddf7adecb9ef175f6/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1971-04-12 | 상공부령 제342호, 1971. 4. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa5906eb4643449f6c700f7049a10eb11d05c4c5/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
