@@ -1,0 +1,7 @@
+# 국가공무원총정원령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002645&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-01-01 | 대통령령 제15995호, 1998. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4fbc400c32649d634084f624bb86bb02c2f8f017/kr/%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%B4%9D%EC%A0%95%EC%9B%90%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
