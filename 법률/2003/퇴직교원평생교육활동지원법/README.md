@@ -1,0 +1,7 @@
+# 퇴직교원평생교육활동지원법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009537&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2003-07-29 | 법률 제6947호, 2003. 7. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ef832fafaba8d0b12961e583bcaccfc5fb5be7cf/kr/%ED%87%B4%EC%A7%81%EA%B5%90%EC%9B%90%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%ED%99%9C%EB%8F%99%EC%A7%80%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
