@@ -1,0 +1,7 @@
+# 택지개발촉진법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008504&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-06-05 | 건설부령 제299호, 1981. 6. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1f790633e99f3bc246f8e8f9dd09a2fae514949c/kr/%ED%83%9D%EC%A7%80%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
