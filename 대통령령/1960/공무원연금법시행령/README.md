@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1960-01-01 | 대통령령 제1558호, 1960. 2. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3d932f846914327cbdb33ab8919890ffe1a50161/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1960-11-10 | 국무원령 제95호, 1960. 11. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6c973049e06af923708e931ec9e4a2ad1128f6e/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1961-06-01 | 각령 제3호, 1961. 6. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7f5eecd0c37b1263709c88b8144ea51043206c91/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
