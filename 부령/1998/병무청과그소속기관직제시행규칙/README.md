@@ -1,0 +1,7 @@
+# 병무청과그소속기관직제시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007245&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-02-28 | 국방부령 제482호, 1998. 2. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0dc95737207ed8bacdd790dbbfdaa71e02397c61/kr/%EB%B3%91%EB%AC%B4%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
