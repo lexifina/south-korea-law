@@ -1,0 +1,7 @@
+# 공탁금의이자에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005711&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-09-25 | 대법원규칙 제425호, 1970. 9. 25. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d214470f527d07b1c34a8ebf93a596af04dbce89/kr/%EA%B3%B5%ED%83%81%EA%B8%88%EC%9D%98%EC%9D%B4%EC%9E%90%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
