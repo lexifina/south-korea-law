@@ -13,3 +13,4 @@
 | 1973-09-07 | 외무부령 제82호, 1973. 9. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cd952e0dd625d812489abe0e77fc563ea36d09bc/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1975-01-01 | 외무부령 제88호, 1974. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0104fea7e959fe567d86c5fb53a189b8a98df5e2/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1975-01-21 | 외무부령 제89호, 1975. 1. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cae67c6bb159b24c34fdbe7e5123ef95a3898335/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1975-04-01 | 외무부령 제91호, 1975. 4. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/86af30d43aa911348763e4e661436357e91307cc/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
