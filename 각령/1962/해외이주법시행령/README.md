@@ -1,0 +1,7 @@
+# 해외이주법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005593&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-06-16 | 각령 제827호, 1962. 6. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0cd1f427f07947ce34b0edcdd5add382fa03e360/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
