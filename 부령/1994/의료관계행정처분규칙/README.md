@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1994-09-12 | 보건사회부령 제944호, 1994. 9. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9f9fcbb94a1eb19ba230c545bb4e307e0d9db7f9/kr/%EC%9D%98%EB%A3%8C%EA%B4%80%EA%B3%84%ED%96%89%EC%A0%95%EC%B2%98%EB%B6%84%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
+| 1996-10-19 | 보건복지부령 제35호, 1996. 10. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/474afd23419541a18bc082293aefa84083ce3316/kr/%EC%9D%98%EB%A3%8C%EA%B4%80%EA%B3%84%ED%96%89%EC%A0%95%EC%B2%98%EB%B6%84%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
