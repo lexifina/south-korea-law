@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1969-05-01 | 대법원규칙 제342호, 1969. 5. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1bc0310b1906f8a30a11fdd7971fc17615007927/kr/%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%EB%B9%84%EC%84%9C%EC%8B%A4%EC%A7%81%EC%A0%9C%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1988-02-25 | 대법원규칙 제1002호, 1988. 2. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c9841fb05675261b4c61413bcf452dba8552c201/kr/%EB%8C%80%EB%B2%95%EC%9B%90%EC%9E%A5%EB%B9%84%EC%84%9C%EC%8B%A4%EC%A7%81%EC%A0%9C%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
