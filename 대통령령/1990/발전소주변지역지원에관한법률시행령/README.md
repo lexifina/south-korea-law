@@ -1,0 +1,7 @@
+# 발전소주변지역지원에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003564&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-03-08 | 대통령령 제12950호, 1990. 3. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6d724de4f4eaef7167fa4faa66effb352d0e200/kr/%EB%B0%9C%EC%A0%84%EC%86%8C%EC%A3%BC%EB%B3%80%EC%A7%80%EC%97%AD%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
