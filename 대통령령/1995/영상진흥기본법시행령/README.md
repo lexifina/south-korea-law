@@ -1,0 +1,7 @@
+# 영상진흥기본법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004214&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-07-21 | 대통령령 제14741호, 1995. 7. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31614c53e9876e5688a10c5ff61da378947a04eb/kr/%EC%98%81%EC%83%81%EC%A7%84%ED%9D%A5%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
