@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1951-06-22 | 재무부령 제38호, 1951. 6. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3fc64b61c49046f8f8823c78a6212bbdd57c0c1d/kr/%EA%B5%AD%EC%84%B8%EC%A7%95%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1962-02-06 | 재무부령 제240호, 1962. 2. 6. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec1f0e0cee4fbee3d25a0a9b409c686ad70ee72c/kr/%EA%B5%AD%EC%84%B8%EC%A7%95%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
