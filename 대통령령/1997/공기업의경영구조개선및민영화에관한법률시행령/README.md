@@ -1,0 +1,7 @@
+# 공기업의경영구조개선및민영화에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002286&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-10-01 | 대통령령 제15488호, 1997. 10. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0c398aa66e9d2d7498c9790ffb9384333d71305a/kr/%EA%B3%B5%EA%B8%B0%EC%97%85%EC%9D%98%EA%B2%BD%EC%98%81%EA%B5%AC%EC%A1%B0%EA%B0%9C%EC%84%A0%EB%B0%8F%EB%AF%BC%EC%98%81%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
