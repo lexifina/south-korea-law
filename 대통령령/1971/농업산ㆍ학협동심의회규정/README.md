@@ -1,0 +1,7 @@
+# 농업산ㆍ학협동심의회규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003243&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1971-12-28 | 대통령령 제5889호, 1971. 12. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e167eb516556755bd92a711a508c32bb49deec44/kr/%EB%86%8D%EC%97%85%EC%82%B0%E3%86%8D%ED%95%99%ED%98%91%EB%8F%99%EC%8B%AC%EC%9D%98%ED%9A%8C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
