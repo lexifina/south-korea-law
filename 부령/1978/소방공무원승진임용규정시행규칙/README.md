@@ -1,0 +1,7 @@
+# 소방공무원승진임용규정시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007512&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1978-07-12 | 내무부령 제265호, 1978. 7. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c24708a33b422adee31c9a12b8d1576d12ce3b48/kr/%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%8A%B9%EC%A7%84%EC%9E%84%EC%9A%A9%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
