@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1969-01-28 | 대통령령 제3745호, 1969. 1. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8ed6d9f76cf59cfcc49ed8aabd41e0e838d6bd17/kr/%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B3%B5%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1973-05-31 | 대통령령 제6716호, 1973. 5. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9aa9da4e0b94e6d805220561ee4f7b0b390dd2e7/kr/%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B3%B5%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
