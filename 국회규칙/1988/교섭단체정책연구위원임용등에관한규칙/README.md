@@ -1,0 +1,7 @@
+# 교섭단체정책연구위원임용등에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006005&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1988-07-23 | 국회규칙 제44호, 1988. 7. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a9849adc144f379975b93f789a976516b25f9a16/kr/%EA%B5%90%EC%84%AD%EB%8B%A8%EC%B2%B4%EC%A0%95%EC%B1%85%EC%97%B0%EA%B5%AC%EC%9C%84%EC%9B%90%EC%9E%84%EC%9A%A9%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
