@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1989-01-01 | 내무부령 제481호, 1988. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1d33689eab7a1bcc985711498baabf78bff0df4a/kr/%EC%A7%80%EB%B0%A9%EA%B5%90%EB%B6%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1990-01-01 | 내무부령 제503호, 1989. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1102de16414b6bd3d13e63458b4ba17c44122b3b/kr/%EC%A7%80%EB%B0%A9%EA%B5%90%EB%B6%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
