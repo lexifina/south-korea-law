@@ -1,0 +1,7 @@
+# 국립학교설치령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002801&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1953-04-20 | 대통령령 제780호, 1953. 4. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/05caabe15b18208dc69f8269301c660de1c6aac9/kr/%EA%B5%AD%EB%A6%BD%ED%95%99%EA%B5%90%EC%84%A4%EC%B9%98%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
