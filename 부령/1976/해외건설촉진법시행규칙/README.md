@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1976-05-13 | 건설부령 제171호, 1976. 5. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e9c5b44af9af0669e61d369b3a1fcf7246ca498d/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1977-05-09 | 건설부령 제188호, 1977. 5. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e734883d1e9646039becf322e5e89efef9fb5a61/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1979-09-14 | 건설부령 제245호, 1979. 9. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4dad88f7b453a49be04669123f972e18789ecead/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
