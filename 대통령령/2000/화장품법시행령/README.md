@@ -1,0 +1,7 @@
+# 화장품법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005668&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-07-01 | 대통령령 제16869호, 2000. 6. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cf39f8bdd3250bc5161e031d0ee2015cc49ca41e/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
