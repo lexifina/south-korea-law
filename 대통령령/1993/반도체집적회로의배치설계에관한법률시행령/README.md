@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1993-09-01 | 대통령령 제13972호, 1993. 8. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a2d7129f41690bb1826cecc85d7b48a7ae70955d/kr/%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A7%91%EC%A0%81%ED%9A%8C%EB%A1%9C%EC%9D%98%EB%B0%B0%EC%B9%98%EC%84%A4%EA%B3%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1995-07-01 | 대통령령 제14700호, 1995. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b8eec44fa538b527beb94e3db2711a92cf756126/kr/%EB%B0%98%EB%8F%84%EC%B2%B4%EC%A7%91%EC%A0%81%ED%9A%8C%EB%A1%9C%EC%9D%98%EB%B0%B0%EC%B9%98%EC%84%A4%EA%B3%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
