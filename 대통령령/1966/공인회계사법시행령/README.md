@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1966-09-01 | 대통령령 제2733호, 1966. 9. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/952c29a71b45d1db9609977814980a1c07dd6a2b/kr/%EA%B3%B5%EC%9D%B8%ED%9A%8C%EA%B3%84%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1969-03-31 | 대통령령 제3853호, 1969. 3. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8f9ae7b91c115d728dddd38f87acb6baf823be6f/kr/%EA%B3%B5%EC%9D%B8%ED%9A%8C%EA%B3%84%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
