@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1964-09-09 | 국회규칙 제8호, 1964. 9. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7d11e5a4376d05ccda0b45451e6fea3a8f7d7f25/kr/%EA%B5%AD%ED%9A%8C%EC%9D%B8%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
+| 1967-04-15 | 국회규칙 제8호, 1967. 3. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e39a521db196251624e1ac8ee4b712e60a65daee/kr/%EA%B5%AD%ED%9A%8C%EC%9D%B8%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
