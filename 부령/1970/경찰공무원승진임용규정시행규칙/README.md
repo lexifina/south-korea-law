@@ -1,0 +1,7 @@
+# 경찰공무원승진임용규정시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006236&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-05-27 | 내무부령 제78호, 1970. 5. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3741568461cce21d9d532cb630f4e371b43118ef/kr/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%8A%B9%EC%A7%84%EC%9E%84%EC%9A%A9%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
