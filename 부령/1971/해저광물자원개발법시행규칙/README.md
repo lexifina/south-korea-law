@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1971-05-06 | 상공부령 제343호, 1971. 5. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/97fac819b0fbaffe350433730f28e0356a0bfa3b/kr/%ED%95%B4%EC%A0%80%EA%B4%91%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1978-01-01 | 동력자원부령 제1호, 1978. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0c5174713f8b35cd9b3809a0d17fbe3dbec05565/kr/%ED%95%B4%EC%A0%80%EA%B4%91%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1979-02-19 | 동력자원부령 제16호, 1979. 2. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de4045a5eae9a5b8cece9909aca29c8802c95f5d/kr/%ED%95%B4%EC%A0%80%EA%B4%91%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
