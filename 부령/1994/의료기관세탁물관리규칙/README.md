@@ -1,0 +1,7 @@
+# 의료기관세탁물관리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007860&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-09-27 | 보건사회부령 제948호, 1994. 9. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/676858100468fe90bf1969323507ef35327c785d/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B4%80%EC%84%B8%ED%83%81%EB%AC%BC%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
