@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1990-10-01 | 대통령령 제13113호, 1990. 9. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/08079a7f9d3cb33f97bc02e2b8be2cd0cf62d406/kr/%ED%95%B4%EB%B3%91%EB%8C%80%EC%82%AC%EB%A0%B9%EB%B6%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
+| 1998-10-07 | 대통령령 제15910호, 1998. 10. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a0bdf8245b45021bf84453a2a08bac3757c9b6f1/kr/%ED%95%B4%EB%B3%91%EB%8C%80%EC%82%AC%EB%A0%B9%EB%B6%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
