@@ -1,0 +1,7 @@
+# 한국주택금융공사법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009655&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-03-01 | 재정경제부령 제352호, 2004. 2. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/72922f545bb028fb9f6991f033abf727a9509d13/kr/%ED%95%9C%EA%B5%AD%EC%A3%BC%ED%83%9D%EA%B8%88%EC%9C%B5%EA%B3%B5%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
