@@ -1,0 +1,7 @@
+# 비료관리법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003695&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1977-05-14 | 대통령령 제8569호, 1977. 5. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/15e03e3aae51624acad0fc1a2178641325dc8e43/kr/%EB%B9%84%EB%A3%8C%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
