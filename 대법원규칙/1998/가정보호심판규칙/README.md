@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1998-07-01 | 대법원규칙 제1548호, 1998. 6. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/48dfc7858c8561bd3368436e1ddf2acb814d75d0/kr/%EA%B0%80%EC%A0%95%EB%B3%B4%ED%98%B8%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
 | 2002-07-01 | 대법원규칙 제1767호, 2002. 6. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b268a7fdad3b9693a960325d247b5d35f6fe1b5c/kr/%EA%B0%80%EC%A0%95%EB%B3%B4%ED%98%B8%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2003-05-29 | 대법원규칙 제1826호, 2003. 5. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/13146f5b747452565b181920a02492dc4f7ccbfe/kr/%EA%B0%80%EC%A0%95%EB%B3%B4%ED%98%B8%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
