@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1978-04-24 | 대통령령 제8968호, 1978. 4. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/64122a2547a089724a9f95009c99c79b5e731b1a/kr/%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%8A%B9%EC%A7%84%EC%9E%84%EC%9A%A9%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
 | 1980-03-11 | 대통령령 제9809호, 1980. 3. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4453aac111f5baf12a967cc36b88f2713ba046fd/kr/%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%8A%B9%EC%A7%84%EC%9E%84%EC%9A%A9%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1983-08-04 | 대통령령 제11190호, 1983. 8. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/45da82b8c428db0f804c0c091d40387975f0d048/kr/%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%8A%B9%EC%A7%84%EC%9E%84%EC%9A%A9%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
