@@ -1,0 +1,7 @@
+# 화물자동차운수사업법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001748&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-01-01 | 법률 제5408호, 1997. 8. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d6e08b28d22edee28a29e15ebce2d6660ed8fb85/kr/%ED%99%94%EB%AC%BC%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9A%B4%EC%88%98%EC%82%AC%EC%97%85%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
