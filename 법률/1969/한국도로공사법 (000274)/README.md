@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1969-01-17 | 법률 제2083호, 1969. 1. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/100f1e0d5b8f8e848559e0cd4530942f5c061651/kr/%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1972-12-30 | 법률 제2410호, 1972. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3fb3ce7386ced55d95db9760c27f220c6bd50c49/kr/%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
