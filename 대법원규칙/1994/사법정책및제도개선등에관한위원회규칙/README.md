@@ -1,0 +1,7 @@
+# 사법정책및제도개선등에관한위원회규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005883&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-11-05 | 대법원규칙 제1318호, 1994. 11. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/321b90c3893ae939ec21cdf07d0ab52600824b6a/kr/%EC%82%AC%EB%B2%95%EC%A0%95%EC%B1%85%EB%B0%8F%EC%A0%9C%EB%8F%84%EA%B0%9C%EC%84%A0%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
