@@ -1,0 +1,7 @@
+# 학교보건법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005379&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1968-12-18 | 대통령령 제3671호, 1968. 12. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/793a30b32ef0d181d5a6ec751cb5079fba223110/kr/%ED%95%99%EA%B5%90%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
