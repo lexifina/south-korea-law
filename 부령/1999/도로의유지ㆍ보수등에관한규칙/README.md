@@ -1,0 +1,7 @@
+# 도로의유지ㆍ보수등에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007083&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-08-09 | 건설교통부령 제205호, 1999. 8. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0c49baec04805fe9e6e9f764f6fa2d155f1a2f16/kr/%EB%8F%84%EB%A1%9C%EC%9D%98%EC%9C%A0%EC%A7%80%E3%86%8D%EB%B3%B4%EC%88%98%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
