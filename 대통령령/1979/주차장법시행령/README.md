@@ -1,0 +1,7 @@
+# 주차장법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004946&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1979-07-13 | 대통령령 제9536호, 1979. 7. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2aee198d75d192ea8a876b99614fff0eadc9abe2/kr/%EC%A3%BC%EC%B0%A8%EC%9E%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
