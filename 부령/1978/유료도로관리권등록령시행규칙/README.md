@@ -1,0 +1,7 @@
+# 유료도로관리권등록령시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007828&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1978-06-02 | 건설부령 제205호, 1978. 6. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f9a6ee2ecb537a334519bfcc6df205b01d1f0474/kr/%EC%9C%A0%EB%A3%8C%EB%8F%84%EB%A1%9C%EA%B4%80%EB%A6%AC%EA%B6%8C%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
