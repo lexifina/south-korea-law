@@ -1,0 +1,7 @@
+# 학교급식법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008585&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1993-08-10 | 교육부령 제637호, 1993. 8. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1098ac997b167fc0ee0aa3c29a9950d77621bc58/kr/%ED%95%99%EA%B5%90%EA%B8%89%EC%8B%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99%28%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9%29.md) |
