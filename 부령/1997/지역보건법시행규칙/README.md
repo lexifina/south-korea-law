@@ -1,0 +1,7 @@
+# 지역보건법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008360&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-02-14 | 보건복지부령 제45호, 1997. 2. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4d0efc6d36caea5f5d10bdf612deb10ad1a005a2/kr/%EC%A7%80%EC%97%AD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
