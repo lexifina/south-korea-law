@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-12-26 | 대법원규칙 제1403호, 1995. 12. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f489863139b99f408c2c5a77859c8bbf646dbddf/kr/%EC%A7%91%ED%96%89%EA%B4%80%EC%88%98%EC%88%98%EB%A3%8C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1997-01-01 | 대법원규칙 제1444호, 1996. 12. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/71401c5fad2c022cce1220210110492d6ee8b752/kr/%EC%A7%91%ED%96%89%EA%B4%80%EC%88%98%EC%88%98%EB%A3%8C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
