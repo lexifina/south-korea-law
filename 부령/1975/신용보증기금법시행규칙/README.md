@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1975-03-01 | 재무부령 제1089호, 1975. 3. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4f3638dad24e4faa9c8057d313bb584408e1eb0a/kr/%EC%8B%A0%EC%9A%A9%EB%B3%B4%EC%A6%9D%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1976-05-24 | 재무부령 제1186호, 1976. 5. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/587f56d63b6bad737adafc97761c460c2b676419/kr/%EC%8B%A0%EC%9A%A9%EB%B3%B4%EC%A6%9D%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
