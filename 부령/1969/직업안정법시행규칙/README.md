@@ -9,3 +9,4 @@
 | 1975-03-07 | 보건사회부령 제468호, 1975. 3. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bdab4d5c81debb8b1a5888a41d9e0d5e279b60c5/kr/%EC%A7%81%EC%97%85%EC%95%88%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1980-10-07 | 보건사회부령 제657호, 1980. 10. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/94031484d9d0d289deb89dd1a9af2048cc32d866/kr/%EC%A7%81%EC%97%85%EC%95%88%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1981-06-17 | 노동부령 제2호, 1981. 6. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31956991c7a0a983ca825b0560412d9fbe33f78d/kr/%EC%A7%81%EC%97%85%EC%95%88%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1981-08-01 | 노동부령 제6호, 1981. 8. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d69c00ca3d6898979d5e200ee81a712184b5821f/kr/%EC%A7%81%EC%97%85%EC%95%88%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
