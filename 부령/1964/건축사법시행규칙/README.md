@@ -1,0 +1,7 @@
+# 건축사법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006192&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-07-04 | 건설부령 제15호, 1964. 7. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1e304aa19a4466f23f55df98a20f7514f5e65d8e/kr/%EA%B1%B4%EC%B6%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
