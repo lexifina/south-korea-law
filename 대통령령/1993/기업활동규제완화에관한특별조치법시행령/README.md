@@ -1,0 +1,7 @@
+# 기업활동규제완화에관한특별조치법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003124&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1993-08-23 | 대통령령 제13963호, 1993. 8. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/81beb1ac37bc66c6d8d4966104ac8bff3a60d813/kr/%EA%B8%B0%EC%97%85%ED%99%9C%EB%8F%99%EA%B7%9C%EC%A0%9C%EC%99%84%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EC%A1%B0%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
