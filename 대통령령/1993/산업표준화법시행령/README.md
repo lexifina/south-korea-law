@@ -1,0 +1,7 @@
+# 산업표준화법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003802&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1993-06-09 | 대통령령 제13907호, 1993. 6. 9. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6a7b99fef3f5ea5587b5b1d335bcaea6be563ba3/kr/%EC%82%B0%EC%97%85%ED%91%9C%EC%A4%80%ED%99%94%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
