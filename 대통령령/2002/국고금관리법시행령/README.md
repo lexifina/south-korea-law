@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2003-01-01 | 대통령령 제17824호, 2002. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/065d833ec0e176517bb828a05550da907eee408c/kr/%EA%B5%AD%EA%B3%A0%EA%B8%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2004-01-01 | 대통령령 제18171호, 2003. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a110c0f2129b0e808686c82654760c768ec0d12b/kr/%EA%B5%AD%EA%B3%A0%EA%B8%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
