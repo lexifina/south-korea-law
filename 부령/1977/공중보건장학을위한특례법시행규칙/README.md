@@ -1,0 +1,7 @@
+# 공중보건장학을위한특례법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006357&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1977-03-12 | 보건사회부령 제555호, 1977. 3. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e5c651d48356b1add27c6c142edb8b7b64634a26/kr/%EA%B3%B5%EC%A4%91%EB%B3%B4%EA%B1%B4%EC%9E%A5%ED%95%99%EC%9D%84%EC%9C%84%ED%95%9C%ED%8A%B9%EB%A1%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
