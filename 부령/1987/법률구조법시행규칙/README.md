@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1987-07-06 | 법무부령 제301호, 1987. 7. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ce451149cc1f324e77402b00eae256d404c60e4b/kr/%EB%B2%95%EB%A5%A0%EA%B5%AC%EC%A1%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1995-02-20 | 법무부령 제400호, 1995. 2. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d52841c3d9314ba0f5409d7fd7e173e7044ba8ab/kr/%EB%B2%95%EB%A5%A0%EA%B5%AC%EC%A1%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
