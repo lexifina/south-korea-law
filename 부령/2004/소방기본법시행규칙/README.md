@@ -1,0 +1,7 @@
+# 소방기본법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009693&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2004-05-30 | 행정자치부령 제229호, 2004. 5. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/663fb6e14e02818db81155667f81e8423d7a51b3/kr/%EC%86%8C%EB%B0%A9%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
