@@ -1,0 +1,7 @@
+# 군법무관임용법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002977&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-12-30 | 대통령령 제12889호, 1989. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6c0129ca93b3dec488bcbdef78ff1b060e493210/kr/%EA%B5%B0%EB%B2%95%EB%AC%B4%EA%B4%80%EC%9E%84%EC%9A%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
