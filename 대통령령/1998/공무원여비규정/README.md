@@ -1,0 +1,7 @@
+# 공무원여비규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009402&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-02-24 | 대통령령 제15680호, 1998. 2. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec56a421b6c3e186548814187d9b7fe1d57783dc/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%97%AC%EB%B9%84%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
