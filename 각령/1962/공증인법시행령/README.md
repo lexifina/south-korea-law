@@ -17,3 +17,4 @@
 | 1990-11-01 | 대통령령 제13135호, 1990. 10. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/db6cfee1996faaf79552345614fa71218121a068/kr/%EA%B3%B5%EC%A6%9D%EC%9D%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1991-10-01 | 대통령령 제13390호, 1991. 6. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/46d22e9755100c651b4bf2818b4d84918aed1bd3/kr/%EA%B3%B5%EC%A6%9D%EC%9D%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1993-05-26 | 대통령령 제13889호, 1993. 5. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/59bd55a258f72e2001783bdd767683d7340d070d/kr/%EA%B3%B5%EC%A6%9D%EC%9D%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1993-12-31 | 대통령령 제14054호, 1993. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f0afbab35d28fe0c7da586196095fb428fadebed/kr/%EA%B3%B5%EC%A6%9D%EC%9D%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
