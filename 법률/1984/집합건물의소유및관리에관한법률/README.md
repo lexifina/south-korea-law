@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1985-04-11 | 법률 제3725호, 1984. 4. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d1889fd84e9a0e9c6ddbc46017eddb33e339be88/kr/%EC%A7%91%ED%95%A9%EA%B1%B4%EB%AC%BC%EC%9D%98%EC%86%8C%EC%9C%A0%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
+| 1986-05-12 | 법률 제3826호, 1986. 5. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/604f7c9e0c43376e8a112bcc00a198d6998fdde5/kr/%EC%A7%91%ED%95%A9%EA%B1%B4%EB%AC%BC%EC%9D%98%EC%86%8C%EC%9C%A0%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
