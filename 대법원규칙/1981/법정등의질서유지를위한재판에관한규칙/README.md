@@ -1,0 +1,7 @@
+# 법정등의질서유지를위한재판에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005864&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1982-01-01 | 대법원규칙 제794호, 1981. 12. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e2990b98b61f1dcfd177843fe6d1a44559c540b3/kr/%EB%B2%95%EC%A0%95%EB%93%B1%EC%9D%98%EC%A7%88%EC%84%9C%EC%9C%A0%EC%A7%80%EB%A5%BC%EC%9C%84%ED%95%9C%EC%9E%AC%ED%8C%90%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
