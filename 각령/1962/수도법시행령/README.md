@@ -23,3 +23,4 @@
 | 1995-07-01 | 대통령령 제14707호, 1995. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b7d23f5f9656c77b44e2a7d8f37e8147789f86f8/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1998-01-01 | 대통령령 제15598호, 1997. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ce76a9d99c2432d85d09687c513cb37f991e3a31/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1998-03-01 | 대통령령 제15659호, 1998. 2. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e02876273cd9267fff72fd398b5fdad2143c8d74/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1998-12-31 | 대통령령 제15964호, 1998. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ff4b95dc7ede26d249febe811903e4990cbb430f/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
