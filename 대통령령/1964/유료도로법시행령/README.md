@@ -1,0 +1,7 @@
+# 유료도로법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004376&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-07-23 | 대통령령 제1888호, 1964. 7. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e76652a276bcb7f799e6489565182fbb497e9e6e/kr/%EC%9C%A0%EB%A3%8C%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
