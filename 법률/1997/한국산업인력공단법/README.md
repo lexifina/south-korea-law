@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-01-01 | 법률 제5476호, 1997. 12. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4bdcf8a2bf60cc6cc7f1456142ce21fb2262f596/kr/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%B8%EB%A0%A5%EA%B3%B5%EB%8B%A8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1999-02-08 | 법률 제5880호, 1999. 2. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d0ba8442801cb012b31267125eba67a5220df17f/kr/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%B8%EB%A0%A5%EA%B3%B5%EB%8B%A8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
