@@ -1,0 +1,7 @@
+# 물품관리법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003517&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-01-01 | 각령 제1015호, 1962. 10. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/607e6e0f53e7a4233e605fb1e97a16ae37c0b1a7/kr/%EB%AC%BC%ED%92%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
