@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1973-02-16 | 법률 제2519호, 1973. 2. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/edeba5bdf262035eb4d4857a1f8d03cc7046a015/kr/%EA%B3%B5%EA%B3%B5%EC%B0%A8%EA%B4%80%EC%9D%98%EB%8F%84%EC%9E%85%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
+| 1974-01-01 | 법률 제2643호, 1973. 12. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4ef0fcc72bba7b4a377942a129c241c9e1616102/kr/%EA%B3%B5%EA%B3%B5%EC%B0%A8%EA%B4%80%EC%9D%98%EB%8F%84%EC%9E%85%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
