@@ -1,0 +1,7 @@
+# 판례심사위원회규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005964&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1958-09-01 | 대법원규칙 제42호, 1958. 8. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f818655bb0dfaec7e37b1999b3d06c42d83db3e3/kr/%ED%8C%90%EB%A1%80%EC%8B%AC%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
