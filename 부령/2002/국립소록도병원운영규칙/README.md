@@ -1,0 +1,7 @@
+# 국립소록도병원운영규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009363&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2002-10-24 | 보건복지부령 제224호, 2002. 10. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aa50ca2e90f37ed612365b9ac558b3c37296374c/kr/%EA%B5%AD%EB%A6%BD%EC%86%8C%EB%A1%9D%EB%8F%84%EB%B3%91%EC%9B%90%EC%9A%B4%EC%98%81%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
