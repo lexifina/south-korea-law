@@ -7,3 +7,4 @@
 | 1998-02-28 | 총리령 제683호, 1998. 2. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f754cf6302be0d1fdd8ca2f8fb3b4b57d1e7c630/kr/%EB%B2%95%EC%A0%9C%EC%B2%98%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-05-24 | 총리령 제695호, 1999. 5. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c388a0b90678a318b1013e9ea32c2848c56b7499/kr/%EB%B2%95%EC%A0%9C%EC%B2%98%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2000-08-28 | 총리령 제717호, 2000. 8. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/95e1c60d8619a158916ca8aeee658089611725c9/kr/%EB%B2%95%EC%A0%9C%EC%B2%98%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2002-08-19 | 총리령 제736호, 2002. 8. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a48c5395646b3a6540429c1531ebbcdfe2a8e7a8/kr/%EB%B2%95%EC%A0%9C%EC%B2%98%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
