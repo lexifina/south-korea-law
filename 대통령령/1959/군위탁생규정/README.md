@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1959-12-10 | 대통령령 제1530호, 1959. 12. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ba52675dd725db155a48ebc0cb030039971736f3/kr/%EA%B5%B0%EC%9C%84%ED%83%81%EC%83%9D%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1970-06-16 | 대통령령 제5051호, 1970. 6. 16. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/046ce006268b0eee78088eb38f255becff026499/kr/%EA%B5%B0%EC%9C%84%ED%83%81%EC%83%9D%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
