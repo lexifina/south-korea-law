@@ -1,0 +1,7 @@
+# 군사법원의소송절차에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005730&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-09-01 | 대법원규칙 제1080호, 1989. 8. 5. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ac452bff06e8d41d59eb79baa36641006d0018e0/kr/%EA%B5%B0%EC%82%AC%EB%B2%95%EC%9B%90%EC%9D%98%EC%86%8C%EC%86%A1%EC%A0%88%EC%B0%A8%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
