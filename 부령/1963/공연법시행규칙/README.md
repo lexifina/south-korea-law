@@ -17,3 +17,4 @@
 | 1988-12-27 | 문화공보부령 제98호, 1988. 12. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f46f5fbbe92ae38a5b773b528a625b8f5aa6ad06/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1989-02-22 | 문화공보부령 제99호, 1989. 2. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1cfe89aa944da213adb0061d0ebaa8cf5b5bce55/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1990-03-29 | 문화부령 제2호, 1990. 3. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d88968530c7342c09fff573591373cd8f2e43cc/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1991-06-22 | 문화부령 제5호, 1991. 6. 22. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f1bf6ef82c294311810897c3d645e81de8464aa1/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
