@@ -1,0 +1,7 @@
+# 한국도로공사법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005432&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1969-01-28 | 대통령령 제3745호, 1969. 1. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8ed6d9f76cf59cfcc49ed8aabd41e0e838d6bd17/kr/%ED%95%9C%EA%B5%AD%EB%8F%84%EB%A1%9C%EA%B3%B5%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
