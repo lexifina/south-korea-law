@@ -1,0 +1,7 @@
+# 법원보관금취급규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005827&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-01-03 | 대법원규칙 제1331호, 1995. 1. 3. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7024040480a6daa9f3e9520afe0f25b61cbfdb2f/kr/%EB%B2%95%EC%9B%90%EB%B3%B4%EA%B4%80%EA%B8%88%EC%B7%A8%EA%B8%89%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
