@@ -1,0 +1,7 @@
+# 폐기물관리법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005353&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-04-01 | 대통령령 제12119호, 1987. 4. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/07733653de8a027709b70dca7e91cdb4618c5c96/kr/%ED%8F%90%EA%B8%B0%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
