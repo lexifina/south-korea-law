@@ -13,3 +13,4 @@
 | 1982-10-11 | 노동부령 제16호, 1982. 10. 11. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/37fd01de57ac4d2d46204600c2935148be498779/kr/%EC%A7%81%EC%97%85%EC%95%88%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1984-10-02 | 노동부령 제27호, 1984. 10. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/daaa6259b59db7419cd89bb212c5c5f24cc39756/kr/%EC%A7%81%EC%97%85%EC%95%88%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1986-05-12 | 노동부령 제34호, 1986. 5. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7247c11c0ace8b12c310fe0d5bd8b26d8f76fa8c/kr/%EC%A7%81%EC%97%85%EC%95%88%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1989-04-29 | 노동부령 제52호, 1989. 4. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5e5abf6ad43b42f1b74a049cccd925bc15688bd6/kr/%EC%A7%81%EC%97%85%EC%95%88%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
