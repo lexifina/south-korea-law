@@ -1,0 +1,7 @@
+# 지방세법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008334&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1950-03-28 | 내무부령 제11호, 1950. 3. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9364e5b99133aa18c311e976ccf239483ed062ac/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
