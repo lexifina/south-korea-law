@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1999-08-09 | 환경부령 제80호, 1999. 8. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eff7ba86376a85debc8faee788055d50e40b9b32/kr/%ED%95%9C%EA%B0%95%EC%88%98%EA%B3%84%EC%83%81%EC%88%98%EC%9B%90%EC%88%98%EC%A7%88%EA%B0%9C%EC%84%A0%EB%B0%8F%EC%A3%BC%EB%AF%BC%EC%A7%80%EC%9B%90%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2001-04-17 | 환경부령 제105호, 2001. 4. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a139075420647e277cd0d4ae2205d983f3ae47db/kr/%ED%95%9C%EA%B0%95%EC%88%98%EA%B3%84%EC%83%81%EC%88%98%EC%9B%90%EC%88%98%EC%A7%88%EA%B0%9C%EC%84%A0%EB%B0%8F%EC%A3%BC%EB%AF%BC%EC%A7%80%EC%9B%90%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
