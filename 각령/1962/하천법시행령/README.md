@@ -1,0 +1,7 @@
+# 하천법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005370&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-03-22 | 각령 제548호, 1962. 3. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f50a26f168bf953c77f3630310cc73b2e9f2a1b2/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
