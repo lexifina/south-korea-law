@@ -1,0 +1,7 @@
+# 검찰청사무기구에관한규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002132&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-09-03 | 각령 제953호, 1962. 9. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/50c67397b5992ee49d8911117507efd892c146ae/kr/%EA%B2%80%EC%B0%B0%EC%B2%AD%EC%82%AC%EB%AC%B4%EA%B8%B0%EA%B5%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
