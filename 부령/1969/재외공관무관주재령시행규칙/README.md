@@ -1,0 +1,7 @@
+# 재외공관무관주재령시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008000&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1969-08-04 | 국방부령 제169호, 1969. 8. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/010ece2953f3322ab22b1ef0fa00b6ba6cf9875a/kr/%EC%9E%AC%EC%99%B8%EA%B3%B5%EA%B4%80%EB%AC%B4%EA%B4%80%EC%A3%BC%EC%9E%AC%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
