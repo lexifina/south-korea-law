@@ -1,0 +1,7 @@
+# 직업안정법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005146&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-02-27 | 각령 제496호, 1962. 2. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6c3a989d642262d2d8f2a2c9c1398869bf2ae2c/kr/%EC%A7%81%EC%97%85%EC%95%88%EC%A0%95%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
