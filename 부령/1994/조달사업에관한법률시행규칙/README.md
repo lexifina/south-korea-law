@@ -1,0 +1,7 @@
+# 조달사업에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008200&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-01-01 | 총리령 제485호, 1994. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f42609e97708e3b7abf9aac10689b870fdbd3224/kr/%EC%A1%B0%EB%8B%AC%EC%82%AC%EC%97%85%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
