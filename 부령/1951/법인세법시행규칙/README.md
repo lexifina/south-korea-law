@@ -9,3 +9,4 @@
 | 1955-03-01 | 재무부령 제110호, 1955. 3. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7fdadda3148a8b9c53ef1b802ff7e86bf2fe9d9f/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1959-05-27 | 재무부령 제169호, 1959. 5. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/49ab5746f28ccd821c0a2fe4a51376b807c6e7a5/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1961-06-14 | 재무부령 제65호, 1961. 6. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9e604fc2aeda0a59207f48af5716902db32d2a93/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1961-12-31 | 재무부령 제224호, 1961. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/65a1bdae95ff36da8900cbc01f2fa36fa4b27dc3/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
