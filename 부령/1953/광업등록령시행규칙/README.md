@@ -1,0 +1,7 @@
+# 광업등록령시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006510&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1953-12-07 | 상공부령 제31호, 1953. 12. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4d5a4662bc150ace94adf17f6f4f314363246350/kr/%EA%B4%91%EC%97%85%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
