@@ -1,0 +1,7 @@
+# 공공자금관리기금법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002260&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-04-09 | 대통령령 제14201호, 1994. 4. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ae7db89114db22f5f2ef0b0ea15c3941cdf49394/kr/%EA%B3%B5%EA%B3%B5%EC%9E%90%EA%B8%88%EA%B4%80%EB%A6%AC%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
