@@ -1,0 +1,7 @@
+# 석탄광업육성에관한임시조치법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000290&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-01-01 | 법률 제2136호, 1969. 8. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa9803be87d17e4d4f5469667d72450d8592bc4a/kr/%EC%84%9D%ED%83%84%EA%B4%91%EC%97%85%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EC%9E%84%EC%8B%9C%EC%A1%B0%EC%B9%98%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
