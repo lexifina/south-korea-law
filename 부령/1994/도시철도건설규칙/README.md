@@ -1,0 +1,7 @@
+# 도시철도건설규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007101&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-05-09 | 교통부령 제1025호, 1994. 5. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ea5d823235be3e51bbf83ab434e3e3f8bef5ee3c/kr/%EB%8F%84%EC%8B%9C%EC%B2%A0%EB%8F%84%EA%B1%B4%EC%84%A4%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
