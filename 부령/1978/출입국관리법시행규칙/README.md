@@ -1,0 +1,7 @@
+# 출입국관리법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008494&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1978-04-01 | 법무부령 제204호, 1978. 3. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7b6b38fe6160c4d03d24487fd0982962b0527e80/kr/%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
