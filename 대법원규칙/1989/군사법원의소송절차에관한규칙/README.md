@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1989-09-01 | 대법원규칙 제1080호, 1989. 8. 5. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ac452bff06e8d41d59eb79baa36641006d0018e0/kr/%EA%B5%B0%EC%82%AC%EB%B2%95%EC%9B%90%EC%9D%98%EC%86%8C%EC%86%A1%EC%A0%88%EC%B0%A8%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 1994-08-03 | 대법원규칙 제1313호, 1994. 8. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/db721c1f51fa60c1cbe9e7d0b86fb8e832efa778/kr/%EA%B5%B0%EC%82%AC%EB%B2%95%EC%9B%90%EC%9D%98%EC%86%8C%EC%86%A1%EC%A0%88%EC%B0%A8%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
