@@ -1,0 +1,7 @@
+# 공무원징계령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002324&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1949-10-15 | 대통령령 제202호, 1949. 10. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ca7757dd139fd406b5c2ebe67a520b70c5aabdcc/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A7%95%EA%B3%84%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
