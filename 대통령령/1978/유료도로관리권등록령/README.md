@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1978-05-31 | 대통령령 제9042호, 1978. 5. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c4040c42a51d7d2d1c2471c1551bafe5b80c2024/kr/%EC%9C%A0%EB%A3%8C%EB%8F%84%EB%A1%9C%EA%B4%80%EB%A6%AC%EA%B6%8C%EB%93%B1%EB%A1%9D%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1994-12-23 | 대통령령 제14447호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/205b31d88391b9cf20b8d2f215a03704f2b81d78/kr/%EC%9C%A0%EB%A3%8C%EB%8F%84%EB%A1%9C%EA%B4%80%EB%A6%AC%EA%B6%8C%EB%93%B1%EB%A1%9D%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
