@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1999-09-30 | 대통령령 제16561호, 1999. 9. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b18c532578a060aa5643fcd35ee20a75c2a6e936/kr/%EA%B5%AD%EB%AF%BC%EA%B2%BD%EC%A0%9C%EC%9E%90%EB%AC%B8%ED%9A%8C%EC%9D%98%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 2001-03-31 | 대통령령 제17180호, 2001. 3. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e0b4b06d00e5a53b108b6b219c10b3af7a57a596/kr/%EA%B5%AD%EB%AF%BC%EA%B2%BD%EC%A0%9C%EC%9E%90%EB%AC%B8%ED%9A%8C%EC%9D%98%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
