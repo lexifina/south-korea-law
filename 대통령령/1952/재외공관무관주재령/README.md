@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1952-12-26 | 대통령령 제734호, 1952. 12. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ea4b4457161d50679e3dcb26e7a008db4cf47ab3/kr/%EC%9E%AC%EC%99%B8%EA%B3%B5%EA%B4%80%EB%AC%B4%EA%B4%80%EC%A3%BC%EC%9E%AC%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 1962-02-12 | 각령 제452호, 1962. 2. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a09f0030bf87faf7071d6a3bc0bed5cc630abd60/kr/%EC%9E%AC%EC%99%B8%EA%B3%B5%EA%B4%80%EB%AC%B4%EA%B4%80%EC%A3%BC%EC%9E%AC%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
