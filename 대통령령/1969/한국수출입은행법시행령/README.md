@@ -1,0 +1,7 @@
+# 한국수출입은행법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005453&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1969-10-06 | 대통령령 제4099호, 1969. 10. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c1c2f109c44073e06355e7bf6855b55b079659dc/kr/%ED%95%9C%EA%B5%AD%EC%88%98%EC%B6%9C%EC%9E%85%EC%9D%80%ED%96%89%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
