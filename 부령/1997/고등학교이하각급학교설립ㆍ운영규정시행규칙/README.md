@@ -1,0 +1,7 @@
+# 고등학교이하각급학교설립ㆍ운영규정시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006273&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-10-11 | 교육부령 제700호, 1997. 10. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/36ea054c522ccf7cbbf189b801ca964a89c21803/kr/%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%EC%9D%B4%ED%95%98%EA%B0%81%EA%B8%89%ED%95%99%EA%B5%90%EC%84%A4%EB%A6%BD%E3%86%8D%EC%9A%B4%EC%98%81%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
