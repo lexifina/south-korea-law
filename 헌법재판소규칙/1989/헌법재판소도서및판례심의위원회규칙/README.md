@@ -1,0 +1,7 @@
+# 헌법재판소도서및판례심의위원회규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006088&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-07-21 | 헌법재판소규칙 제22호, 1989. 7. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d32953e5a24787e67f58f73e4840e6ef6b61056/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EB%8F%84%EC%84%9C%EB%B0%8F%ED%8C%90%EB%A1%80%EC%8B%AC%EC%9D%98%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
