@@ -1,0 +1,7 @@
+# 중소기업협동조합법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004977&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-02-09 | 각령 제441호, 1962. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/641556bbc97333eee85c3446973df1b12e88a447/kr/%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
