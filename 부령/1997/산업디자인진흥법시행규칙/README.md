@@ -1,0 +1,7 @@
+# 산업디자인진흥법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007358&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-05-01 | 통상산업부령 제55호, 1997. 5. 1. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/156f919fe8277ad3b4717277e438debf9d3f42a3/kr/%EC%82%B0%EC%97%85%EB%94%94%EC%9E%90%EC%9D%B8%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
