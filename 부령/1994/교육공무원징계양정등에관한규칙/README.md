@@ -1,0 +1,7 @@
+# 교육공무원징계양정등에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006546&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-06-04 | 교육부령 제649호, 1994. 6. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1c56006d05788a1805b8cf00ca32ef785c53c4ba/kr/%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A7%95%EA%B3%84%EC%96%91%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
