@@ -1,0 +1,7 @@
+# 민주평화통일자문회의사무처직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003547&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1989-06-17 | 대통령령 제12733호, 1989. 6. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/29a1d15dfa5084c352738109422b2393fbc5bae7/kr/%EB%AF%BC%EC%A3%BC%ED%8F%89%ED%99%94%ED%86%B5%EC%9D%BC%EC%9E%90%EB%AC%B8%ED%9A%8C%EC%9D%98%EC%82%AC%EB%AC%B4%EC%B2%98%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
