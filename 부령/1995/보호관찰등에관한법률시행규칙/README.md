@@ -1,0 +1,7 @@
+# 보호관찰등에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007284&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-07-03 | 법무부령 제407호, 1995. 7. 3. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c55f13957175063f56aa18327123ff98f66a99da/kr/%EB%B3%B4%ED%98%B8%EA%B4%80%EC%B0%B0%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
