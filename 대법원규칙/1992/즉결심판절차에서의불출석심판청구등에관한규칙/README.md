@@ -1,0 +1,7 @@
+# 즉결심판절차에서의불출석심판청구등에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005948&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-03-01 | 대법원규칙 제1189호, 1992. 1. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6e640324c536be594bd28a80c1e12282137c7634/kr/%EC%A6%89%EA%B2%B0%EC%8B%AC%ED%8C%90%EC%A0%88%EC%B0%A8%EC%97%90%EC%84%9C%EC%9D%98%EB%B6%88%EC%B6%9C%EC%84%9D%EC%8B%AC%ED%8C%90%EC%B2%AD%EA%B5%AC%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
