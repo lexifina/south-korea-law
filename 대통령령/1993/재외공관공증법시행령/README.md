@@ -1,0 +1,7 @@
+# 재외공관공증법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004641&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1994-01-01 | 대통령령 제14036호, 1993. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e882aa68ef9a87ff15133e56c1336226dee21402/kr/%EC%9E%AC%EC%99%B8%EA%B3%B5%EA%B4%80%EA%B3%B5%EC%A6%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
