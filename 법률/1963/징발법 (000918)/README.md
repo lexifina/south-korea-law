@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1963-05-01 | 법률 제1336호, 1963. 5. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c83e56e41def85ed927d1c582973df12aa34f120/kr/%EC%A7%95%EB%B0%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1966-10-05 | 법률 제1838호, 1966. 10. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3bd114e9710b62f85c1126b228da78809c00a0fb/kr/%EC%A7%95%EB%B0%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1970-12-31 | 법률 제2263호, 1970. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/abb247417811d6d13b4b0712d9f08baa18c5e799/kr/%EC%A7%95%EB%B0%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
