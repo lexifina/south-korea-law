@@ -1,0 +1,7 @@
+# 고용보험법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006288&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-07-01 | 노동부령 제100호, 1995. 6. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/398fbad9e9ec3249c6fa61d7de54794501f34ae4/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
