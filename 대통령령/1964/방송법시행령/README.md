@@ -12,3 +12,4 @@
 | 1988-04-19 | 대통령령 제12432호, 1988. 4. 19. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fb915b0c2c695b726d2b17321c4319a3918766be/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1990-01-03 | 대통령령 제12898호, 1990. 1. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9b5be2e984909e1c5f372c51454a1411ecdd9e72/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1990-09-03 | 대통령령 제13093호, 1990. 9. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8921cf13e6a3f4bb20dd16ec2f705bdcb608d7a9/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1992-07-03 | 대통령령 제13693호, 1992. 7. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de9d9b5dd86df82fe4c715aeab28b0bd129324dd/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
