@@ -1,0 +1,7 @@
+# 한국해운조합법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=000074&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1961-12-30 | 법률 제917호, 1961. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f1deeee924c90ae2eb9950c738a9ee85ab31e9f/kr/%ED%95%9C%EA%B5%AD%ED%95%B4%EC%9A%B4%EC%A1%B0%ED%95%A9%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
