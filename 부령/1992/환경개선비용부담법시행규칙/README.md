@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1992-08-08 | 총리령 제403호, 1992. 8. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/19ff9ff049b52ed2e0d31824e139672ea6d12c0c/kr/%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EB%B9%84%EC%9A%A9%EB%B6%80%EB%8B%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1993-12-31 | 총리령 제443호, 1993. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b7934fda5fca3960d0970878f55fb1f638a6fdb8/kr/%ED%99%98%EA%B2%BD%EA%B0%9C%EC%84%A0%EB%B9%84%EC%9A%A9%EB%B6%80%EB%8B%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
