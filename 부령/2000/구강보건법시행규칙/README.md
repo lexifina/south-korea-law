@@ -1,0 +1,7 @@
+# 구강보건법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006579&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-10-24 | 보건복지부령 제181호, 2000. 10. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/70d8fb3383648ddee19829b5b01795b9a178d031/kr/%EA%B5%AC%EA%B0%95%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
