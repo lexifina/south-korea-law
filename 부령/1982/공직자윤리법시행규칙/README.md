@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1983-01-01 | 총리령 제267호, 1982. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/790c220d861830611101a7f56e77ffa9687a2bd5/kr/%EA%B3%B5%EC%A7%81%EC%9E%90%EC%9C%A4%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1988-12-31 | 재무부령 제1767호, 1988. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/baddac9566db4cdeb005348d211c8fe936dd9146/kr/%EA%B3%B5%EC%A7%81%EC%9E%90%EC%9C%A4%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1990-04-11 | 총리령 제363호, 1990. 4. 11. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/440a8cbca787ba70b3d21aebbab8c897eaadd3b5/kr/%EA%B3%B5%EC%A7%81%EC%9E%90%EC%9C%A4%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
