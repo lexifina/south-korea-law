@@ -55,3 +55,4 @@
 | 1990-03-15 | 재무부령 제1812호, 1990. 3. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3044f453b5146deb81f83ffc9677681256e8ea2f/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1990-09-01 | 재무부령 제1832호, 1990. 9. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa10704e8eaa6e82a970d895bca4ddfb0a49e4d6/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1991-03-06 | 재무부령 제1848호, 1991. 3. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/016397a67214d8da98611bbc2fd3034aca465a20/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1991-06-03 | 보건사회부령 제868호, 1991. 6. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8fe3f4171740eb640651f3cdce16ba20ea5a2d6d/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
