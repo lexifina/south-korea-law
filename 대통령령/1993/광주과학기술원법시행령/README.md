@@ -1,0 +1,7 @@
+# 광주과학기술원법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002541&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1993-10-06 | 대통령령 제13988호, 1993. 10. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/144b5f59264fc8a13c6ef932b05f5e1812a07866/kr/%EA%B4%91%EC%A3%BC%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
