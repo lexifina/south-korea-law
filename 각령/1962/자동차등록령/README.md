@@ -1,0 +1,7 @@
+# 자동차등록령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004592&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-03-27 | 각령 제593호, 1962. 3. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a25ba9563110ad69953215084dc5d955c47e660c/kr/%EC%9E%90%EB%8F%99%EC%B0%A8%EB%93%B1%EB%A1%9D%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
