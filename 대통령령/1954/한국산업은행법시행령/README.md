@@ -1,0 +1,7 @@
+# 한국산업은행법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005444&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1954-01-18 | 대통령령 제858호, 1954. 1. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bb1418c34fc01b0a9479e2a53ea977fd9ea4ca9e/kr/%ED%95%9C%EA%B5%AD%EC%82%B0%EC%97%85%EC%9D%80%ED%96%89%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
