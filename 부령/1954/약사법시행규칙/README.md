@@ -17,3 +17,4 @@
 | 1965-12-31 | 보건사회부령 제167호, 1965. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/160103292c4b1e34bf3f93d2445c1954f90ad04b/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1966-02-19 | 보건사회부령 제172호, 1966. 2. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/05bf1474d6056c4c762e479780e9e5b37a8993d1/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1966-03-10 | 보건사회부령 제173호, 1966. 3. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cc01103a171036752230d0a4b7c2108957c69fd4/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1966-06-04 | 보건사회부령 제179호, 1966. 6. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/221391c2cd2c3f8ccbfec0b204a98b2e97a5331a/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
