@@ -1,0 +1,7 @@
+# 무선설비규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007143&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1978-02-26 | 체신부령 제622호, 1978. 1. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a4a9193325f5a3bdd04e7d26366c26834adc4649/kr/%EB%AC%B4%EC%84%A0%EC%84%A4%EB%B9%84%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
