@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1995-01-06 | 보건복지부령 제3호, 1995. 1. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/41ccae807eae3084adad363d05a80668a7bf8268/kr/%EC%A7%84%EB%8B%A8%EC%9A%A9%EB%B0%A9%EC%82%AC%EC%84%A0%EB%B0%9C%EC%83%9D%EC%9E%A5%EC%B9%98%EC%9D%98%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
+| 1996-05-18 | 보건복지부령 제25호, 1996. 5. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8f1b2a6d44ec19b7d1f54ad6df9cfec6496fb84b/kr/%EC%A7%84%EB%8B%A8%EC%9A%A9%EB%B0%A9%EC%82%AC%EC%84%A0%EB%B0%9C%EC%83%9D%EC%9E%A5%EC%B9%98%EC%9D%98%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
