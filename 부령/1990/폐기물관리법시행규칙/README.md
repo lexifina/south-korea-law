@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1990-10-26 | 총리령 제369호, 1990. 10. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c16cef79ae0727952b59e72c555ada47c6405375/kr/%ED%8F%90%EA%B8%B0%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99%28%EA%B8%B0%ED%9B%84%EC%97%90%EB%84%88%EC%A7%80%ED%99%98%EA%B2%BD%EB%B6%80%EB%A0%B9%29.md) |
+| 1991-12-13 | 총리령 제397호, 1991. 12. 13. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51bd0f043a5138a6662367e923690f179a36aed4/kr/%ED%8F%90%EA%B8%B0%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99%28%EA%B8%B0%ED%9B%84%EC%97%90%EB%84%88%EC%A7%80%ED%99%98%EA%B2%BD%EB%B6%80%EB%A0%B9%29.md) |
