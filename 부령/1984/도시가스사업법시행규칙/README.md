@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1984-08-28 | 동력자원부령 제68호, 1984. 8. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ad7d4583587f2e295b1e8c2b78bea56a03a79528/kr/%EB%8F%84%EC%8B%9C%EA%B0%80%EC%8A%A4%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1986-01-06 | 동력자원부령 제84호, 1986. 1. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f3c306289571c67e1e6091559f1a0ff2c5b4db6/kr/%EB%8F%84%EC%8B%9C%EA%B0%80%EC%8A%A4%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
