@@ -1,0 +1,7 @@
+# 할부거래에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005498&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1992-07-01 | 대통령령 제13639호, 1992. 5. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2cf3ce31fd16f874d7e191d8183907e464829e49/kr/%ED%95%A0%EB%B6%80%EA%B1%B0%EB%9E%98%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
