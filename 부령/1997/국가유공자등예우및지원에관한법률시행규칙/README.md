@@ -1,0 +1,7 @@
+# 국가유공자등예우및지원에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006602&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1997-10-06 | 총리령 제656호, 1997. 10. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de4e9150f7eb59dc88e11eaee7fb9f5292bd2814/kr/%EA%B5%AD%EA%B0%80%EC%9C%A0%EA%B3%B5%EC%9E%90%EB%93%B1%EC%98%88%EC%9A%B0%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
