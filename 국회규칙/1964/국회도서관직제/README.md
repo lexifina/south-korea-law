@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1963-12-17 | 국회규칙 제4호, 1964. 2. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de6f1632d85980eb4d036762ee93f15ba61bf20d/kr/%EA%B5%AD%ED%9A%8C%EB%8F%84%EC%84%9C%EA%B4%80%EC%A7%81%EC%A0%9C/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
 | 1967-01-30 | 국회규칙 제4호, 1967. 1. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ac0b9496cb7c32e2cb847dd057b5db1479385d26/kr/%EA%B5%AD%ED%9A%8C%EB%8F%84%EC%84%9C%EA%B4%80%EC%A7%81%EC%A0%9C/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
+| 1971-01-01 | 국회규칙 제4호, 1970. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0a0fc5a1966e0d277139275743e321d0bc57dc31/kr/%EA%B5%AD%ED%9A%8C%EB%8F%84%EC%84%9C%EA%B4%80%EC%A7%81%EC%A0%9C/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
