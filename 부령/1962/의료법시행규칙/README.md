@@ -37,3 +37,4 @@
 | 2000-07-01 | 보건복지부령 제152호, 2000. 6. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2b1f3fa048b9d4b23b643975df6015b231c7797b/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2000-10-21 | 보건복지부령 제180호, 2000. 10. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/53f261f610daea9cfdb36bbf323754a5e17b3f98/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2001-10-09 | 보건복지부령 제202호, 2001. 10. 9. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9a54abbfc1626cf2fa6bc07c2591119b5cc49962/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2002-01-01 | 보건복지부령 제149호, 2000. 5. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/daac618cce35608bd6b80b6214083cb08713eafc/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
