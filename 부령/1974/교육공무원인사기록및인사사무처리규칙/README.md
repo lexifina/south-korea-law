@@ -1,0 +1,7 @@
+# 교육공무원인사기록및인사사무처리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006542&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1974-06-01 | 문교부령 제340호, 1974. 6. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8f01c9044c1febe873fb4f31655a2500b5b53d6b/kr/%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9D%B8%EC%82%AC%EA%B8%B0%EB%A1%9D%EB%B0%8F%EC%9D%B8%EC%82%AC%EC%82%AC%EB%AC%B4%EC%B2%98%EB%A6%AC%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
