@@ -1,0 +1,7 @@
+# 세계무역기구협정등에의한양허관세규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003931&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-01-01 | 대통령령 제14465호, 1994. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/291f0addd5681fce28f3b1feab543f1c97319d27/kr/%EC%84%B8%EA%B3%84%EB%AC%B4%EC%97%AD%EA%B8%B0%EA%B5%AC%ED%98%91%EC%A0%95%EB%93%B1%EC%97%90%EC%9D%98%ED%95%9C%EC%96%91%ED%97%88%EA%B4%80%EC%84%B8%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
