@@ -35,3 +35,4 @@
 | 1996-12-28 | 농림부령 제1246호, 1996. 12. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a6d715f0b3a9736156819e850693261bab45719a/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1997-12-04 | 농림부령 제1266호, 1997. 12. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2a3aeb637904ea34fea4ae0fee02996253c559bb/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1998-07-03 | 농림부령 제1287호, 1998. 7. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/26456db582e7fba9b1d661337d46de37ccdae07a/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-09-07 | 농림부령 제1345호, 1999. 9. 7. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/82ff1792311e5e3fcd05df2e7bda173b4aae5920/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
