@@ -1,0 +1,7 @@
+# 경찰공무원교육훈련규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002186&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1970-04-04 | 대통령령 제4846호, 1970. 4. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/23ab6b792d182e6ae650cdf19587f2ca830cb423/kr/%EA%B2%BD%EC%B0%B0%EA%B3%B5%EB%AC%B4%EC%9B%90%EA%B5%90%EC%9C%A1%ED%9B%88%EB%A0%A8%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
