@@ -1,0 +1,7 @@
+# 명예교수규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007135&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1987-12-30 | 문교부령 제561호, 1987. 12. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f78780e13d9e22cef10e0d7792cb336c07478b2/kr/%EB%AA%85%EC%98%88%EA%B5%90%EC%88%98%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
