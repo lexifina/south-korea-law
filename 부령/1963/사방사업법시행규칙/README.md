@@ -1,0 +1,7 @@
+# 사방사업법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007320&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-11-19 | 농림부령 제143호, 1963. 10. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9c1d48f2d7ca6b59f0cfc06dff124f3b5cad73f7/kr/%EC%82%AC%EB%B0%A9%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
