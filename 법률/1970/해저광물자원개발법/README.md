@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1970-01-01 | 법률 제2184호, 1970. 1. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/11beb063d9d4fd19cbd29308c945eb772b2f8b73/kr/%ED%95%B4%EC%A0%80%EA%B4%91%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 1977-12-16 | 법률 제3011호, 1977. 12. 16. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3062fd7225f1c8764ff0f423429fd7d0bc6e2f59/kr/%ED%95%B4%EC%A0%80%EA%B4%91%EB%AC%BC%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
