@@ -16,3 +16,4 @@
 | 1994-06-16 | 농림수산부령 제1143호, 1994. 6. 16. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5e04a1dbe080c1bd7115d976f816fb2cb1dfe912/kr/%EC%96%B4%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1998-01-24 | 해양수산부령 제48호, 1998. 1. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8406d0f97a65f1cd2b11f25f8109d576ca76bd74/kr/%EC%96%B4%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1998-09-05 | 해양수산부령 제70호, 1998. 9. 5. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/230e9ca97e82469654f6ed19c912c504144f4180/kr/%EC%96%B4%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1999-05-17 | 해양수산부령 제117호, 1999. 5. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ae154c8e156e3dd4713962a423caeb604a881504/kr/%EC%96%B4%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
