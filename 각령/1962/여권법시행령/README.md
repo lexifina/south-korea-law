@@ -1,0 +1,7 @@
+# 여권법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004177&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-02-09 | 각령 제427호, 1962. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8d292cac3e6a86eb2c2fd10128623c2b9f9c5316/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
