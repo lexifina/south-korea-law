@@ -1,0 +1,7 @@
+# 공직자윤리법의시행에관한국회규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006004&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1993-07-13 | 국회규칙 제72호, 1993. 7. 13. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/778576694b8d9e2d9ec0a05c08c945b2e6a87926/kr/%EA%B3%B5%EC%A7%81%EC%9E%90%EC%9C%A4%EB%A6%AC%EB%B2%95%EC%9D%98%EC%8B%9C%ED%96%89%EC%97%90%EA%B4%80%ED%95%9C%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
