@@ -1,0 +1,7 @@
+# 경찰대학의학사운영에관한규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002202&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1991-07-31 | 대통령령 제13440호, 1991. 7. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f0615ad8ad158efefade9391bf4c9ac358dc6901/kr/%EA%B2%BD%EC%B0%B0%EB%8C%80%ED%95%99%EC%9D%98%ED%95%99%EC%82%AC%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
