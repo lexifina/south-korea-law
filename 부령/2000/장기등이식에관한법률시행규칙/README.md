@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-02-09 | 보건복지부령 제143호, 2000. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/819d4e75e452f6c57cfa04267b4258998b694d5b/kr/%EC%9E%A5%EA%B8%B0%EB%93%B1%EC%9D%B4%EC%8B%9D%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2003-03-18 | 보건복지부령 제244호, 2003. 3. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/da592df0a3d6aa86157bec479bc031994db46bf6/kr/%EC%9E%A5%EA%B8%B0%EB%93%B1%EC%9D%B4%EC%8B%9D%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
