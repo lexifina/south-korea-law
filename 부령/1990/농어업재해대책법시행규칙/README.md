@@ -1,0 +1,7 @@
+# 농어업재해대책법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006983&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1990-12-27 | 농림수산부령 제1059호, 1990. 12. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5e0b7ddce322be086e7bdee7d556808d8d6f844e/kr/%EB%86%8D%EC%96%B4%EC%97%85%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
