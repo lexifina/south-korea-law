@@ -1,0 +1,7 @@
+# 국회에서의증인등비용지급에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006017&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1964-05-11 | 국회규칙 제7호, 1964. 5. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d2dc4444d53770d8c3391cea2d4a395d8d8b3449/kr/%EA%B5%AD%ED%9A%8C%EC%97%90%EC%84%9C%EC%9D%98%EC%A6%9D%EC%9D%B8%EB%93%B1%EB%B9%84%EC%9A%A9%EC%A7%80%EA%B8%89%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
