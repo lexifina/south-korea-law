@@ -1,0 +1,7 @@
+# 국회정보공개규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006024&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-01-01 | 국회규칙 제101호, 1997. 11. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b25cb881d49368a69612b29bea8042b5b639933a/kr/%EA%B5%AD%ED%9A%8C%EC%A0%95%EB%B3%B4%EA%B3%B5%EA%B0%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
