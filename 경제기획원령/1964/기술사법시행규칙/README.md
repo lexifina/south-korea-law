@@ -8,3 +8,4 @@
 | 1968-02-24 | 총리령 제57호, 1968. 2. 24. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5e1dccc9af9e241fe9e3d5dbaf0dff8547068bb5/kr/%EA%B8%B0%EC%88%A0%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-08-05 | 총리령 제77호, 1969. 8. 5. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/09f2c3e684c514544dc872099e8f7748ce29d333/kr/%EA%B8%B0%EC%88%A0%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1970-01-09 | 총리령 제87호, 1970. 1. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a315a53f5fe11225ed8559425485ba654d5c163a/kr/%EA%B8%B0%EC%88%A0%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1972-05-19 | 총리령 제110호, 1972. 5. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a79d5c66a28157992d835636cb364fe328999977/kr/%EA%B8%B0%EC%88%A0%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
