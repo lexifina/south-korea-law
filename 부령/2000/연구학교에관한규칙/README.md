@@ -1,0 +1,7 @@
+# 연구학교에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007718&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2000-01-04 | 교육부령 제758호, 2000. 1. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/93fbddd195361ad51a2a5208e462175130c1dcfe/kr/%EC%97%B0%EA%B5%AC%ED%95%99%EA%B5%90%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
