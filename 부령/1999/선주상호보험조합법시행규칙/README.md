@@ -1,0 +1,7 @@
+# 선주상호보험조합법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007477&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-09-21 | 해양수산부령 제142호, 1999. 9. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/78cc31ee16c699ff01b4c39cd5a38a4750deac87/kr/%EC%84%A0%EC%A3%BC%EC%83%81%ED%98%B8%EB%B3%B4%ED%97%98%EC%A1%B0%ED%95%A9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
