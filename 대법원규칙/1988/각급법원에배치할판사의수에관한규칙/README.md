@@ -1,0 +1,7 @@
+# 각급법원에배치할판사의수에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005699&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1988-02-25 | 대법원규칙 제994호, 1988. 1. 20. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c9085f3b9ed5a206e16144ee31f44e285382a5fd/kr/%EA%B0%81%EA%B8%89%EB%B2%95%EC%9B%90%EC%97%90%EB%B0%B0%EC%B9%98%ED%95%A0%ED%8C%90%EC%82%AC%EC%9D%98%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
