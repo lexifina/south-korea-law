@@ -1,0 +1,7 @@
+# 정보통신기반보호법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009228&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-08-04 | 정보통신부령 제115호, 2001. 8. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5710315954043dfba5cb650a035fd9ca3a1abd83/kr/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EA%B8%B0%EB%B0%98%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
