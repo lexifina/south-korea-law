@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1977-07-01 | 재무부령 제1246호, 1977. 3. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f65299567b95761f7254a8fc3f98ab0c62329814/kr/%EB%B6%80%EA%B0%80%EA%B0%80%EC%B9%98%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1977-07-01 | 재무부령 제1266호, 1977. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b3e64eb2f33237303803ccc9ebdc13469dfde214/kr/%EB%B6%80%EA%B0%80%EA%B0%80%EC%B9%98%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1977-09-14 | 재무부령 제1287호, 1977. 9. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b28d33c19699a013369790a9cbbdf0fd28a6256b/kr/%EB%B6%80%EA%B0%80%EA%B0%80%EC%B9%98%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
