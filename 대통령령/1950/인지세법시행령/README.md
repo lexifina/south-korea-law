@@ -1,0 +1,7 @@
+# 인지세법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004530&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1950-03-20 | 대통령령 제292호, 1950. 3. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bba8575cd182d54676c946fa4593df8d89e989fe/kr/%EC%9D%B8%EC%A7%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
