@@ -1,0 +1,7 @@
+# 중소기업기술혁신촉진법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009263&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-12-27 | 산업자원부령 제147호, 2001. 12. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fbc92a6d6468fa29981eea01d888c777cd4000a/kr/%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EA%B8%B0%EC%88%A0%ED%98%81%EC%8B%A0%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
