@@ -1,0 +1,7 @@
+# 외국인보호규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007771&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1993-04-01 | 법무부령 제368호, 1993. 4. 1. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d291d20b3b143e16a28568789980f8b4af0a6d62/kr/%EC%99%B8%EA%B5%AD%EC%9D%B8%EB%B3%B4%ED%98%B8%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
