@@ -1,0 +1,7 @@
+# 보건의료기술진흥법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007270&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-03-22 | 보건복지부령 제21호, 1996. 3. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e2965c8612cb80ce607780dd26e2ffcdf84d55dc/kr/%EB%B3%B4%EA%B1%B4%EC%9D%98%EB%A3%8C%EA%B8%B0%EC%88%A0%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
