@@ -11,3 +11,4 @@
 | 1968-09-28 | 대통령령 제3601호, 1968. 9. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/50f7425ab4593a1f7c327fea9d9345c2d38bef8d/kr/%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1973-11-01 | 대통령령 제6900호, 1973. 10. 11. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/acc112166bfb9e5de31451675e0f2cef90cc6b94/kr/%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1975-07-02 | 대통령령 제7680호, 1975. 7. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/58e45d99524570ed550267ed7bb71abaf6838d40/kr/%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1978-01-01 | 대통령령 제8798호, 1977. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8aa03cee15ef2afa972d13b8e54c386da1c5c713/kr/%EC%A0%84%EA%B8%B0%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
