@@ -1,0 +1,7 @@
+# 민주화운동기념사업회법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009254&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2001-10-31 | 대통령령 제17396호, 2001. 10. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7a44fa392ba0348b717dc95d1f4741ca3316f1d6/kr/%EB%AF%BC%EC%A3%BC%ED%99%94%EC%9A%B4%EB%8F%99%EA%B8%B0%EB%85%90%EC%82%AC%EC%97%85%ED%9A%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
