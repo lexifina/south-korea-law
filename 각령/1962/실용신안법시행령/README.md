@@ -1,0 +1,7 @@
+# 실용신안법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004119&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1962-03-22 | 각령 제562호, 1962. 3. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0b8936907d58208829d7e5e86ae6af0212b0c7fb/kr/%EC%8B%A4%EC%9A%A9%EC%8B%A0%EC%95%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
