@@ -1,0 +1,7 @@
+# 국제금융기구에의가입조치에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002933&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1967-04-25 | 대통령령 제3026호, 1967. 4. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4201712a585b310f50da1bc64e20acef348137da/kr/%EA%B5%AD%EC%A0%9C%EA%B8%88%EC%9C%B5%EA%B8%B0%EA%B5%AC%EC%97%90%EC%9D%98%EA%B0%80%EC%9E%85%EC%A1%B0%EC%B9%98%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
