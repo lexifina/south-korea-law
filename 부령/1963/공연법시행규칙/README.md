@@ -12,3 +12,4 @@
 | 1977-02-18 | 문화공보부령 제57호, 1977. 2. 18. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2803c5212831c254cd035d74577b656430c4b2b6/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1977-08-31 | 문화공보부령 제60호, 1977. 8. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/859606dfcae3fd360ddf9579b7e1045ec81684a3/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1978-05-11 | 문화공보부령 제63호, 1978. 5. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6cdae71410e1c7558f8e2d418ea459c78475327f/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1982-05-22 | 문화공보부령 제74호, 1982. 5. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/081c4b342b653638ebef94d06f6f4a15c98de393/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
