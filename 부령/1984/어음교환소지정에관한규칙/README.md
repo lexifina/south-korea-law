@@ -1,0 +1,7 @@
+# 어음교환소지정에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007698&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1984-06-07 | 법무부령 제263호, 1984. 6. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/75dc7e5717d4856dc17f6b95a38068581a880666/kr/%EC%96%B4%EC%9D%8C%EA%B5%90%ED%99%98%EC%86%8C%EC%A7%80%EC%A0%95%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
