@@ -1,0 +1,7 @@
+# 초지법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008471&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1973-08-21 | 농수산부령 제540호, 1973. 8. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3370f24b6467f6ca7f2b4cca5a3d5afa159d33d7/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
