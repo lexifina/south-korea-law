@@ -1,0 +1,7 @@
+# 환경관리대행기관의지정등에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008747&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-08-11 | 환경부령 제49호, 1998. 8. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/943b7a64758b19f0750cfef0c1334353a7751cb6/kr/%ED%99%98%EA%B2%BD%EA%B4%80%EB%A6%AC%EB%8C%80%ED%96%89%EA%B8%B0%EA%B4%80%EC%9D%98%EC%A7%80%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B8%B0%ED%9B%84%EC%97%90%EB%84%88%EC%A7%80%ED%99%98%EA%B2%BD%EB%B6%80%EB%A0%B9.md) |
