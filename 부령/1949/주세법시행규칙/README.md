@@ -12,3 +12,4 @@
 | 1962-08-08 | 재무부령 제280호, 1962. 8. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4308e1c1681e4bdd0a454ea871c4ab8242300eb3/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1962-12-27 | 재무부령 제307호, 1962. 12. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5139358065128c0eda2df3926a59697c447a18b3/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1965-02-18 | 재무부령 제369호, 1965. 2. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8b4e78c024983aa5a47ca1d46b1cd50a34fdadce/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1966-02-23 | 재무부령 제394호, 1966. 2. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6026c672b60cbe94fded5d33a18493a125bc7f2a/kr/%EC%A3%BC%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
