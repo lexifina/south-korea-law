@@ -1,0 +1,7 @@
+# 공무원임용시험령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002317&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1966-02-07 | 대통령령 제2405호, 1966. 2. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c2259860a3e0284c8d951882c4e51df0e0224ca7/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9E%84%EC%9A%A9%EC%8B%9C%ED%97%98%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
