@@ -1,0 +1,7 @@
+# 출입국관리법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005256&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1966-01-12 | 대통령령 제2372호, 1966. 1. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/101c7f252f2c1ddcc9741afb2a49bf9aeb8d4e58/kr/%EC%B6%9C%EC%9E%85%EA%B5%AD%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
