@@ -1,0 +1,7 @@
+# 생물학적제제등의제조ㆍ판매관리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007400&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1996-01-01 | 보건복지부령 제14호, 1995. 12. 16. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0959f43e03a5182a50c87d40625667e649ae28e9/kr/%EC%83%9D%EB%AC%BC%ED%95%99%EC%A0%81%EC%A0%9C%EC%A0%9C%EB%93%B1%EC%9D%98%EC%A0%9C%EC%A1%B0%E3%86%8D%ED%8C%90%EB%A7%A4%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
