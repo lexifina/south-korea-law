@@ -1,0 +1,7 @@
+# 국민연금법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002833&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1988-01-01 | 대통령령 제12227호, 1987. 8. 14. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/71e3d9469d8d602a8ec1bda93a4436f8bc29446f/kr/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
