@@ -1,0 +1,7 @@
+# 한국전력공사법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005467&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1981-07-23 | 대통령령 제10419호, 1981. 7. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/44e3a82dea52f14ecf033498aeaec7dba102d032/kr/%ED%95%9C%EA%B5%AD%EC%A0%84%EB%A0%A5%EA%B3%B5%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
