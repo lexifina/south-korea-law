@@ -1,0 +1,7 @@
+# 여성농어업인육성법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009328&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2002-07-01 | 대통령령 제17651호, 2002. 6. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d42aa52b5d282d286f89188025ec4975bed6b400/kr/%EC%97%AC%EC%84%B1%EB%86%8D%EC%96%B4%EC%97%85%EC%9D%B8%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
