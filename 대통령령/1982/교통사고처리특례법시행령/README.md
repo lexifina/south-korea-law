@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1982-06-30 | 대통령령 제10864호, 1982. 7. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/27f555e0311ee95ea24fe19bf378e80b2d663d8a/kr/%EA%B5%90%ED%86%B5%EC%82%AC%EA%B3%A0%EC%B2%98%EB%A6%AC%ED%8A%B9%EB%A1%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1994-12-23 | 대통령령 제14438호, 1994. 12. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/10d9534d0d1413ca152b674b9161edd6412e7868/kr/%EA%B5%90%ED%86%B5%EC%82%AC%EA%B3%A0%EC%B2%98%EB%A6%AC%ED%8A%B9%EB%A1%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
