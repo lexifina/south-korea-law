@@ -1,0 +1,7 @@
+# 해양사고의조사및심판에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005551&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-08-23 | 대통령령 제16541호, 1999. 8. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/77b21e35eb3a5e93c7c6190f2d9a52957da6d90b/kr/%ED%95%B4%EC%96%91%EC%82%AC%EA%B3%A0%EC%9D%98%EC%A1%B0%EC%82%AC%EB%B0%8F%EC%8B%AC%ED%8C%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
