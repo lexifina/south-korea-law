@@ -1,0 +1,7 @@
+# 농수산물유통및가격안정에관한법률시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003204&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1977-07-22 | 대통령령 제8635호, 1977. 7. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/63eff37fc03147efe198087b053be41e17a66bdc/kr/%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EC%9C%A0%ED%86%B5%EB%B0%8F%EA%B0%80%EA%B2%A9%EC%95%88%EC%A0%95%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
