@@ -27,3 +27,4 @@
 | 1984-05-04 | 재무부령 제1610호, 1984. 5. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eaa047cd857d9658cf17311cad3259d4b6551f6a/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1984-08-10 | 재무부령 제1622호, 1984. 8. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c7097a474b82df0ca4676aaf6bd52eb5906d6725/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1985-06-10 | 재무부령 제1646호, 1985. 6. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1238a9a2a05bb580d3f724192772c4cc7e9b3cac/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1986-01-01 | 재무부령 제1660호, 1985. 12. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/30090e1a53e0bbd0fa5c6e25dc10351165810974/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
