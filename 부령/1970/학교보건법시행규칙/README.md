@@ -10,3 +10,4 @@
 | 1976-01-10 | 문교부령 제376호, 1976. 1. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e3df1a0e777c0f93df67ffedb06d7d63314c9de3/kr/%ED%95%99%EA%B5%90%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1978-09-16 | 문교부령 제429호, 1978. 9. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3fc7d49644f54e18e64da54911f568a0aa4683d1/kr/%ED%95%99%EA%B5%90%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1979-06-25 | 문교부령 제445호, 1979. 6. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9332c0e8260085587ecf4d7840db4d4096c0df6c/kr/%ED%95%99%EA%B5%90%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 1982-02-08 | 문교부령 제499호, 1982. 2. 8. | 폐지 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c44cb94739759d987d6ff69e73cfdefdee5a4f7b/kr/%ED%95%99%EA%B5%90%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
