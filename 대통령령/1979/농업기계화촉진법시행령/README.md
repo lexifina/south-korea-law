@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1979-11-17 | 대통령령 제9662호, 1979. 11. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5becece2b15d2a6c8faaf811e4fe679fb1d59101/kr/%EB%86%8D%EC%97%85%EA%B8%B0%EA%B3%84%ED%99%94%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1984-02-29 | 대통령령 제11372호, 1984. 2. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c8cff0e49a6fa53f874afcfa1fb6df99a292bd69/kr/%EB%86%8D%EC%97%85%EA%B8%B0%EA%B3%84%ED%99%94%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
