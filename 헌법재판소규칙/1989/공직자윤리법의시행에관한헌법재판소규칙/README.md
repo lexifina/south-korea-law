@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1989-02-23 | 헌법재판소규칙 제16호, 1989. 2. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3099f57d0dfdce6652c9032c130d4980c01e7b95/kr/%EA%B3%B5%EC%A7%81%EC%9E%90%EC%9C%A4%EB%A6%AC%EB%B2%95%EC%9D%98%EC%8B%9C%ED%96%89%EC%97%90%EA%B4%80%ED%95%9C%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
+| 1991-12-03 | 헌법재판소규칙 제40호, 1991. 12. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b7caa9e13c941122f50bc81e855e2213c123ac64/kr/%EA%B3%B5%EC%A7%81%EC%9E%90%EC%9C%A4%EB%A6%AC%EB%B2%95%EC%9D%98%EC%8B%9C%ED%96%89%EC%97%90%EA%B4%80%ED%95%9C%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
