@@ -1,0 +1,7 @@
+# 국가표준기본법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002681&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1999-07-29 | 대통령령 제16494호, 1999. 7. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/71ad0ec42e0443446526da3a23dd28282e89fa8b/kr/%EA%B5%AD%EA%B0%80%ED%91%9C%EC%A4%80%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
