@@ -1,0 +1,7 @@
+# 공연법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006338&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-08-05 | 공보부령 제14호, 1963. 8. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec26eeb2088edb9f21dab8411bb739d1ad225c74/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
