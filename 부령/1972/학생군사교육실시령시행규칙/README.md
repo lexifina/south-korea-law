@@ -1,0 +1,7 @@
+# 학생군사교육실시령시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008602&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1972-03-10 | 국방부령 제223호, 1972. 3. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a3c2ac3eb45db42ed8b769f5a3fb74f8f11c7535/kr/%ED%95%99%EC%83%9D%EA%B5%B0%EC%82%AC%EA%B5%90%EC%9C%A1%EC%8B%A4%EC%8B%9C%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
