@@ -1,0 +1,7 @@
+# 모범공무원규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003474&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1973-12-01 | 대통령령 제6971호, 1973. 12. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8114dc4a1afa7a40366f7d84c1ba8b868097bc34/kr/%EB%AA%A8%EB%B2%94%EA%B3%B5%EB%AC%B4%EC%9B%90%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
