@@ -1,0 +1,7 @@
+# 변상판정집행절차에관한규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008783&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1963-04-23 | 감사원규칙 제6호, 1963. 4. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de7f04afee70702343effb0d0d613b3190b8ea94/kr/%EB%B3%80%EC%83%81%ED%8C%90%EC%A0%95%EC%A7%91%ED%96%89%EC%A0%88%EC%B0%A8%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
