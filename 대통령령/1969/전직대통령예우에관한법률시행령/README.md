@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1969-01-29 | 대통령령 제3753호, 1969. 1. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7ce6a0314a2b3118c4b876c87ce6dc1bb1252e29/kr/%EC%A0%84%EC%A7%81%EB%8C%80%ED%86%B5%EB%A0%B9%EC%98%88%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 1976-01-01 | 대통령령 제7938호, 1975. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2d10145d8c18be59be6d6b0468ba8291d5e5a2cb/kr/%EC%A0%84%EC%A7%81%EB%8C%80%ED%86%B5%EB%A0%B9%EC%98%88%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 1981-04-08 | 대통령령 제10282호, 1981. 4. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d8d5ed4433086a876822ae6f19ae0a3164804a24/kr/%EC%A0%84%EC%A7%81%EB%8C%80%ED%86%B5%EB%A0%B9%EC%98%88%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
