@@ -1,0 +1,7 @@
+# 교육공무원징계령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002586&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1953-07-06 | 대통령령 제803호, 1953. 7. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eea48013094c7a92e2621e35118b69cd4ee7112c/kr/%EA%B5%90%EC%9C%A1%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A7%95%EA%B3%84%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
