@@ -1,0 +1,7 @@
+# 나노기술개발촉진법시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009517&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2003-06-27 | 대통령령 제18011호, 2003. 6. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0ccfb1e28329d083163617936cb2efe1de2ad412/kr/%EB%82%98%EB%85%B8%EA%B8%B0%EC%88%A0%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
