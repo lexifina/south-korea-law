@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1979-07-01 | 법무부령 제211호, 1979. 6. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/10d91dd7d9e1944bc50ccd30bdf83e073c4ddb55/kr/%EA%B3%B5%EC%A6%9D%EC%9D%B8%EC%88%98%EC%88%98%EB%A3%8C%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
+| 1985-08-01 | 법무부령 제275호, 1985. 8. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/61bec011ed2e58f213c3e937c8e38f5702b527c9/kr/%EA%B3%B5%EC%A6%9D%EC%9D%B8%EC%88%98%EC%88%98%EB%A3%8C%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
