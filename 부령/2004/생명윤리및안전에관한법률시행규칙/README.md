@@ -1,0 +1,7 @@
+# 생명윤리및안전에관한법률시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009838&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-01-01 | 보건복지부령 제305호, 2004. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f53c774411cff26ba2888dea78354d9e730126d8/kr/%EC%83%9D%EB%AA%85%EC%9C%A4%EB%A6%AC%EB%B0%8F%EC%95%88%EC%A0%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
