@@ -1,0 +1,7 @@
+# 보건의료요원장학금규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003638&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1961-04-28 | 국무원령 제249호, 1961. 4. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b1ee45149e44294a682990962cca015e57ea1f99/kr/%EB%B3%B4%EA%B1%B4%EC%9D%98%EB%A3%8C%EC%9A%94%EC%9B%90%EC%9E%A5%ED%95%99%EA%B8%88%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
