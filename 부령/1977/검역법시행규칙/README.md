@@ -1,0 +1,7 @@
+# 검역법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006197&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1977-08-19 | 보건사회부령 제569호, 1977. 8. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d98268b984fccb964650d74f2621b95457e101e4/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
