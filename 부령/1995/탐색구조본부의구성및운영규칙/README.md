@@ -1,0 +1,7 @@
+# 탐색구조본부의구성및운영규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008503&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1995-12-21 | 국방부령 제463호, 1995. 12. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/63e1b980e0a899d3764d2c91fd935a5b3649985a/kr/%ED%83%90%EC%83%89%EA%B5%AC%EC%A1%B0%EB%B3%B8%EB%B6%80%EC%9D%98%EA%B5%AC%EC%84%B1%EB%B0%8F%EC%9A%B4%EC%98%81%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
