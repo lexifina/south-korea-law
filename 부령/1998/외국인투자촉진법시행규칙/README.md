@@ -1,0 +1,7 @@
+# 외국인투자촉진법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007778&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 1998-11-17 | 재정경제부령 제50호, 1998. 11. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/094753a9b45c0498b24dd155b1b0daae1e8c4e10/kr/%EC%99%B8%EA%B5%AD%EC%9D%B8%ED%88%AC%EC%9E%90%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
