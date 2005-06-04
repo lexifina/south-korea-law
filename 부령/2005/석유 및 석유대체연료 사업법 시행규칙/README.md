@@ -1,0 +1,7 @@
+# 석유 및 석유대체연료 사업법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007426&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-06-04 | 산업자원부령 제281호, 2005. 6. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/206426a772bd42fcfe7e4c5b463fbb142bd018f3/kr/%EC%84%9D%EC%9C%A0%EB%B0%8F%EC%84%9D%EC%9C%A0%EB%8C%80%EC%B2%B4%EC%97%B0%EB%A3%8C%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
