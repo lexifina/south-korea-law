@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2005-02-10 | 법률 제7163호, 2004. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cff059879659986723e3dec726fc1511c46d7705/kr/%EC%B2%AD%EC%86%8C%EB%85%84%ED%99%9C%EB%8F%99%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2005-06-25 | 법률 제7421호, 2005. 3. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/52c4d2d8fd621e227e4b31b3a377f97c71819a96/kr/%EC%B2%AD%EC%86%8C%EB%85%84%ED%99%9C%EB%8F%99%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
