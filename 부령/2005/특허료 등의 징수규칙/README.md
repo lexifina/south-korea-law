@@ -1,0 +1,7 @@
+# 특허료 등의 징수규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008560&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-07-01 | 산업자원부령 제291호, 2005. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/23bf26a0dcbc9c26f5ba481e691e2bf7e6032cae/kr/%ED%8A%B9%ED%97%88%EB%A3%8C%EB%93%B1%EC%9D%98%EC%A7%95%EC%88%98%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
