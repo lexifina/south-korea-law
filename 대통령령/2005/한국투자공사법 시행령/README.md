@@ -1,0 +1,7 @@
+# 한국투자공사법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009989&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-07-01 | 대통령령 제18883호, 2005. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/888ed4994608f88ba5c192c7792028d59ac05e72/kr/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90%EA%B3%B5%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
