@@ -1,0 +1,7 @@
+# 한국투자공사법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009920&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-07-01 | 법률 제7393호, 2005. 3. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c769c35690455540c9d4eb17ae5879a162d7732d/kr/%ED%95%9C%EA%B5%AD%ED%88%AC%EC%9E%90%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
