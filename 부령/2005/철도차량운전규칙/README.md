@@ -1,0 +1,7 @@
+# 철도차량운전규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010016&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-07-06 | 건설교통부령 제454호, 2005. 7. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7a69ef16f0801a1050cbf5e4f174a19336a70803/kr/%EC%B2%A0%EB%8F%84%EC%B0%A8%EB%9F%89%EC%9A%B4%EC%A0%84%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
