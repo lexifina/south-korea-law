@@ -1,0 +1,7 @@
+# 철도안전법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010019&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-07-13 | 건설교통부령 제456호, 2005. 7. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e2f9b3a67eec4141894a524b57fbd3ae6424431c/kr/%EC%B2%A0%EB%8F%84%EC%95%88%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
