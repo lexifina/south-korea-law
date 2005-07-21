@@ -1,0 +1,7 @@
+# 농림어업총조사 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009194&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-07-21 | 재정경제부령 제450호, 2005. 7. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51840af12f9cd0b149df9ff0e82731217b480b13/kr/%EB%86%8D%EB%A6%BC%EC%96%B4%EC%97%85%EC%B4%9D%EC%A1%B0%EC%82%AC%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
