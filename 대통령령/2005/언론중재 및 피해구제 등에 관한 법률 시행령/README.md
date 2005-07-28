@@ -1,0 +1,7 @@
+# 언론중재 및 피해구제 등에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010026&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-07-28 | 대통령령 제18974호, 2005. 7. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c8dac35f3213eef0613cd7f1eb8a1508fc43d8a5/kr/%EC%96%B8%EB%A1%A0%EC%A4%91%EC%9E%AC%EB%B0%8F%ED%94%BC%ED%95%B4%EA%B5%AC%EC%A0%9C%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
