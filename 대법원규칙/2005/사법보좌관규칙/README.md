@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2005-07-01 | 대법원규칙 제1939호, 2005. 6. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0a9afeb3b067ae7e0247c05749ad44c7f67bee23/kr/%EC%82%AC%EB%B2%95%EB%B3%B4%EC%A2%8C%EA%B4%80%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2005-08-01 | 대법원규칙 제1946호, 2005. 7. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0a3dedd436d905eff3b574860fc95619c26eca00/kr/%EC%82%AC%EB%B2%95%EB%B3%B4%EC%A2%8C%EA%B4%80%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
