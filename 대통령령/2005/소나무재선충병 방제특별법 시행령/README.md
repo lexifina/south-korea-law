@@ -1,0 +1,7 @@
+# 소나무재선충병 방제특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010040&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-09-14 | 대통령령 제19046호, 2005. 9. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/637170b4e60a5d141e89ce7118a1a6fd209b0fac/kr/%EC%86%8C%EB%82%98%EB%AC%B4%EC%9E%AC%EC%84%A0%EC%B6%A9%EB%B3%91%EB%B0%A9%EC%A0%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
