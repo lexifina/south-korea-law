@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-10-14 | 법무부령 제498호, 2000. 10. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ea2fc4892838874c26222a9b14756cc3daf5f37/kr/%EA%B5%90%EB%8F%84%EA%B4%80%EC%A7%81%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
+| 2005-09-16 | 법무부령 제579호, 2005. 9. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c7bc92f241a6652d945fdb2754e4fab947a0c375/kr/%EA%B5%90%EB%8F%84%EA%B4%80%EC%A7%81%EB%AC%B4%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
