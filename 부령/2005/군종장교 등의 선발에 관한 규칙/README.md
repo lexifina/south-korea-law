@@ -1,0 +1,7 @@
+# 군종장교 등의 선발에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010049&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-10-11 | 국방부령 제585호, 2005. 10. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b5e8fa5e1cd9fb26fdcb660c6f047e6132aa08bf/kr/%EA%B5%B0%EC%A2%85%EC%9E%A5%EA%B5%90%EB%93%B1%EC%9D%98%EC%84%A0%EB%B0%9C%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
