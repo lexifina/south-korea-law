@@ -1,0 +1,7 @@
+# 신에너지 및 재생에너지 개발ㆍ이용ㆍ보급 촉진법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009474&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-10-13 | 산업자원부령 제305호, 2005. 10. 13. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1fc4e00e55b6c1477442de4eff996b78c23b50a6/kr/%EC%9E%AC%EC%83%9D%EC%97%90%EB%84%88%EC%A7%80%EA%B0%9C%EB%B0%9C%E3%86%8D%EC%9D%B4%EC%9A%A9%E3%86%8D%EB%B3%B4%EA%B8%89%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
