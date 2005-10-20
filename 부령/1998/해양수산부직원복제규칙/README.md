@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-09-26 | 해양수산부령 제73호, 1998. 9. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/049809e9c075479686010674672772aaaff63f2b/kr/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EC%A7%81%EC%9B%90%EB%B3%B5%EC%A0%9C%EA%B7%9C%EC%B9%99/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EB%A0%B9.md) |
+| 2005-10-20 | 해양수산부령 제313호, 2005. 10. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d78958bfa20e2bcd7931ecd407d10de1e16b9e88/kr/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EC%A7%81%EC%9B%90%EB%B3%B5%EC%A0%9C%EA%B7%9C%EC%B9%99/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EB%A0%B9.md) |
