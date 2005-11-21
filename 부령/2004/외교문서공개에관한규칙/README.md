@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2004-12-20 | 외교통상부령 제54호, 2004. 12. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/814846f3ba97c6e72856ad909616df31e060f56c/kr/%EC%99%B8%EA%B5%90%EB%AC%B8%EC%84%9C%EA%B3%B5%EA%B0%9C%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EC%99%B8%EA%B5%90%EB%B6%80%EB%A0%B9.md) |
+| 2005-11-21 | 외교통상부령 제59호, 2005. 11. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5f0823ad872ff0a1d6aca3e3a5cf2381da452234/kr/%EC%99%B8%EA%B5%90%EB%AC%B8%EC%84%9C%EA%B3%B5%EA%B0%9C%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EC%99%B8%EA%B5%90%EB%B6%80%EB%A0%B9.md) |
