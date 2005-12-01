@@ -1,0 +1,7 @@
+# 우주개발진흥법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010078&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-12-01 | 과학기술부령 제78호, 2005. 11. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/98d8685bea0fbd871cad7ba138787514c5b61f96/kr/%EC%9A%B0%EC%A3%BC%EA%B0%9C%EB%B0%9C%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
