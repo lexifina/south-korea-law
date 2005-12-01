@@ -1,0 +1,7 @@
+# 근로자퇴직급여보장법시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010043&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-12-01 | 노동부령 제235호, 2005. 9. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/585bf62f4e600398c8fb5d2ad07a0e7ec0efe916/kr/%EA%B7%BC%EB%A1%9C%EC%9E%90%ED%87%B4%EC%A7%81%EA%B8%89%EC%97%AC%EB%B3%B4%EC%9E%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
