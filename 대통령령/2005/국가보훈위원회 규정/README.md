@@ -1,0 +1,7 @@
+# 국가보훈위원회 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010074&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-12-01 | 대통령령 제19159호, 2005. 11. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c5dcdadc45542271b7d3560ebd96d540bb9fa42b/kr/%EA%B5%AD%EA%B0%80%EB%B3%B4%ED%9B%88%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
