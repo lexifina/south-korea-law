@@ -1,0 +1,7 @@
+# 진실ㆍ화해를 위한 과거사정리 기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010082&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-12-01 | 대통령령 제19161호, 2005. 12. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/db59d9a208f6146b6a81c4c08156ef30cdc938db/kr/%EC%A7%84%EC%8B%A4%E3%86%8D%ED%99%94%ED%95%B4%EB%A5%BC%EC%9C%84%ED%95%9C%EA%B3%BC%EA%B1%B0%EC%82%AC%EC%A0%95%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
