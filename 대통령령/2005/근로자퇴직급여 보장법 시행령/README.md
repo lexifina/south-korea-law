@@ -1,0 +1,7 @@
+# 근로자퇴직급여 보장법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010035&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2005-12-01 | 대통령령 제19010호, 2005. 8. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9ec81040196cb4d50a4ca0d58439db09bdf31a00/kr/%EA%B7%BC%EB%A1%9C%EC%9E%90%ED%87%B4%EC%A7%81%EA%B8%89%EC%97%AC%EB%B3%B4%EC%9E%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
