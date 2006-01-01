@@ -1,0 +1,7 @@
+# 공무원행동강령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009485&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-01-01 | 대통령령 제19165호, 2005. 12. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b1ae9208add94a4d6890ea77636fd9929d19ae0f/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%ED%96%89%EB%8F%99%EA%B0%95%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
