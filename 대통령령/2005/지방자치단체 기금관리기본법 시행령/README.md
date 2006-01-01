@@ -1,0 +1,7 @@
+# 지방자치단체 기금관리기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010094&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-01-01 | 대통령령 제19197호, 2005. 12. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2db9a7836187b26647485efbe893b4ac50a4ee1c/kr/%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4%EA%B8%B0%EA%B8%88%EA%B4%80%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
