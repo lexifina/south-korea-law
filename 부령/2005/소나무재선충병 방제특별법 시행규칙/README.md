@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2005-09-21 | 농림부령 제1506호, 2005. 9. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7048a7a1b04b61624453225c57edaab0f3e2e16d/kr/%EC%86%8C%EB%82%98%EB%AC%B4%EC%9E%AC%EC%84%A0%EC%B6%A9%EB%B3%91%EB%B0%A9%EC%A0%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-01-26 | 농림부령 제1514호, 2006. 1. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1b0d907a84bc702b6ad401396e9b747a7ea0b409/kr/%EC%86%8C%EB%82%98%EB%AC%B4%EC%9E%AC%EC%84%A0%EC%B6%A9%EB%B3%91%EB%B0%A9%EC%A0%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
