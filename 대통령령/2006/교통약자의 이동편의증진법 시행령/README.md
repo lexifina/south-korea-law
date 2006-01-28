@@ -1,0 +1,7 @@
+# 교통약자의 이동편의증진법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010161&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-01-28 | 대통령령 제19280호, 2006. 1. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6a0d7cdbd357d514e0a288631633ed107bf7bd41/kr/%EA%B5%90%ED%86%B5%EC%95%BD%EC%9E%90%EC%9D%98%EC%9D%B4%EB%8F%99%ED%8E%B8%EC%9D%98%EC%A6%9D%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
