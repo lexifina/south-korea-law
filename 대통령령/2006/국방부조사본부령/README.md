@@ -1,0 +1,7 @@
+# 국방부조사본부령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002870&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-02-02 | 대통령령 제19311호, 2006. 2. 2. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6e87ac3ecaca893e0bdff82f3da0b99edc4d44a3/kr/%EA%B5%AD%EB%B0%A9%EB%B6%80%EC%A1%B0%EC%82%AC%EB%B3%B8%EB%B6%80%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
