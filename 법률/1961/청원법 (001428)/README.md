@@ -7,3 +7,4 @@
 | 1961-09-07 | 법률 제675호, 1961. 8. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/33aaefdc94b06fc97f9bb4e2d1d9bdc157a25323/kr/%EC%B2%AD%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1963-02-26 | 법률 제1283호, 1963. 2. 26. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3200fc4628bfc7a0fb3b6e4c5477180bf7800170/kr/%EC%B2%AD%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1998-01-01 | 법률 제5454호, 1997. 12. 13. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0f34ca8e36fe453e4c246801950a1def1346ba08/kr/%EC%B2%AD%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2006-02-05 | 법률 제7673호, 2005. 8. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/27974f688cdd3feda493673fac184cebdd8f0eef/kr/%EC%B2%AD%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
