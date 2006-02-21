@@ -1,0 +1,7 @@
+# 판사가 아닌 재판연구관에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010129&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-02-21 | 대법원규칙 제1992호, 2006. 2. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/78edc1651d9f5e431c2eb0a79bad80f3d0315f4e/kr/%ED%8C%90%EC%82%AC%EA%B0%80%EC%95%84%EB%8B%8C%EC%9E%AC%ED%8C%90%EC%97%B0%EA%B5%AC%EA%B4%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
