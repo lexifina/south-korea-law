@@ -1,0 +1,7 @@
+# 항만인력공급체제의 개편을 위한 지원특별법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010112&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-03-24 | 법률 제7759호, 2005. 12. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e7537292e8295313f2d0be3da0c1ba5b0fc7d5db/kr/%ED%95%AD%EB%A7%8C%EC%9D%B8%EB%A0%A5%EA%B3%B5%EA%B8%89%EC%B2%B4%EC%A0%9C%EC%9D%98%EA%B0%9C%ED%8E%B8%EC%9D%84%EC%9C%84%ED%95%9C%EC%A7%80%EC%9B%90%ED%8A%B9%EB%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
