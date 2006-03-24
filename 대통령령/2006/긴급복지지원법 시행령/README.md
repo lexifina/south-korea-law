@@ -1,0 +1,7 @@
+# 긴급복지지원법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010186&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-03-24 | 대통령령 제19397호, 2006. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/77d7c465b9c48a2698429e4dd365098524b60902/kr/%EA%B8%B4%EA%B8%89%EB%B3%B5%EC%A7%80%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
