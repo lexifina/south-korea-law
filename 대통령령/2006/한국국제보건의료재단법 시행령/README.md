@@ -1,0 +1,7 @@
+# 한국국제보건의료재단법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010184&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-03-24 | 대통령령 제19408호, 2006. 3. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/60ca09a30e9b1b7dc87b21d7d1edbd4cfce4b826/kr/%ED%95%9C%EA%B5%AD%EA%B5%AD%EC%A0%9C%EB%B3%B4%EA%B1%B4%EC%9D%98%EB%A3%8C%EC%9E%AC%EB%8B%A8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
