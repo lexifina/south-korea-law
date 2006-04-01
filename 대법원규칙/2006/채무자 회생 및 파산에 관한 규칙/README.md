@@ -1,0 +1,7 @@
+# 채무자 회생 및 파산에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010185&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-04-01 | 대법원규칙 제2002호, 2006. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/37e77625df1fa99edda7336d2e85be7aacabdd5b/kr/%EC%B1%84%EB%AC%B4%EC%9E%90%ED%9A%8C%EC%83%9D%EB%B0%8F%ED%8C%8C%EC%82%B0%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
