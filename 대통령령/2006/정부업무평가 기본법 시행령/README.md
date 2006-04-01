@@ -1,0 +1,7 @@
+# 정부업무평가 기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010192&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-04-01 | 대통령령 제19437호, 2006. 3. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d2162470d7f70717f60e6b6fa5c5d24b96689d9/kr/%EC%A0%95%EB%B6%80%EC%97%85%EB%AC%B4%ED%8F%89%EA%B0%80%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
