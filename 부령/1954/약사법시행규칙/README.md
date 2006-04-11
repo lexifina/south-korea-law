@@ -61,3 +61,4 @@
 | 2005-06-08 | 보건복지부령 제317호, 2005. 6. 8. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1c5e4b25728dfae549af787503a62554d35c78da/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2005-10-07 | 보건복지부령 제332호, 2005. 10. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/55d6dbc11ec6a936f31b7d087024cd14c819aec6/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-02-24 | 보건복지부령 제350호, 2006. 2. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b7ff362c2250514b6351ab36e377617a9d295d51/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-04-11 | 보건복지부령 제355호, 2006. 4. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8b6d730c585576cf5b79d44afdb1ea5a4bffef8f/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
