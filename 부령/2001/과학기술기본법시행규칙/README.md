@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2001-07-21 | 과학기술부령 제28호, 2001. 7. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4647913bb4eb407da9411fec57a16967378c72dc/kr/%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-04-14 | 과학기술부령 제84호, 2006. 4. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2e6ec76d160032a2d708169aaa6802598aeda81e/kr/%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
