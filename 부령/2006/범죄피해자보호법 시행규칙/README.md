@@ -1,0 +1,7 @@
+# 범죄피해자보호법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010207&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-05-24 | 법무부령 제587호, 2006. 5. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b944271913d692b8027edcc249c6116e9a2a84cc/kr/%EB%B2%94%EC%A3%84%ED%94%BC%ED%95%B4%EC%9E%90%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
