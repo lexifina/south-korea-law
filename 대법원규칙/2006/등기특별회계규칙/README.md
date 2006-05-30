@@ -1,0 +1,7 @@
+# 등기특별회계규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005765&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-05-30 | 대법원규칙 제2026호, 2006. 5. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5e19d73b946231687a4f1cccd6d36482713851bf/kr/%EB%93%B1%EA%B8%B0%ED%8A%B9%EB%B3%84%ED%9A%8C%EA%B3%84%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
