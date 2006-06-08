@@ -1,0 +1,7 @@
+# 토지이용규제 기본법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010071&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-06-08 | 법률 제7715호, 2005. 12. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/38d89d7c0004dfc039d45672bfce6a26e31eb6c9/kr/%ED%86%A0%EC%A7%80%EC%9D%B4%EC%9A%A9%EA%B7%9C%EC%A0%9C%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
