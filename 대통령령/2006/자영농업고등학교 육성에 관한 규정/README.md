@@ -1,0 +1,7 @@
+# 자영농업고등학교 육성에 관한 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004081&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-06-22 | 대통령령 제19538호, 2006. 6. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ab1b8849f6cfb27b8d208546d729364ca6a2fbb7/kr/%EC%9E%90%EC%98%81%EB%86%8D%EC%97%85%EA%B3%A0%EB%93%B1%ED%95%99%EA%B5%90%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
