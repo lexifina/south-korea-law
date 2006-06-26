@@ -1,0 +1,7 @@
+# 재외근무수당 가산금 지급규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008544&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-06-26 | 외교통상부령 제64호, 2006. 6. 26. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/65485bce4314840545ccc9946ff61b20158b3c69/kr/%EC%9E%AC%EC%99%B8%EA%B7%BC%EB%AC%B4%EC%88%98%EB%8B%B9%EA%B0%80%EC%82%B0%EA%B8%88%EC%A7%80%EA%B8%89%EA%B7%9C%EC%B9%99/%EC%99%B8%EA%B5%90%EB%B6%80%EB%A0%B9.md) |
