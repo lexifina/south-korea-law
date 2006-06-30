@@ -19,3 +19,4 @@
 | 2003-12-15 | 건설교통부령 제382호, 2003. 12. 15. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0970518962cc4a4e10daaf4dbfa9a42bd17569ad/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2004-12-30 | 농림부령 제1484호, 2004. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/19b818c76d7505cfd1f86c3766cddd9c78295dd8/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-01-22 | 농림부령 제1513호, 2006. 1. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2403034501e055662d0f4527c8760a3c0ad0bd90/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-06-30 | 농림부령 제1529호, 2006. 6. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/313d75cf43926ae2ed80b3c25a306cf26cdef9ce/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
