@@ -1,0 +1,7 @@
+# 공무원제안규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004844&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-07-01 | 대통령령 제19527호, 2006. 6. 15. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/10618e07c47e739b1823c8e1b2025566a5b1e8e7/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A0%9C%EC%95%88%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
