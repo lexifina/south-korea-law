@@ -44,3 +44,4 @@
 | 2005-06-08 | 보건복지부령 제317호, 2005. 6. 8. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa2270ddcd274e89ba36fb6143fe0acfeea3c111/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2005-08-12 | 보건복지부령 제325호, 2005. 8. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b0368db5b26c5083cc8b9f803eb42a5cd0c8eaba/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2005-10-17 | 보건복지부령 제333호, 2005. 10. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c80f49ed9e8699e42f66d9162060a6d5fd6680ab/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-07-03 | 보건복지부령 제363호, 2006. 7. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/817f64e007ea6d2e2aaf46cad77b3a9899b0676e/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
