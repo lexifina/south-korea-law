@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2005-05-31 | 재정경제부령 제441호, 2005. 5. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ee8af7312397f8da1e600cdc5b1db15e72e2842c/kr/%EC%A2%85%ED%95%A9%EB%B6%80%EB%8F%99%EC%82%B0%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-07-05 | 재정경제부령 제512호, 2006. 7. 5. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c68ec265b742cec246e7ebf168255c5c0a9370ad/kr/%EC%A2%85%ED%95%A9%EB%B6%80%EB%8F%99%EC%82%B0%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
