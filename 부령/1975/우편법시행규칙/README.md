@@ -28,3 +28,4 @@
 | 2004-07-06 | 정보통신부령 제151호, 2004. 7. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e7ef52c4afd528331cf1762d9bbd516b8b27c2d1/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2005-08-04 | 정보통신부령 제176호, 2005. 8. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bb00b21de1149c9d7d867e93edbdb5243103c5f5/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-03-01 | 정보통신부령 제188호, 2006. 2. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8cad4301a090ca26b87030b151d3ebf19fb00b73/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-07-19 | 정보통신부령 제200호, 2006. 7. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a0266e9d6e054b171028fcc3dafb700f20ab5e76/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
