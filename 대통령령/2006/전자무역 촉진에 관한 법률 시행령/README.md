@@ -1,0 +1,7 @@
+# 전자무역 촉진에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003492&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-07-21 | 대통령령 제19619호, 2006. 7. 21. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ae583a7d2f9ccf80b3090f349750d6fb1b0a014a/kr/%EC%A0%84%EC%9E%90%EB%AC%B4%EC%97%AD%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
