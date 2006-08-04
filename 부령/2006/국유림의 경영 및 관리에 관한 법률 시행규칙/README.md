@@ -1,0 +1,7 @@
+# 국유림의 경영 및 관리에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010318&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-08-04 | 농림부령 제1535호, 2006. 8. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a624d0e8f9a0b70af76115778477c4e5f6ec154b/kr/%EA%B5%AD%EC%9C%A0%EB%A6%BC%EC%9D%98%EA%B2%BD%EC%98%81%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
