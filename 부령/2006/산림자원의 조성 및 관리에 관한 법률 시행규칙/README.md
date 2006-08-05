@@ -1,0 +1,7 @@
+# 산림자원의 조성 및 관리에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010317&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-08-05 | 농림부령 제1534호, 2006. 8. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e27279ae0c7ae042deae95158c1f6b52e329f393/kr/%EC%82%B0%EB%A6%BC%EC%9E%90%EC%9B%90%EC%9D%98%EC%A1%B0%EC%84%B1%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
