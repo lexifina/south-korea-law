@@ -32,3 +32,4 @@
 | 2005-02-10 | 법률 제7167호, 2004. 2. 9. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1824fc4e4f9f355a84a27246ed94a14472aff571/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2006-01-01 | 법률 제7297호, 2004. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c0435e54a6b1437035126a93f6b1170b1586fabb/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2006-07-01 | 법률 제7849호, 2006. 2. 21. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d2197cb4ec3b7abaeff9e78bfd6c070dd3e6985a/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2006-08-05 | 법률 제7677호, 2005. 8. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2a155b63d711d8f6777b6c5a26e09d9924260b5a/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
