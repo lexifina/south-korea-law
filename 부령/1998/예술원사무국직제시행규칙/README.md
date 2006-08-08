@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1998-03-03 | 문화관광부령 제3호, 1998. 3. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ffbbab1ef6873d9c8f07d550c8b7da3c31de149/kr/%EC%98%88%EC%88%A0%EC%9B%90%EC%82%AC%EB%AC%B4%EA%B5%AD%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-08-08 | 문화관광부령 제142호, 2006. 8. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8dbe36e07578b715e4d46c800ed6f230dfafe6cc/kr/%EC%98%88%EC%88%A0%EC%9B%90%EC%82%AC%EB%AC%B4%EA%B5%AD%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
