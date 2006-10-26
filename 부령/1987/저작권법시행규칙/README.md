@@ -12,3 +12,4 @@
 | 2000-08-31 | 문화관광부령 제43호, 2000. 8. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/95c894515e7ac55463a3ceb4dec6c7cc107e49af/kr/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2003-07-14 | 문화관광부령 제78호, 2003. 7. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/74107b8873b62eb40d3969e68be97dbcc9ef3276/kr/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-02-01 | 문화관광부령 제131호, 2006. 2. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/89dbe2efc99aafef2f9c2b1d559edd5d65e47cd1/kr/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-10-26 | 문화관광부령 제146호, 2006. 10. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/85d7229e8b2f6e20ecff2a9e58c866dbd3ba98e0/kr/%EC%A0%80%EC%9E%91%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
