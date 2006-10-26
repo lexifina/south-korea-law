@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2004-01-01 | 건설교통부령 제384호, 2003. 12. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5cbb2ba0421b4c8c5736fa2bb624be207aca846a/kr/%EC%B2%A0%EB%8F%84%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EA%B6%8C%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-10-26 | 건설교통부령 제536호, 2006. 10. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d14d54aa2d2cdcb5512bc7bc8f42817970849c8/kr/%EC%B2%A0%EB%8F%84%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EA%B6%8C%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
