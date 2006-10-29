@@ -1,0 +1,7 @@
+# 게임산업진흥에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010313&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-10-29 | 문화관광부령 제151호, 2006. 10. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/143934245a5a39c0939c8d8e47427eb50809c79c/kr/%EA%B2%8C%EC%9E%84%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
