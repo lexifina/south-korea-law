@@ -1,0 +1,7 @@
+# 산업기술혁신 촉진법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003778&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-10-29 | 대통령령 제19719호, 2006. 10. 27. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6a84a84186832e6abe24010c526e77cbf81ab5d/kr/%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%ED%98%81%EC%8B%A0%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
