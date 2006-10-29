@@ -1,0 +1,7 @@
+# 영화 및 비디오물의 진흥에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010315&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-10-29 | 문화관광부령 제149호, 2006. 10. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b04166ae5af4e8ff7a21f95641ae4768a6398833/kr/%EC%98%81%ED%99%94%EB%B0%8F%EB%B9%84%EB%94%94%EC%98%A4%EB%AC%BC%EC%9D%98%EC%A7%84%ED%9D%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
