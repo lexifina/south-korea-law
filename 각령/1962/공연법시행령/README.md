@@ -26,3 +26,4 @@
 | 2001-10-20 | 대통령령 제17395호, 2001. 10. 20. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/920953604d45c0e5def9f806c4109c6192a2ba28/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2002-07-30 | 대통령령 제17695호, 2002. 7. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ea0a6ba18e20097f59e65b2a7a5f535f11566990/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2004-03-17 | 대통령령 제18312호, 2004. 3. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e80dd6e35f42ee1cc673d802f631bb9393d35911/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2006-10-29 | 대통령령 제19714호, 2006. 10. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e057d7620aa6a1b822ed82f3538bf4aa92da7df/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
