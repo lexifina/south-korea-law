@@ -39,3 +39,4 @@
 | 2005-07-01 | 국방부령 제578호, 2005. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/668de9c4eaef18e95d44c94e393fffe7b06dfecf/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2005-09-23 | 국방부령 제584호, 2005. 9. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/25de52393e72b0b8e19da0dba031acd308658721/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-06-28 | 산업자원부령 제345호, 2006. 6. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e5b7e70669fc11d91ea6b558db1308265ec2211/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2006-11-02 | 국방부령 제608호, 2006. 11. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1d4bcfdd1e2150fc97d4868525dc0f3e11f350e6/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
