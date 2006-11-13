@@ -1,0 +1,7 @@
+# 법원공용차량 관리규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005817&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2006-11-13 | 대법원규칙 제2045호, 2006. 11. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3c32ace91f15011e9a129a6e73181e13386bfe98/kr/%EB%B2%95%EC%9B%90%EA%B3%B5%EC%9A%A9%EC%B0%A8%EB%9F%89%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
