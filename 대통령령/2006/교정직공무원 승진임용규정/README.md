@@ -1,0 +1,7 @@
+# 교정직공무원 승진임용규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002608&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-01-01 | 대통령령 제19787호, 2006. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a6dfe433aa4e851d515844407b7723fb1a9bd63f/kr/%EA%B5%90%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%8A%B9%EC%A7%84%EC%9E%84%EC%9A%A9%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
