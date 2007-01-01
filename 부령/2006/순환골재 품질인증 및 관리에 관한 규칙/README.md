@@ -1,0 +1,7 @@
+# 순환골재 품질인증 및 관리에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010193&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-01-01 | 건설교통부령 제508호, 2006. 4. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5b04914aeeea06f04dc727b7ac935adf449206e4/kr/%EC%88%9C%ED%99%98%EA%B3%A8%EC%9E%AC%ED%92%88%EC%A7%88%EC%9D%B8%EC%A6%9D%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
