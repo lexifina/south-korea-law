@@ -27,3 +27,4 @@
 | 2006-01-26 | 건설교통부령 제494호, 2006. 1. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dbafdc7276fd119c43d5d0a81b85f5f60d029107/kr/%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-06-08 | 건설교통부령 제516호, 2006. 6. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ef12b135a2b6d84e5584cfa66f84a0808765d6d1/kr/%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-08-07 | 건설교통부령 제530호, 2006. 8. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/01596cdd15259e08ec86c73b092fbb1feb53cbec/kr/%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2007-01-04 | 건설교통부령 제546호, 2007. 1. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1dab08b3710251e2b7afa8fdd3376baea4cd9798/kr/%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
