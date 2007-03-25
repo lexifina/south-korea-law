@@ -1,0 +1,7 @@
+# 문화유산과 자연환경자산에 관한 국민신탁법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010402&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-03-25 | 대통령령 제19945호, 2007. 3. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/076ffb2a106df21d78548a40704c0f42f91acc30/kr/%EB%AC%B8%ED%99%94%EC%9C%A0%EC%82%B0%EA%B3%BC%EC%9E%90%EC%97%B0%ED%99%98%EA%B2%BD%EC%9E%90%EC%82%B0%EC%97%90%EA%B4%80%ED%95%9C%EA%B5%AD%EB%AF%BC%EC%8B%A0%ED%83%81%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
