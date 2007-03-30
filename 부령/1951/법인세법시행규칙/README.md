@@ -98,3 +98,4 @@
 | 2006-08-11 | 재정경제부령 제520호, 2006. 8. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4e66b2d56273a2f03f8aeec3afccdaf2427e6f9c/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-08-16 | 재정경제부령 제356호, 2006. 8. 16. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7ecdac11ed9d0c86411da2f4fbea9bfcd388533c/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-12-15 | 재정경제부령 제533호, 2006. 12. 15. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8159de4096d3f8e3fb846a161d94788f7492d3d7/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2007-03-30 | 재정경제부령 제547호, 2007. 3. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f82e401d52d861dc3fe9ccef72675e38385a4b27/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
