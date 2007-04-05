@@ -1,0 +1,7 @@
+# 도서관법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003409&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-04-05 | 대통령령 제19963호, 2007. 3. 27. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/802b1cc015434487c876b2a736b9d7a4e13277be/kr/%EB%8F%84%EC%84%9C%EA%B4%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
