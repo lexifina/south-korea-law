@@ -1,0 +1,7 @@
+# 독서문화진흥법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010418&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-04-05 | 대통령령 제19997호, 2007. 4. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/da1b7f5a31f88d71853072825f2766bce96ecc6b/kr/%EB%8F%85%EC%84%9C%EB%AC%B8%ED%99%94%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
