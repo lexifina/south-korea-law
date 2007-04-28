@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2004-03-29 | 보건복지부령 제279호, 2004. 3. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4747f9eb36374d13b591c15f4fd8051149b1b95a/kr/%EC%95%94%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2007-04-28 | 보건복지부령 제395호, 2007. 4. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bbafe5ce82897e3122eb71f46f24571c5475b369/kr/%EC%95%94%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
