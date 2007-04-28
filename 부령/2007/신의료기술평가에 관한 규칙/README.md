@@ -1,0 +1,7 @@
+# 신의료기술평가에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010431&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-04-28 | 보건복지부령 제396호, 2007. 4. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7334c9801bffdfb594129396e3d4c3186338b122/kr/%EC%8B%A0%EC%9D%98%EB%A3%8C%EA%B8%B0%EC%88%A0%ED%8F%89%EA%B0%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
