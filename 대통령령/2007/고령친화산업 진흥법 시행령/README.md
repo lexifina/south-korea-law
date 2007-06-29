@@ -1,0 +1,7 @@
+# 고령친화산업 진흥법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010463&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-06-29 | 대통령령 제20106호, 2007. 6. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/773d60e2d045f957e4a20400f9857778f7f212b5/kr/%EA%B3%A0%EB%A0%B9%EC%B9%9C%ED%99%94%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
