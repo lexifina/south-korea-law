@@ -1,0 +1,7 @@
+# 축산자조금의 조성 및 운용에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009322&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-06-29 | 법률 제8107호, 2006. 12. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/03eb25f3db614ffb72d6a692bda50f6cf3006846/kr/%EC%B6%95%EC%82%B0%EC%9E%90%EC%A1%B0%EA%B8%88%EC%9D%98%EC%A1%B0%EC%84%B1%EB%B0%8F%EC%9A%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
