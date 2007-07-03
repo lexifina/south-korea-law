@@ -1,0 +1,7 @@
+# 국회입법조사처 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010748&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-07-03 | 국회규칙 제140호, 2007. 7. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e5606d5352a8ad19ffcf7887740dabef234bb93d/kr/%EA%B5%AD%ED%9A%8C%EC%9E%85%EB%B2%95%EC%A1%B0%EC%82%AC%EC%B2%98%EC%A7%81%EC%A0%9C/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
