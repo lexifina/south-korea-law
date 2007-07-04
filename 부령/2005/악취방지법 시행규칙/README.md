@@ -8,3 +8,4 @@
 | 2005-07-22 | 환경부령 제179호, 2005. 7. 22. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2eb3c0bc3ec71289d85ca1a97c0939b7eac7b466/kr/%EC%95%85%EC%B7%A8%EB%B0%A9%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-01-01 | 환경부령 제187호, 2005. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1344251659a836e249e328b8c57ca54212b86110/kr/%EC%95%85%EC%B7%A8%EB%B0%A9%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-07-04 | 환경부령 제215호, 2006. 7. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b8f99dc81269c143dbf80af7767e2d311c519fd/kr/%EC%95%85%EC%B7%A8%EB%B0%A9%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2007-07-04 | 환경부령 제240호, 2007. 7. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ce7888d79598cfd41c2bdba2f7d8d4c369426b0/kr/%EC%95%85%EC%B7%A8%EB%B0%A9%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
