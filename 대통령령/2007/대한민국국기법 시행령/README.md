@@ -1,0 +1,7 @@
+# 대한민국국기법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010496&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-07-27 | 대통령령 제20204호, 2007. 7. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eea2e183645ce9dd389403eb31ae6fadea3b5602/kr/%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD%EA%B5%AD%EA%B8%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
