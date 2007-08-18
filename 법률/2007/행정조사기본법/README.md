@@ -1,0 +1,7 @@
+# 행정조사기본법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010443&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-08-18 | 법률 제8482호, 2007. 5. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d54a304fa249e4dc45008b6fa317cc7b2e71970/kr/%ED%96%89%EC%A0%95%EC%A1%B0%EC%82%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
