@@ -1,0 +1,7 @@
+# 해외긴급구호에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010403&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-09-30 | 법률 제8317호, 2007. 3. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/73c6b7b3ba38784119fb38a7e4f628ed1d8e727f/kr/%ED%95%B4%EC%99%B8%EA%B8%B4%EA%B8%89%EA%B5%AC%ED%98%B8%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
