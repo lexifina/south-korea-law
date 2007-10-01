@@ -1,0 +1,7 @@
+# 노인장기요양보험법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010526&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-10-01 | 대통령령 제20287호, 2007. 9. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d3329972d1c43ab1d6bd159c3a1269c2a06a6f91/kr/%EB%85%B8%EC%9D%B8%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
