@@ -1,0 +1,7 @@
+# 환경분야 시험ㆍ검사 등에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010302&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-10-05 | 법률 제8038호, 2006. 10. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fac0200ea08680413e699553b2a0f4cb793f5797/kr/%ED%99%98%EA%B2%BD%EB%B6%84%EC%95%BC%EC%8B%9C%ED%97%98%E3%86%8D%EA%B2%80%EC%82%AC%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
