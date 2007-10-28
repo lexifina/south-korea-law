@@ -12,3 +12,4 @@
 | 1993-11-01 | 총리령 제436호, 1993. 11. 1. | 폐지제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1726b4e56e72ee115b1130ebbacce80b0f7deeb5/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1996-04-02 | 총리령 제566호, 1996. 4. 2. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c043a4ad89d747a04310d9d5c1323324d5a084bb/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1999-05-25 | 재정경제부령 제85호, 1999. 5. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c27f8ad9e91404af6aa38dbc1a4a7e6724ac9575/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2007-10-28 | 재정경제부령 제581호, 2007. 10. 26. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/823aaf9768d0eac1176515b970dc73d0fe291771/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
