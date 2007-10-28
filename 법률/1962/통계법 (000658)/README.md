@@ -10,3 +10,4 @@
 | 1996-04-01 | 법률 제5043호, 1995. 12. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8308a2225d2b1e7f1581849651c2cbfea3cf867b/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 1999-04-01 | 법률 제5691호, 1999. 1. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/283b24c1d63886958568ea458e7e01d5e16dfe39/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2007-07-23 | 법률 제8541호, 2007. 7. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cb4fde17745ae3f2acfc15bc1ac63fb29f94dec5/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2007-10-28 | 법률 제8387호, 2007. 4. 27. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1589dd31925c9f2c4e2aead8bb31805b8e4852e6/kr/%ED%86%B5%EA%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
