@@ -1,0 +1,7 @@
+# 한국고전번역원법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010502&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-11-04 | 법률 제8579호, 2007. 8. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7b0246bb3e846afccf5756ecf7040e14f7155cf7/kr/%ED%95%9C%EA%B5%AD%EA%B3%A0%EC%A0%84%EB%B2%88%EC%97%AD%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
