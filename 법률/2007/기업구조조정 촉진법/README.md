@@ -1,0 +1,7 @@
+# 기업구조조정 촉진법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010500&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-11-04 | 법률 제8572호, 2007. 8. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dc5449fbb9867bca51a499923a4d8f8c80e73d5f/kr/%EA%B8%B0%EC%97%85%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0%28%EB%B2%95%EB%A5%A0%29.md) |
