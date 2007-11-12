@@ -1,0 +1,7 @@
+# 공공기관의 회계감사 및 결산감사에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010560&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-11-12 | 감사원규칙 제180호, 2007. 11. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5dd9a763ca269606e5da31453d63d1e90334a1e7/kr/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%EC%9D%98%ED%9A%8C%EA%B3%84%EA%B0%90%EC%82%AC%EB%B0%8F%EA%B2%B0%EC%82%B0%EA%B0%90%EC%82%AC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
