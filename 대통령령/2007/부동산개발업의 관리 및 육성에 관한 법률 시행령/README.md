@@ -1,0 +1,7 @@
+# 부동산개발업의 관리 및 육성에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010562&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-11-18 | 대통령령 제20377호, 2007. 11. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/619da98364e7d9c831b9bcfb0d77c3d0005243f7/kr/%EB%B6%80%EB%8F%99%EC%82%B0%EA%B0%9C%EB%B0%9C%EC%97%85%EC%9D%98%EA%B4%80%EB%A6%AC%EB%B0%8F%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
