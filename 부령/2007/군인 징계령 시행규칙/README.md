@@ -1,0 +1,7 @@
+# 군인 징계령 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010565&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-11-23 | 국방부령 제638호, 2007. 11. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4fc8b83edff15a75d8c480cc06cb9a4a09e4cd1f/kr/%EA%B5%B0%EC%9D%B8%EC%A7%95%EA%B3%84%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
