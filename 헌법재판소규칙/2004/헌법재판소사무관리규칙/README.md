@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2005-03-01 | 헌법재판소규칙 제166호, 2004. 12. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a4ccafafe88d81c539eb8200379c00b5d50586f6/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EC%82%AC%EB%AC%B4%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
+| 2007-11-28 | 헌법재판소규칙 제198호, 2007. 11. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4853744e367f855f52372780d52dbb8555a015e6/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EC%82%AC%EB%AC%B4%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
