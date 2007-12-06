@@ -1,0 +1,7 @@
+# 국가통계위원회 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005289&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-12-06 | 대통령령 제20433호, 2007. 12. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a5f8855c51c53a81d4e79a3d1599e3be29567efb/kr/%EA%B5%AD%EA%B0%80%ED%86%B5%EA%B3%84%EC%9C%84%EC%9B%90%ED%9A%8C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
