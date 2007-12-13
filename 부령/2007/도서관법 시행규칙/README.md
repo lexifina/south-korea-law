@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2007-04-05 | 문화관광부령 제161호, 2007. 4. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aae0a6cc7417bb155e10d8edf741d8aec2c2f748/kr/%EB%8F%84%EC%84%9C%EA%B4%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99%28%EB%AC%B8%ED%99%94%EC%B2%B4%EC%9C%A1%EA%B4%80%EA%B4%91%EB%B6%80%EB%A0%B9%29.md) |
+| 2007-12-13 | 문화관광부령 제177호, 2007. 12. 13. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/acf730b97c8ada0c8e0a331537c9ca6552307c87/kr/%EB%8F%84%EC%84%9C%EA%B4%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99%28%EB%AC%B8%ED%99%94%EC%B2%B4%EC%9C%A1%EA%B4%80%EA%B4%91%EB%B6%80%EB%A0%B9%29.md) |
