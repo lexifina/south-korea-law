@@ -1,0 +1,7 @@
+# 정부법무공단법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010564&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2007-12-21 | 대통령령 제20393호, 2007. 11. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3204b6b696aa90b702af834434b7dfcc24cd5ab6/kr/%EC%A0%95%EB%B6%80%EB%B2%95%EB%AC%B4%EA%B3%B5%EB%8B%A8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
