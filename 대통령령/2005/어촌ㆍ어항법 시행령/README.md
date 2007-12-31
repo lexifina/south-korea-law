@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2005-12-01 | 대통령령 제19162호, 2005. 12. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ffc5d82c2f73c66ec1c58ee786733e0702c9ab7b/kr/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2007-10-31 | 대통령령 제20351호, 2007. 10. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/651f2f94ba273d3186256cb94ae01562a206f5dc/kr/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2007-12-31 | 대통령령 제20506호, 2007. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/25b27c995f8b2a11f2ea1e635f4c026f2988047d/kr/%EC%96%B4%EC%B4%8C%E3%86%8D%EC%96%B4%ED%95%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
