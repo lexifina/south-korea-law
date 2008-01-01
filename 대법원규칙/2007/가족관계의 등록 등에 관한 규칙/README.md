@@ -1,0 +1,7 @@
+# 가족관계의 등록 등에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010569&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-01-01 | 대법원규칙 제2119호, 2007. 11. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aa168e87461255c83066d3732af55a7c10a6a16b/kr/%EA%B0%80%EC%A1%B1%EA%B4%80%EA%B3%84%EC%9D%98%EB%93%B1%EB%A1%9D%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
