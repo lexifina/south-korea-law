@@ -1,0 +1,7 @@
+# 사건기록 열람ㆍ등사의 방법 및 수수료 등에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010626&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-01-07 | 법무부령 제631호, 2008. 1. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e1107ba639e67580d04c4c3a574f18f969e50703/kr/%EC%82%AC%EA%B1%B4%EA%B8%B0%EB%A1%9D%EC%97%B4%EB%9E%8C%E3%86%8D%EB%93%B1%EC%82%AC%EC%9D%98%EB%B0%A9%EB%B2%95%EB%B0%8F%EC%88%98%EC%88%98%EB%A3%8C%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
