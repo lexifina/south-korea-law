@@ -16,3 +16,4 @@
 | 2003-12-27 | 보건복지부령 제264호, 2003. 12. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cd73942bad43675b969955f73fc95099777722a5/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2004-08-21 | 보건복지부령 제295호, 2004. 8. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2476de99befa122ea4426c8725eecb68ef0db804/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2005-10-17 | 보건복지부령 제333호, 2005. 10. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e4cb08def5797df6590098c88df8abdfad85ce8/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-01-10 | 보건복지부령 제432호, 2008. 1. 10. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f00d53011a6f55937780e3c565bed361c6ea69c4/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
