@@ -1,0 +1,7 @@
+# 해양환경관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010636&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-01-20 | 해양수산부령 제401호, 2008. 1. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f896d6c62586bf88911d3471d32b0b647847e1ba/kr/%ED%95%B4%EC%96%91%ED%99%98%EA%B2%BD%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
