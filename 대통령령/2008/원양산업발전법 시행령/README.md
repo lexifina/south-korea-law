@@ -1,0 +1,7 @@
+# 원양산업발전법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010647&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-02-04 | 대통령령 제20587호, 2008. 1. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/91413f6a1ece34c3eabed6a4116f693070c26a51/kr/%EC%9B%90%EC%96%91%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
