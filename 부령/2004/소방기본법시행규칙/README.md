@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2004-05-30 | 행정자치부령 제229호, 2004. 5. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/663fb6e14e02818db81155667f81e8423d7a51b3/kr/%EC%86%8C%EB%B0%A9%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2007-02-01 | 행정자치부령 제372호, 2007. 2. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/186e45b3e89f0526b5e95fd12c4b8bac79958fe2/kr/%EC%86%8C%EB%B0%A9%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-02-12 | 행정자치부령 제424호, 2008. 2. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/acfea416d5432945a064d48c684ab1c2f16e79aa/kr/%EC%86%8C%EB%B0%A9%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
