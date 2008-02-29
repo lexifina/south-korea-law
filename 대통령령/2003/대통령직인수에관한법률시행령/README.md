@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2003-02-04 | 대통령령 제17897호, 2003. 2. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5eb50d402eb553a422765014cd0293700d7897f2/kr/%EB%8C%80%ED%86%B5%EB%A0%B9%EC%A7%81%EC%9D%B8%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2008-02-29 | 대통령령 제20741호, 2008. 2. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8ad071319f105b19328b96acad80b5cac1871fb3/kr/%EB%8C%80%ED%86%B5%EB%A0%B9%EC%A7%81%EC%9D%B8%EC%88%98%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
