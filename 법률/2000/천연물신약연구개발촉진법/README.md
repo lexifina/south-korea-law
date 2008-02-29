@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2000-07-13 | 법률 제6165호, 2000. 1. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0f61d4557e661678765e06f5c3aa2088524be71d/kr/%EC%B2%9C%EC%97%B0%EB%AC%BC%EC%8B%A0%EC%95%BD%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2001-01-29 | 법률 제6400호, 2001. 1. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5917522d151bd0e4d169d41d14f7371df5179446/kr/%EC%B2%9C%EC%97%B0%EB%AC%BC%EC%8B%A0%EC%95%BD%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2008-02-29 | 법률 제8852호, 2008. 2. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/52507297a9d9bcd77a367cb0afd79a3502e7d8d6/kr/%EC%B2%9C%EC%97%B0%EB%AC%BC%EC%8B%A0%EC%95%BD%EC%97%B0%EA%B5%AC%EA%B0%9C%EB%B0%9C%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
