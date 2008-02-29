@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2003-06-30 | 대통령령 제18040호, 2003. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1c6205fdaf316ce60274006fc0344971e56bc6f2/kr/%EC%B9%98%EA%B3%BC%EC%9D%98%EC%82%AC%EC%A0%84%EB%AC%B8%EC%9D%98%EC%9D%98%EC%88%98%EB%A0%A8%EB%B0%8F%EC%9E%90%EA%B2%A9%EC%9D%B8%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 2008-02-29 | 대통령령 제20679호, 2008. 2. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/daeac19de228e87236687ae13e59c60bce1bbadc/kr/%EC%B9%98%EA%B3%BC%EC%9D%98%EC%82%AC%EC%A0%84%EB%AC%B8%EC%9D%98%EC%9D%98%EC%88%98%EB%A0%A8%EB%B0%8F%EC%9E%90%EA%B2%A9%EC%9D%B8%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
