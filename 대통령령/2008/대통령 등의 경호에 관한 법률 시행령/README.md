@@ -1,0 +1,7 @@
+# 대통령 등의 경호에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003329&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-02-29 | 대통령령 제20732호, 2008. 2. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a97f628aceefadebc281fdd91c8998e440e19979/kr/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%93%B1%EC%9D%98%EA%B2%BD%ED%98%B8%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
