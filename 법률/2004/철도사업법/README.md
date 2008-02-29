@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2005-07-01 | 법률 제7303호, 2004. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/75d1e1748e2ee6efa86a22a9f4a0b8dba85127ec/kr/%EC%B2%A0%EB%8F%84%EC%82%AC%EC%97%85%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2008-02-29 | 법률 제8852호, 2008. 2. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c44bef5b7bb3fd4af457190ee052aead52d70f6c/kr/%EC%B2%A0%EB%8F%84%EC%82%AC%EC%97%85%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
