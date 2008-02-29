@@ -1,0 +1,7 @@
+# 행정안전부와 그 소속기관 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010683&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-02-29 | 대통령령 제20741호, 2008. 2. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2ede7037dd94c83fc5f494f3b5529d42fe1d2178/kr/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
