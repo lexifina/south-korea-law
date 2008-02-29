@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2007-03-27 | 법률 제8079호, 2006. 12. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/63b00589e906b39ca9fadb474d894c5852893f97/kr/%ED%95%B5%EC%9C%B5%ED%95%A9%EC%97%90%EB%84%88%EC%A7%80%EA%B0%9C%EB%B0%9C%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2008-02-29 | 법률 제8852호, 2008. 2. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d48ebe227ed06852a6c94ee1d252ad1763c61182/kr/%ED%95%B5%EC%9C%B5%ED%95%A9%EC%97%90%EB%84%88%EC%A7%80%EA%B0%9C%EB%B0%9C%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
