@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2007-07-01 | 대통령령 제20141호, 2007. 6. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6be9dceff4dee261d1a5a6bf4684da99b4c70bd/kr/%EC%82%AC%ED%9A%8C%EC%A0%81%EA%B8%B0%EC%97%85%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2008-02-29 | 대통령령 제20681호, 2008. 2. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a0f6b793454e8173cd3e15e2f63f21bc9788569d/kr/%EC%82%AC%ED%9A%8C%EC%A0%81%EA%B8%B0%EC%97%85%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
