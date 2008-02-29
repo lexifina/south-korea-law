@@ -1,0 +1,7 @@
+# 물류시설의 개발 및 운영에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007842&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-02-29 | 건설교통부령 제610호, 2008. 2. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bc0300de303790f2047430b67dc22cdb123dfd58/kr/%EB%AC%BC%EB%A5%98%EC%8B%9C%EC%84%A4%EC%9D%98%EA%B0%9C%EB%B0%9C%EB%B0%8F%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
