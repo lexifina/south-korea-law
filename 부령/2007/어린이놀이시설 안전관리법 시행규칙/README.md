@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2008-01-27 | 산업자원부령 제437호, 2007. 12. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5f5e2c36b00d7c625f2fb9aface0b239fa5d5baf/kr/%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%86%80%EC%9D%B4%EC%8B%9C%EC%84%A4%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-03-03 | 지식경제부령 제1호, 2008. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9f7fca79de793558d39a5bbd8e069b4af431bc99/kr/%EC%96%B4%EB%A6%B0%EC%9D%B4%EB%86%80%EC%9D%B4%EC%8B%9C%EC%84%A4%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
