@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1997-12-31 | 총리령 제673호, 1997. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/92b036bbe5d2d8257507468a0d7869dc2e9ef0d4/kr/%EA%B8%88%EC%9C%B5%EC%8B%A4%EB%AA%85%EA%B1%B0%EB%9E%98%EB%B0%8F%EB%B9%84%EB%B0%80%EB%B3%B4%EC%9E%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-03-03 | 총리령 제875호, 2008. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a3dffb9773e70aff9cd00e005af76745b183fc74/kr/%EA%B8%88%EC%9C%B5%EC%8B%A4%EB%AA%85%EA%B1%B0%EB%9E%98%EB%B0%8F%EB%B9%84%EB%B0%80%EB%B3%B4%EC%9E%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
