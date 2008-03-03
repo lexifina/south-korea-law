@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2006-08-23 | 산업자원부령 제357호, 2006. 8. 23. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d65a5754d888100f7997cc8e84a709eb926319bc/kr/%EC%A0%84%EC%9E%90%EB%AC%B4%EC%97%AD%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-03-03 | 지식경제부령 제1호, 2008. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/176bec9ed09ba897480ed03a249a9a071715c222/kr/%EC%A0%84%EC%9E%90%EB%AC%B4%EC%97%AD%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
