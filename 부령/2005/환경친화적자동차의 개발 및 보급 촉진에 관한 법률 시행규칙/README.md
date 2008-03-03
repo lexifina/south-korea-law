@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2005-04-23 | 산업자원부령 제278호, 2005. 4. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ba61a65a5be4c20ea2e978c969c86279330ba06f/kr/%ED%99%98%EA%B2%BD%EC%B9%9C%ED%99%94%EC%A0%81%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%98%EA%B0%9C%EB%B0%9C%EB%B0%8F%EB%B3%B4%EA%B8%89%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-03-03 | 지식경제부령 제1호, 2008. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b66b356fe53dd48b046c798b3712912c320c9bc/kr/%ED%99%98%EA%B2%BD%EC%B9%9C%ED%99%94%EC%A0%81%EC%9E%90%EB%8F%99%EC%B0%A8%EC%9D%98%EA%B0%9C%EB%B0%9C%EB%B0%8F%EB%B3%B4%EA%B8%89%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
