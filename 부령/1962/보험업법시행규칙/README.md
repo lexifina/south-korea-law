@@ -24,3 +24,4 @@
 | 2003-08-30 | 재정경제부령 제328호, 2003. 8. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1e159fe5c45f51c5a40c4461ff5e057d6d7cda3d/kr/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2004-03-25 | 재정경제부령 제367호, 2004. 3. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ae12d6ff8eaece7dddbad55f81ce2d4500bd4662/kr/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2005-04-01 | 재정경제부령 제430호, 2005. 3. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a83927e919ef8bf0467b1d86a8ca27949c035727/kr/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-03-03 | 총리령 제875호, 2008. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7681337247bb5f12def55a0f90c5d68ca1acb58c/kr/%EB%B3%B4%ED%97%98%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
