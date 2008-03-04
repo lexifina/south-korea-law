@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2000-01-04 | 교육부령 제758호, 2000. 1. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/93fbddd195361ad51a2a5208e462175130c1dcfe/kr/%EC%97%B0%EA%B5%AC%ED%95%99%EA%B5%90%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
 | 2001-01-31 | 교육인적자원부령 제779호, 2001. 1. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5ad1e0c82b03536332227fd31a589d1a2f550bef/kr/%EC%97%B0%EA%B5%AC%ED%95%99%EA%B5%90%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
+| 2008-03-04 | 교육과학기술부령 제1호, 2008. 3. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3e9bc7c649c070cc4fa2ed489ecce892676065e3/kr/%EC%97%B0%EA%B5%AC%ED%95%99%EA%B5%90%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
