@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2006-07-11 | 국방부령 제601호, 2006. 7. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9832eb7b0cbc0627452453ea78c9738db86d8f65/kr/%EA%B5%AD%EB%B0%A9%EB%B6%80%EC%9E%A5%EA%B4%80%EC%9D%98%EC%86%8C%EC%86%8D%EC%B2%AD%EC%9E%A5%EC%A7%80%ED%9C%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
+| 2008-03-04 | 국방부령 제646호, 2008. 3. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4676326b58c13d1c0c1272ab4e1207c436a30377/kr/%EA%B5%AD%EB%B0%A9%EB%B6%80%EC%9E%A5%EA%B4%80%EC%9D%98%EC%86%8C%EC%86%8D%EC%B2%AD%EC%9E%A5%EC%A7%80%ED%9C%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
