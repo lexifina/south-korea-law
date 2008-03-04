@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2006-01-10 | 교육인적자원부령 제873호, 2006. 1. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/32744da59271088301714fc8a1469b88a6d99f5c/kr/%ED%95%99%EA%B5%90%EA%B1%B4%EA%B0%95%EA%B2%80%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
+| 2008-03-04 | 교육과학기술부령 제1호, 2008. 3. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0466e4a4aa80ac6992b6fc1c6283c0ce2f419cd3/kr/%ED%95%99%EA%B5%90%EA%B1%B4%EA%B0%95%EA%B2%80%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
