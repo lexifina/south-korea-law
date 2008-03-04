@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-03-02 | 행정자치부령 제93호, 2000. 3. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/90e03815a0df85a2d42895aefad1b15ddb1d9b3a/kr/%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4%EC%98%88%EC%82%B0%EC%84%B1%EA%B3%BC%EA%B8%88%EC%9A%B4%EC%98%81%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
+| 2008-03-04 | 행정안전부령 제1호, 2008. 3. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cd842ce4cfbfd2d11e7209d0f3bfdb208c86ebe6/kr/%EC%A7%80%EB%B0%A9%EC%9E%90%EC%B9%98%EB%8B%A8%EC%B2%B4%EC%98%88%EC%82%B0%EC%84%B1%EA%B3%BC%EA%B8%88%EC%9A%B4%EC%98%81%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
