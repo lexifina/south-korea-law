@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2005-12-01 | 과학기술부령 제78호, 2005. 11. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/98d8685bea0fbd871cad7ba138787514c5b61f96/kr/%EC%9A%B0%EC%A3%BC%EA%B0%9C%EB%B0%9C%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2007-09-07 | 과학기술부령 제108호, 2007. 9. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f6ec13d7f34d4a68787b79f98d54d3d4b956b54/kr/%EC%9A%B0%EC%A3%BC%EA%B0%9C%EB%B0%9C%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-03-04 | 교육과학기술부령 제1호, 2008. 3. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6cf9f0dadfaad455f32ffe950597b8e7411ae1da/kr/%EC%9A%B0%EC%A3%BC%EA%B0%9C%EB%B0%9C%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
