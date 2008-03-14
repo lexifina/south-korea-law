@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2007-09-01 | 건설교통부령 제575호, 2007. 7. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1276825b64c664cf0ab21683e61625fd934c52bf/kr/%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%EB%B6%84%EC%96%91%EA%B0%80%EA%B2%A9%EC%9D%98%EC%82%B0%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
+| 2008-03-14 | 국토해양부령 제4호, 2008. 3. 14. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3bdd5fa46635266c509e6872c3109c407a3c7536/kr/%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%EB%B6%84%EC%96%91%EA%B0%80%EA%B2%A9%EC%9D%98%EC%82%B0%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
