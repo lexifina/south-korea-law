@@ -33,3 +33,4 @@
 | 2007-08-17 | 해양수산부령 제381호, 2007. 8. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6f89a54d6a21a20463d935a82aa7aedc84d5e0d/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2007-11-23 | 해양수산부령 제390호, 2007. 11. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/612a41bb9530c4b031400d4278825de631959281/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-02-04 | 해양수산부령 제408호, 2008. 2. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b0a62be14c5ca3fa4dec48f9c97a556383ae27e6/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-03-14 | 국토해양부령 제4호, 2008. 3. 14. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5bb2fa40e33b9a51f7d7e934ed73f6dad8221d8d/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
