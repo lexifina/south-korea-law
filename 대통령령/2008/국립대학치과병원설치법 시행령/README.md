@@ -1,0 +1,7 @@
+# 국립대학치과병원설치법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010741&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-04-18 | 대통령령 제20768호, 2008. 4. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3dff56786379b1fedb0cfdc4f71451030c53dc2e/kr/%EA%B5%AD%EB%A6%BD%EB%8C%80%ED%95%99%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90%EC%84%A4%EC%B9%98%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
