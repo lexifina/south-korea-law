@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2001-03-30 | 농림부령 제1384호, 2001. 3. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d2022ef759cf90614f251588b58e28b90220291d/kr/%EB%86%8D%EC%97%85%ED%86%B5%EA%B3%84%EC%A1%B0%EC%82%AC%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
+| 2008-05-28 | 기획재정부령 제25호, 2008. 5. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fd54fd16aa7921a1cdc8dff9b1661d2d358fbf80/kr/%EB%86%8D%EC%97%85%ED%86%B5%EA%B3%84%EC%A1%B0%EC%82%AC%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
