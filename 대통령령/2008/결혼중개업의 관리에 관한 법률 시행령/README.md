@@ -1,0 +1,7 @@
+# 결혼중개업의 관리에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010771&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-06-15 | 대통령령 제20815호, 2008. 6. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c859405ea3a404845550884a2089a003e118c208/kr/%EA%B2%B0%ED%98%BC%EC%A4%91%EA%B0%9C%EC%97%85%EC%9D%98%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
