@@ -1,0 +1,7 @@
+# 학교도서관진흥법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010782&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-06-19 | 대통령령 제20824호, 2008. 6. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6d121ff099ca6103df87a5527d9469c7e412ece4/kr/%ED%95%99%EA%B5%90%EB%8F%84%EC%84%9C%EA%B4%80%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
