@@ -1,0 +1,7 @@
+# 가맹사업 진흥에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010786&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-06-22 | 대통령령 제20839호, 2008. 6. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f128a05be9c92275b9d14ea565a8220ec9f44f6c/kr/%EA%B0%80%EB%A7%B9%EC%82%AC%EC%97%85%EC%A7%84%ED%9D%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
