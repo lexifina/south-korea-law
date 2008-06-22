@@ -1,0 +1,7 @@
+# 남녀고용평등과 일ㆍ가정 양립 지원에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006909&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-06-22 | 노동부령 제301호, 2008. 6. 20. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f9b815efb331b2edca3c1042b3650b19bd2e45b3/kr/%EB%82%A8%EB%85%80%EA%B3%A0%EC%9A%A9%ED%8F%89%EB%93%B1%EA%B3%BC%EC%9D%BC%E3%86%8D%EA%B0%80%EC%A0%95%EC%96%91%EB%A6%BD%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
