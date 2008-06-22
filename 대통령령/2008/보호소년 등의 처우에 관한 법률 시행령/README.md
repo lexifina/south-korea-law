@@ -1,0 +1,7 @@
+# 보호소년 등의 처우에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003948&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-06-22 | 대통령령 제20830호, 2008. 6. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0218620ab271bcc2007872f120428084987b9dc1/kr/%EB%B3%B4%ED%98%B8%EC%86%8C%EB%85%84%EB%93%B1%EC%9D%98%EC%B2%98%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
