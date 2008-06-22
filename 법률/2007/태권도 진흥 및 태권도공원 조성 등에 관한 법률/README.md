@@ -1,0 +1,7 @@
+# 태권도 진흥 및 태권도공원 조성 등에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010597&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-06-22 | 법률 제8746호, 2007. 12. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6371a445ca7b67d6d0860e019d97158d33e10d69/kr/%ED%83%9C%EA%B6%8C%EB%8F%84%EC%A7%84%ED%9D%A5%EB%B0%8F%ED%83%9C%EA%B6%8C%EB%8F%84%EA%B3%B5%EC%9B%90%EC%A1%B0%EC%84%B1%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
