@@ -1,0 +1,7 @@
+# 도시와 농어촌 간의 교류촉진에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010800&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-06-26 | 농림수산식품부령 제14호, 2008. 6. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0d7cbba176b91b9f1caf70e07f4aa0b22b536959/kr/%EB%8F%84%EC%8B%9C%EC%99%80%EB%86%8D%EC%96%B4%EC%B4%8C%EA%B0%84%EC%9D%98%EA%B5%90%EB%A5%98%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
