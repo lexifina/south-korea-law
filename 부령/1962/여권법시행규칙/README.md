@@ -48,3 +48,4 @@
 | 2006-07-24 | 외교통상부령 제66호, 2006. 7. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/085185b1f67e73595a45b757d895725392565afc/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2007-07-24 | 외교통상부령 제74호, 2007. 7. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c70513b6cc504b39d173e0b3430f00c1765ed6c9/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-03-06 | 외교통상부령 제86호, 2008. 3. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f42cb636f2d621309d2cf68c57cc04e1b2abb6d/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-06-29 | 외교통상부령 제89호, 2008. 6. 27. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7c18efd395f99cd7e3bd46dac27290cf72838468/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
