@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2007-05-13 | 총리령 제847호, 2007. 5. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b1c31243b52ba2662db6b13ac45201145a153409/kr/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%EC%9D%98%EA%B0%88%EB%93%B1%EC%98%88%EB%B0%A9%EA%B3%BC%ED%95%B4%EA%B2%B0%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-07-02 | 총리령 제884호, 2008. 7. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8463bb89db9e8bb3ac4be5f3b3667e4088da1cda/kr/%EA%B3%B5%EA%B3%B5%EA%B8%B0%EA%B4%80%EC%9D%98%EA%B0%88%EB%93%B1%EC%98%88%EB%B0%A9%EA%B3%BC%ED%95%B4%EA%B2%B0%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
