@@ -1,0 +1,7 @@
+# 상법의 전자선하증권 규정의 시행에 관한 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010783&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-08-04 | 대통령령 제20829호, 2008. 6. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4740abc2ba5ed339cc2f5689147a427959720341/kr/%EC%83%81%EB%B2%95%EC%9D%98%EC%A0%84%EC%9E%90%EC%84%A0%ED%95%98%EC%A6%9D%EA%B6%8C%EA%B7%9C%EC%A0%95%EC%9D%98%EC%8B%9C%ED%96%89%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
