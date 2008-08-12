@@ -1,0 +1,7 @@
+# 인터넷 멀티미디어 방송사업법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010822&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-08-12 | 대통령령 제20968호, 2008. 8. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c08531be18a1824973486ce626d27bf27890c5c9/kr/%EC%9D%B8%ED%84%B0%EB%84%B7%EB%A9%80%ED%8B%B0%EB%AF%B8%EB%94%94%EC%96%B4%EB%B0%A9%EC%86%A1%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
