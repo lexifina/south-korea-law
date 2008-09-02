@@ -1,0 +1,7 @@
+# 문화체육관광부장관의 소속청장에 대한 지휘에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009224&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-09-02 | 문화체육관광부령 제15호, 2008. 9. 2. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/430796a558bc07753b78a165a735f987728a1994/kr/%EB%AC%B8%ED%99%94%EC%B2%B4%EC%9C%A1%EA%B4%80%EA%B4%91%EB%B6%80%EC%9E%A5%EA%B4%80%EC%9D%98%EC%86%8C%EC%86%8D%EC%B2%AD%EC%9E%A5%EC%97%90%EB%8C%80%ED%95%9C%EC%A7%80%ED%9C%98%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%AC%B8%ED%99%94%EC%B2%B4%EC%9C%A1%EA%B4%80%EA%B4%91%EB%B6%80%EB%A0%B9.md) |
