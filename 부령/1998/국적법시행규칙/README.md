@@ -9,3 +9,4 @@
 | 2006-07-27 | 법무부령 제592호, 2006. 7. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9feb97cd3e5123b741a1cd00f40abeb2bfaabcce/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-01-01 | 법무부령 제623호, 2007. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a151ed549de8cc2b2d74fd402e8e492515b5eabf/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-04-04 | 법무부령 제638호, 2008. 4. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e9a2402effa9511d73f2a542d363dba3711e9360/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-09-03 | 법무부령 제646호, 2008. 9. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/85f695d90c8cab915bca27ed9e931a0f2537c485/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
