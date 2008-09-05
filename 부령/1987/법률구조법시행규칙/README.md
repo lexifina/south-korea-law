@@ -11,3 +11,4 @@
 | 2001-01-01 | 법무부령 제500호, 2000. 12. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/509d6a94d8b252e0a2ea3ac715d14ff9d3d2420f/kr/%EB%B2%95%EB%A5%A0%EA%B5%AC%EC%A1%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-07-27 | 법무부령 제592호, 2006. 7. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3d64f1aed51c6503e08c2b87482933109c6cae58/kr/%EB%B2%95%EB%A5%A0%EA%B5%AC%EC%A1%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2007-07-09 | 법무부령 제614호, 2007. 7. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6a5246bb989fbc6d32451ec0f7e58abf9ce1ccaf/kr/%EB%B2%95%EB%A5%A0%EA%B5%AC%EC%A1%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-09-05 | 법무부령 제645호, 2008. 9. 5. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0627957aa3e59da3cd3a55e58a6a174ef4986d50/kr/%EB%B2%95%EB%A5%A0%EA%B5%AC%EC%A1%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
