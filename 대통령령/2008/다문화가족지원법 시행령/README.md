@@ -1,0 +1,7 @@
+# 다문화가족지원법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010842&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-09-22 | 대통령령 제21022호, 2008. 9. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1fef6fe910a819541b901a6c5dc29ceda936eedc/kr/%EB%8B%A4%EB%AC%B8%ED%99%94%EA%B0%80%EC%A1%B1%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
