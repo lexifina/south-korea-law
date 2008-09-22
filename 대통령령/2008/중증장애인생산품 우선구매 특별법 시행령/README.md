@@ -1,0 +1,7 @@
+# 중증장애인생산품 우선구매 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010844&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-09-22 | 대통령령 제21026호, 2008. 9. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/20e1bceac9cda5e9ef705e114ace6dc6c477a601/kr/%EC%A4%91%EC%A6%9D%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%83%9D%EC%82%B0%ED%92%88%EC%9A%B0%EC%84%A0%EA%B5%AC%EB%A7%A4%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
