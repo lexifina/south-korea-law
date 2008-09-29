@@ -1,0 +1,7 @@
+# 지능형 로봇 개발 및 보급 촉진법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010848&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-09-29 | 대통령령 제21047호, 2008. 9. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9122d9e31c79cf0e34fbda1e51f2f421ecce2f12/kr/%EC%A7%80%EB%8A%A5%ED%98%95%EB%A1%9C%EB%B4%87%EA%B0%9C%EB%B0%9C%EB%B0%8F%EB%B3%B4%EA%B8%89%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
