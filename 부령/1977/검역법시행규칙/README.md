@@ -20,3 +20,4 @@
 | 2008-03-03 | 보건복지가족부령 제1호, 2008. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fe04e431efe5dc2194a92eb7422f2d1df2e20ca/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-03-17 | 보건복지가족부령 제4호, 2008. 3. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1b13c65d33e935d495e0885c842251984e861dc7/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-07-21 | 보건복지가족부령 제52호, 2008. 7. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9e05326405664ee5ba6dc45dc0d6856dd6531b49/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2008-11-13 | 보건복지가족부령 제74호, 2008. 11. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/80e813beea385c06b5793f6a79587c6453680a7d/kr/%EA%B2%80%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
