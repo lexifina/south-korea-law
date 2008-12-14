@@ -1,0 +1,7 @@
+# 대구경북과학기술원법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009648&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-12-14 | 대통령령 제21162호, 2008. 12. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ac6cd971598d317e3625b92f9942ab66c8da6dcd/kr/%EB%8C%80%EA%B5%AC%EA%B2%BD%EB%B6%81%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
