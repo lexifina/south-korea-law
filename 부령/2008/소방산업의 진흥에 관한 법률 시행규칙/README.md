@@ -1,0 +1,7 @@
+# 소방산업의 진흥에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010881&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-12-18 | 행정안전부령 제47호, 2008. 12. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b12c7cd311429c73545e196cb62d854b760b7f3/kr/%EC%86%8C%EB%B0%A9%EC%82%B0%EC%97%85%EC%9D%98%EC%A7%84%ED%9D%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
