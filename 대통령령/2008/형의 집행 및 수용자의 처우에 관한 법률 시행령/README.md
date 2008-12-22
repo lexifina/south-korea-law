@@ -1,0 +1,7 @@
+# 형의 집행 및 수용자의 처우에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005630&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-12-22 | 대통령령 제21095호, 2008. 10. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e1be4a04ea2c2fcc2376ce5099fa072bfb6abb22/kr/%ED%98%95%EC%9D%98%EC%A7%91%ED%96%89%EB%B0%8F%EC%88%98%EC%9A%A9%EC%9E%90%EC%9D%98%EC%B2%98%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
