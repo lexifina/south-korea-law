@@ -1,0 +1,7 @@
+# 의무ㆍ법무ㆍ군종ㆍ수의장교 등 신체검사 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007871&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2008-12-24 | 국방부령 제660호, 2008. 12. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f44fc8502722cf45bf8a439606559df30a7e689f/kr/%EC%9D%98%EB%AC%B4%E3%86%8D%EB%B2%95%EB%AC%B4%E3%86%8D%EA%B5%B0%EC%A2%85%E3%86%8D%EC%88%98%EC%9D%98%EC%9E%A5%EA%B5%90%EB%93%B1%EC%8B%A0%EC%B2%B4%EA%B2%80%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
