@@ -29,3 +29,4 @@
 | 2008-06-22 | 법률 제8765호, 2007. 12. 21. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a94c78a94354a50a17aeabc618ee5b2a4522ba83/kr/%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2008-06-28 | 법률 제8819호, 2007. 12. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b301cae1f1f273a3c390a95f462431c6bdaad8e8/kr/%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2008-09-22 | 법률 제8733호, 2007. 12. 21. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6f4bd262161da4b91cd5cb2f7293de4f273acdaa/kr/%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2008-12-31 | 법률 제9313호, 2008. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fbc0f61b111c701435406355e3dc313efafb07c3/kr/%ED%95%9C%EA%B5%AD%EA%B0%80%EC%8A%A4%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
