@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2008-01-01 | 대통령령 제20508호, 2007. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de371af99600fe9e47545e9530306a6e48cdf363/kr/%EC%9A%A9%EC%82%B0%EA%B3%B5%EC%9B%90%EC%A1%B0%EC%84%B1%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2008-02-29 | 대통령령 제20722호, 2008. 2. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/36e514794d47b2d3a606b47c7a359265d761f271/kr/%EC%9A%A9%EC%82%B0%EA%B3%B5%EC%9B%90%EC%A1%B0%EC%84%B1%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2008-12-31 | 대통령령 제21215호, 2008. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bab9f9a9c6a2bf11772e45f34be1d86f15726690/kr/%EC%9A%A9%EC%82%B0%EA%B3%B5%EC%9B%90%EC%A1%B0%EC%84%B1%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
