@@ -33,3 +33,4 @@
 | 2007-06-07 | 노동부령 제276호, 2007. 6. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e4572e252c6fe081d59a9a4f642295598cf03c85/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-02-25 | 노동부령 제296호, 2008. 2. 25. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0ec5aa1f01b4737011e9d0efdefc8406122c5adb/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-04-30 | 노동부령 제299호, 2008. 4. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5deefdb2b484c79a1b6cc5ccc14f9f75ce6b863c/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2009-01-01 | 노동부령 제309호, 2008. 9. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cc729153cafa3169414efdd505378d3c3854c1b7/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
