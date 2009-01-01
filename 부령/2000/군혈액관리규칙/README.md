@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2000-01-08 | 국방부령 제506호, 2000. 1. 8. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0f7703dc65f8e8f253df6bba40815a65da5d7052/kr/%EA%B5%B0%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
+| 2009-01-01 | 국방부령 제661호, 2008. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4c18531448e0554c52578c110e8de23653f58d07/kr/%EA%B5%B0%ED%98%88%EC%95%A1%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
