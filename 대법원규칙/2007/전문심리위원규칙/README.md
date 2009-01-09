@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2007-08-14 | 대법원규칙 제2095호, 2007. 7. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b566d80ebb66518aadb629b64fb2cafc93de8f21/kr/%EC%A0%84%EB%AC%B8%EC%8B%AC%EB%A6%AC%EC%9C%84%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2009-01-09 | 대법원규칙 제2204호, 2009. 1. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ca5e0feadf065d2c47e006245a44f58ffa4e98a3/kr/%EC%A0%84%EB%AC%B8%EC%8B%AC%EB%A6%AC%EC%9C%84%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
