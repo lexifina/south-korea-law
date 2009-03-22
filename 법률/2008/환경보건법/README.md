@@ -1,0 +1,7 @@
+# 환경보건법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010711&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-03-22 | 법률 제8946호, 2008. 3. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/13082f9334d2897fda0d6886adf1a95930e9d1ba/kr/%ED%99%98%EA%B2%BD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
