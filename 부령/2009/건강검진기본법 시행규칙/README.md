@@ -1,0 +1,7 @@
+# 건강검진기본법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010936&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-03-22 | 보건복지가족부령 제97호, 2009. 3. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/73db31ecc7914dafa5cc00c6ca42d7b066b548ea/kr/%EA%B1%B4%EA%B0%95%EA%B2%80%EC%A7%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
