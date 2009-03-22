@@ -1,0 +1,7 @@
+# 환경보건법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010923&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-03-22 | 대통령령 제21347호, 2009. 3. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5384d6ddae4eb32761201fd1946d86344426981b/kr/%ED%99%98%EA%B2%BD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
