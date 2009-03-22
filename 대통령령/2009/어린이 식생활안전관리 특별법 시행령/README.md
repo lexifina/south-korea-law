@@ -1,0 +1,7 @@
+# 어린이 식생활안전관리 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010937&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-03-22 | 대통령령 제21359호, 2009. 3. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5b24e7225bd9a48e9944d27303633eac03d30f51/kr/%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%8B%9D%EC%83%9D%ED%99%9C%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
