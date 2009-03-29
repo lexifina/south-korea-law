@@ -1,0 +1,7 @@
+# 전통무예진흥법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010940&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-03-29 | 대통령령 제21365호, 2009. 3. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/90ef8ab29d831d9dd88c313f436e53d43c72a35b/kr/%EC%A0%84%ED%86%B5%EB%AC%B4%EC%98%88%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
