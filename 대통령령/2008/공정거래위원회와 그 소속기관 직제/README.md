@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2008-02-29 | 대통령령 제20683호, 2008. 2. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bad2776d1921f2320a4f63fa8bc36adbc96b4b11/kr/%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 2009-04-21 | 대통령령 제21439호, 2009. 4. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4b4e1104a5f356fb6f404e1de9aa223f95fa797f/kr/%EA%B3%B5%EC%A0%95%EA%B1%B0%EB%9E%98%EC%9C%84%EC%9B%90%ED%9A%8C%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
