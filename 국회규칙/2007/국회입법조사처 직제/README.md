@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2007-07-03 | 국회규칙 제140호, 2007. 7. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e5606d5352a8ad19ffcf7887740dabef234bb93d/kr/%EA%B5%AD%ED%9A%8C%EC%9E%85%EB%B2%95%EC%A1%B0%EC%82%AC%EC%B2%98%EC%A7%81%EC%A0%9C/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
+| 2009-04-27 | 국회규칙 제148호, 2009. 4. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ade43ce2e8def1311b24c620a66b03192d7f0e67/kr/%EA%B5%AD%ED%9A%8C%EC%9E%85%EB%B2%95%EC%A1%B0%EC%82%AC%EC%B2%98%EC%A7%81%EC%A0%9C/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
