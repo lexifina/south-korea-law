@@ -1,0 +1,7 @@
+# 전통사찰의 보존 및 지원에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004765&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-06-09 | 대통령령 제21528호, 2009. 6. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/188b5922c46d35ff78b54bed0f877d4c590b8297/kr/%EC%A0%84%ED%86%B5%EC%82%AC%EC%B0%B0%EC%9D%98%EB%B3%B4%EC%A1%B4%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
