@@ -1,0 +1,7 @@
+# 헌법재판소 공용차량 관리 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011024&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-06-09 | 헌법재판소규칙 제240호, 2009. 6. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/35001338d436a1cb57b70fba985c10e5cb2875c4/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B3%B5%EC%9A%A9%EC%B0%A8%EB%9F%89%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
