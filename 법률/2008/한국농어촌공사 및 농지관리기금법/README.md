@@ -1,0 +1,7 @@
+# 한국농어촌공사 및 농지관리기금법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001980&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-06-30 | 법률 제9276호, 2008. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b69e3166052b542f1dc246a2ee10d3c324ad950/kr/%ED%95%9C%EA%B5%AD%EB%86%8D%EC%96%B4%EC%B4%8C%EA%B3%B5%EC%82%AC%EB%B0%8F%EB%86%8D%EC%A7%80%EA%B4%80%EB%A6%AC%EA%B8%B0%EA%B8%88%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
