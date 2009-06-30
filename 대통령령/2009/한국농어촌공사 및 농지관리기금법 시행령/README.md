@@ -1,0 +1,7 @@
+# 한국농어촌공사 및 농지관리기금법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003239&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-06-30 | 대통령령 제21565호, 2009. 6. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/89d63a91206f2fde8d25b3bc815dab8653314f36/kr/%ED%95%9C%EA%B5%AD%EB%86%8D%EC%96%B4%EC%B4%8C%EA%B3%B5%EC%82%AC%EB%B0%8F%EB%86%8D%EC%A7%80%EA%B4%80%EB%A6%AC%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
