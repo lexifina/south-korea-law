@@ -48,3 +48,4 @@
 | 2008-11-18 | 농림수산식품부령 제37호, 2008. 11. 18. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1bc2f3472d860afcb12d28d2301d695ab4477f92/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-12-31 | 농림수산식품부령 제53호, 2008. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d489b3e93e3989e022475cd784c8c0210aa47d14/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-12-31 | 농림수산식품부령 제55호, 2008. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d0e398b086cb123aca99ea3e6974aaebdbe4299/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2009-07-01 | 농림수산식품부령 제75호, 2009. 6. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/441083d4534844a3b2aa32c350c17653e5338b2d/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
