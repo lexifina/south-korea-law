@@ -1,0 +1,7 @@
+# 도로명주소법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010422&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-07-02 | 대통령령 제21602호, 2009. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5072d75d73d871bd9dce483dd8f5e91783caa195/kr/%EB%8F%84%EB%A1%9C%EB%AA%85%EC%A3%BC%EC%86%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
