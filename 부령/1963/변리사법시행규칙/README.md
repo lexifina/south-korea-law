@@ -22,3 +22,4 @@
 | 1999-06-08 | 산업자원부령 제61호, 1999. 6. 8. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a30737f16b329d18a402aa2e3345fbb0a555c35a/kr/%EB%B3%80%EB%A6%AC%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2000-07-08 | 산업자원부령 제105호, 2000. 7. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/241b75c438df2fb70d12e3b4b93c155136267bfe/kr/%EB%B3%80%EB%A6%AC%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2006-11-09 | 산업자원부령 제373호, 2006. 11. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3c0c407dfe4bca841680c195b68e60f6a343aebd/kr/%EB%B3%80%EB%A6%AC%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2009-07-03 | 지식경제부령 제84호, 2009. 7. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fac41ebd11888939cc32a6ba15e75bef2c421262/kr/%EB%B3%80%EB%A6%AC%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
