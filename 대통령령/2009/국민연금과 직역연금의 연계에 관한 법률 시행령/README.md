@@ -1,0 +1,7 @@
+# 국민연금과 직역연금의 연계에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011057&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-08-07 | 대통령령 제21645호, 2009. 7. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1d8e40947f820d070c0d5e34caaa3801ccd9bd2e/kr/%EA%B5%AD%EB%AF%BC%EC%97%B0%EA%B8%88%EA%B3%BC%EC%A7%81%EC%97%AD%EC%97%B0%EA%B8%88%EC%9D%98%EC%97%B0%EA%B3%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
