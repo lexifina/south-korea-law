@@ -1,0 +1,7 @@
+# 공간정보산업 진흥법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011062&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-08-07 | 대통령령 제21672호, 2009. 8. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a446b3ad4e59688e2bfab795b4ba9ae2a14b2268/kr/%EA%B3%B5%EA%B0%84%EC%A0%95%EB%B3%B4%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
