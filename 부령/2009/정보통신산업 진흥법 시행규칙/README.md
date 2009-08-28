@@ -1,0 +1,7 @@
+# 정보통신산업 진흥법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011070&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-08-28 | 지식경제부령 제92호, 2009. 8. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31a34e01616cec79111ea65b1c4c564c8f88ad47/kr/%EC%A0%95%EB%B3%B4%ED%86%B5%EC%8B%A0%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
