@@ -1,0 +1,7 @@
+# 남북 이산가족 생사확인 및 교류 촉진에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011078&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-09-26 | 대통령령 제21745호, 2009. 9. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f78b28aeb5fb834e6e4c8cd7bcf6cc75c0da7eb6/kr/%EB%82%A8%EB%B6%81%EC%9D%B4%EC%82%B0%EA%B0%80%EC%A1%B1%EC%83%9D%EC%82%AC%ED%99%95%EC%9D%B8%EB%B0%8F%EA%B5%90%EB%A5%98%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
