@@ -1,0 +1,7 @@
+# 한국토지주택공사법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011077&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-10-01 | 대통령령 제21744호, 2009. 9. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6a29f13d8683b148d6ffca87e1d2c0c523f96314/kr/%ED%95%9C%EA%B5%AD%ED%86%A0%EC%A7%80%EC%A3%BC%ED%83%9D%EA%B3%B5%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
