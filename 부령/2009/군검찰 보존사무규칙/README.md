@@ -1,0 +1,7 @@
+# 군검찰 보존사무규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011082&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-10-05 | 국방부령 제687호, 2009. 10. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c92e827a3b976e5e4e3bbf0affdca32cb52d6c93/kr/%EA%B5%B0%EA%B2%80%EC%B0%B0%EB%B3%B4%EC%A1%B4%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
