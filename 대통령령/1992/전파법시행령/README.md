@@ -35,3 +35,4 @@
 | 2008-12-14 | 대통령령 제21161호, 2008. 12. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4f9f435d2011ccc2b3289a63c0aaa371da47d9f5/kr/%EC%A0%84%ED%8C%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2009-08-23 | 대통령령 제21692호, 2009. 8. 18. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5522e61cb77247b8da33646b966c88dada97a898/kr/%EC%A0%84%ED%8C%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2009-09-10 | 대통령령 제21719호, 2009. 9. 9. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/04366a4cb248bcb5298b2092eb2d7737c75e4eee/kr/%EC%A0%84%ED%8C%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2009-11-02 | 대통령령 제21807호, 2009. 11. 2. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4ce46498349a1d2688b11f80d6ebcfd9701933f4/kr/%EC%A0%84%ED%8C%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
