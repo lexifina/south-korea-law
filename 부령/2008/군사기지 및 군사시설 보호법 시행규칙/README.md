@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2008-09-22 | 국방부령 제654호, 2008. 9. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/edde5667101013327dd67e5d445992267471e122/kr/%EA%B5%B0%EC%82%AC%EA%B8%B0%EC%A7%80%EB%B0%8F%EA%B5%B0%EC%82%AC%EC%8B%9C%EC%84%A4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2009-11-24 | 국방부령 제697호, 2009. 11. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a926871305217f5d5edfc0353ae235375a4a155a/kr/%EA%B5%B0%EC%82%AC%EA%B8%B0%EC%A7%80%EB%B0%8F%EA%B5%B0%EC%82%AC%EC%8B%9C%EC%84%A4%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
