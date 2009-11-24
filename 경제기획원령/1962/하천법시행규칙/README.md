@@ -29,3 +29,4 @@
 | 2008-03-14 | 건설교통부령 제4호, 2008. 3. 14. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2443aeceb9d6af8d0cba6a6ce65bd92ee4c9eb29/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-04-16 | 국토해양부령 제6호, 2008. 4. 16. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5ea478aa607efc9d6db2af0ae0e98b23d5c503b7/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2009-03-26 | 국토해양부령 제110호, 2009. 3. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7ab691473dda05da18a39036001b52e5b82de56b/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2009-11-24 | 국토해양부령 제181호, 2009. 11. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cca96be6171b7854b59bbe36150ef9b6b8601568/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
