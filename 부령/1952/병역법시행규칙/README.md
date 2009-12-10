@@ -49,3 +49,4 @@
 | 2008-10-08 | 국방부령 제655호, 2008. 10. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d4493448bc10db53ed3ede063414b259a3455e56/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-12-31 | 국방부령 제664호, 2008. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aaa84fe4f65035cdf6f945ff158384b9012068ee/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2009-05-26 | 국방부령 제677호, 2009. 5. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/35e433f281f5bebcc25cc14eb24c808e47e0da7c/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2009-12-10 | 국방부령 제699호, 2009. 12. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b3dfcc4ad4af68035cd40695d4a261a7be66e190/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
