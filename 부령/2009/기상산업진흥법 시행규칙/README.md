@@ -1,0 +1,7 @@
+# 기상산업진흥법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011112&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-12-10 | 환경부령 제353호, 2009. 12. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/71049e8b0823e1556f713532cb1553895ced03c5/kr/%EA%B8%B0%EC%83%81%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
