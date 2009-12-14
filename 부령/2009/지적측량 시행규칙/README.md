@@ -1,0 +1,7 @@
+# 지적측량 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011121&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-12-14 | 국토해양부령 제192호, 2009. 12. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3180f069a767f7d923a1ed5038ccc3d1e263086c/kr/%EC%A7%80%EC%A0%81%EC%B8%A1%EB%9F%89/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
