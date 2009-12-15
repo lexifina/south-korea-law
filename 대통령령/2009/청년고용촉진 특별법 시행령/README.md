@@ -1,0 +1,7 @@
+# 청년고용촉진 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009726&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2009-12-15 | 대통령령 제21889호, 2009. 12. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a6e86ffcc685e84076e0ce3688717be37edfbc5/kr/%EC%B2%AD%EB%85%84%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
