@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2009-01-05 | 감사원규칙 제190호, 2009. 1. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b5fed3a690395e386dc34af9ace246fc8c1334ba/kr/%EA%B0%90%EC%82%AC%EC%97%B0%EA%B5%AC%EC%9B%90%EC%A7%81%EC%A0%9C/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2009-12-31 | 감사원규칙 제209호, 2009. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6ea535cc08b5aa8801b52d7f74782ae58064461/kr/%EA%B0%90%EC%82%AC%EC%97%B0%EA%B5%AC%EC%9B%90%EC%A7%81%EC%A0%9C/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
