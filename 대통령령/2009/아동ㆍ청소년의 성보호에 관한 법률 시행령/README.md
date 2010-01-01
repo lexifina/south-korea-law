@@ -1,0 +1,7 @@
+# 아동ㆍ청소년의 성보호에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005212&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-01-01 | 대통령령 제21923호, 2009. 12. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1291f2389ce546f2eabd415df81c3d7920c8c9a2/kr/%EC%95%84%EB%8F%99%E3%86%8D%EC%B2%AD%EC%86%8C%EB%85%84%EC%9D%98%EC%84%B1%EB%B3%B4%ED%98%B8%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
