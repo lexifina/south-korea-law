@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2008-01-01 | 대법원규칙 제2129호, 2007. 12. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a6942538bcb3fa2710eac6ca51aa39f02d759a82/kr/%EC%83%81%EC%97%85%EB%93%B1%EA%B8%B0%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
 | 2008-10-13 | 대법원규칙 제2196호, 2008. 9. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31c59769e7ecfe3e863a0d8a03b8de2eb4ff0b8a/kr/%EC%83%81%EC%97%85%EB%93%B1%EA%B8%B0%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2010-01-04 | 대법원규칙 제2264호, 2009. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8412ebd68d872f86494d5c9cfb3e408fe86eca47/kr/%EC%83%81%EC%97%85%EB%93%B1%EA%B8%B0%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
