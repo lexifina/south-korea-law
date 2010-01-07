@@ -1,0 +1,7 @@
+# 국가통합교통체계효율화법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002624&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-01-07 | 대통령령 제21985호, 2010. 1. 7. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31c6268801f8dd1896083b06145451776f4e56f8/kr/%EA%B5%AD%EA%B0%80%ED%86%B5%ED%95%A9%EA%B5%90%ED%86%B5%EC%B2%B4%EA%B3%84%ED%9A%A8%EC%9C%A8%ED%99%94%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
