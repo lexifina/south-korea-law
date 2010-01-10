@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2009-10-09 | 법률 제9797호, 2009. 10. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/55023ad4a535dfdfc9d0a95e84f00242e7207591/kr/%EC%B2%AD%EB%85%84%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%ED%8A%B9%EB%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2010-01-10 | 법률 제9795호, 2009. 10. 9. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f6258f19f572b5a875b3e623b4dc44168f5ce2c1/kr/%EC%B2%AD%EB%85%84%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%ED%8A%B9%EB%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
