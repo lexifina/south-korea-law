@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2009-03-19 | 기획재정부령 제60호, 2009. 3. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7f79bb877db5030e0d385e96380fb29740ecc51e/kr/%EA%B5%AD%EA%B0%80%ED%9A%8C%EA%B3%84%EA%B8%B0%EC%A4%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EC%9E%AC%EC%A0%95%EA%B2%BD%EC%A0%9C%EB%B6%80%EB%A0%B9.md) |
+| 2010-01-12 | 기획재정부령 제126호, 2010. 1. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ff567a23588b1d2b4169e5b41d8027b915c66f4e/kr/%EA%B5%AD%EA%B0%80%ED%9A%8C%EA%B3%84%EA%B8%B0%EC%A4%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EC%9E%AC%EC%A0%95%EA%B2%BD%EC%A0%9C%EB%B6%80%EB%A0%B9.md) |
