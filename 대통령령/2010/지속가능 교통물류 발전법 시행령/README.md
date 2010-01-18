@@ -1,0 +1,7 @@
+# 지속가능 교통물류 발전법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011135&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-01-18 | 대통령령 제21997호, 2010. 1. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/962969f31369480322976686ecaf2a623189b9c1/kr/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EA%B5%90%ED%86%B5%EB%AC%BC%EB%A5%98%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
