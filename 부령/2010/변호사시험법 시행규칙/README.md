@@ -1,0 +1,7 @@
+# 변호사시험법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011158&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-02-23 | 법무부령 제695호, 2010. 2. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/abba2d79a45673a5baceab670995673b35a6bece/kr/%EB%B3%80%ED%98%B8%EC%82%AC%EC%8B%9C%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
