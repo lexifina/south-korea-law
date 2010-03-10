@@ -1,0 +1,7 @@
+# 예비전력관리 업무담당자 선발 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010251&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-03-10 | 국방부령 제705호, 2010. 3. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/523b5f802294d2b523c0e7b3871ec210c0662209/kr/%EC%98%88%EB%B9%84%EC%A0%84%EB%A0%A5%EA%B4%80%EB%A6%AC%EC%97%85%EB%AC%B4%EB%8B%B4%EB%8B%B9%EC%9E%90%EC%84%A0%EB%B0%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
