@@ -1,0 +1,7 @@
+# 산림보호법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011163&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-03-10 | 대통령령 제22073호, 2010. 3. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b76370100575b29c9d6a767361a13d6570b6d435/kr/%EC%82%B0%EB%A6%BC%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
