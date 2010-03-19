@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2008-06-15 | 보건복지가족부령 제21호, 2008. 6. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c00b02a821723f67424ca75f1152109504b5016c/kr/%EA%B2%B0%ED%98%BC%EC%A4%91%EA%B0%9C%EC%97%85%EC%9D%98%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2010-03-19 | 여성가족부령 제1호, 2010. 3. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0aa5364d9af9384045956d105a0910cdb13e97a4/kr/%EA%B2%B0%ED%98%BC%EC%A4%91%EA%B0%9C%EC%97%85%EC%9D%98%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
