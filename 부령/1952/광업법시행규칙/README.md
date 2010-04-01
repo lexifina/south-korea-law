@@ -31,3 +31,4 @@
 | 2006-10-04 | 산업자원부령 제369호, 2006. 10. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d79fd402f91a93a1b6a5919c121b158c5f83e5e3/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2007-09-27 | 산업자원부령 제422호, 2007. 9. 27. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31675d952f0bf6b8db1b0c1f113011a5af2aad49/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-03-03 | 지식경제부령 제1호, 2008. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b6de6666d92842105eab19e2d2f4c27408cb9efd/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2010-04-01 | 지식경제부령 제114호, 2009. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7a5d2dedc86356925551eae33cea5c02b266de4e/kr/%EA%B4%91%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
