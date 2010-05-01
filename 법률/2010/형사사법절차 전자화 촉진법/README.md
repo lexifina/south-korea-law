@@ -1,0 +1,7 @@
+# 형사사법절차 전자화 촉진법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011139&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-05-01 | 법률 제9942호, 2010. 1. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/12e44197efd6711672e059628ebbffbab3588345/kr/%ED%98%95%EC%82%AC%EC%82%AC%EB%B2%95%EC%A0%88%EC%B0%A8%EC%A0%84%EC%9E%90%ED%99%94%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
