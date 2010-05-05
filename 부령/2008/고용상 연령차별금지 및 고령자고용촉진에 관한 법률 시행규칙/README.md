@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2009-03-22 | 노동부령 제314호, 2008. 12. 31. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/30206e52f77b7a7f6378f7d7cc0661114077f0bc/kr/%EA%B3%A0%EC%9A%A9%EC%83%81%EC%97%B0%EB%A0%B9%EC%B0%A8%EB%B3%84%EA%B8%88%EC%A7%80%EB%B0%8F%EA%B3%A0%EB%A0%B9%EC%9E%90%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2010-05-05 | 노동부령 제343호, 2010. 4. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3782243ef97f683e50ffe9c223911a40dd3021ec/kr/%EA%B3%A0%EC%9A%A9%EC%83%81%EC%97%B0%EB%A0%B9%EC%B0%A8%EB%B3%84%EA%B8%88%EC%A7%80%EB%B0%8F%EA%B3%A0%EB%A0%B9%EC%9E%90%EA%B3%A0%EC%9A%A9%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
