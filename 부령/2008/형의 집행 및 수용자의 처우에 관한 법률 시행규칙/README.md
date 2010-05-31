@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2008-12-22 | 법무부령 제655호, 2008. 12. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5cd6702c85e2530d73b6f0656306db74da95200d/kr/%ED%98%95%EC%9D%98%EC%A7%91%ED%96%89%EB%B0%8F%EC%88%98%EC%9A%A9%EC%9E%90%EC%9D%98%EC%B2%98%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2010-05-31 | 법무부령 제700호, 2010. 5. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cfea4f66b8d803f4ab37d0531ee376386e8f9d0f/kr/%ED%98%95%EC%9D%98%EC%A7%91%ED%96%89%EB%B0%8F%EC%88%98%EC%9A%A9%EC%9E%90%EC%9D%98%EC%B2%98%EC%9A%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
