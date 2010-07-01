@@ -108,3 +108,4 @@
 | 2009-09-26 | 기획재정부령 제41호, 2009. 9. 25. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1c87dcee4c4804ab57748f70839dbd4e2fb7d9f6/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-03-31 | 기획재정부령 제138호, 2010. 3. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b47702a2085d5b44ba2b71029a5f0af9654d2546/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-03-31 | 기획재정부령 제139호, 2010. 3. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a1bd6026670c2a439cc1573741f9b98566af149/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2010-07-01 | 기획재정부령 제159호, 2010. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3512bc9b7e069f47f69edd3efea6b5b6f7275dda/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
