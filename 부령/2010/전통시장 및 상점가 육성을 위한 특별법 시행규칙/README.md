@@ -1,0 +1,7 @@
+# 전통시장 및 상점가 육성을 위한 특별법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009899&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-07-01 | 지식경제부령 제135호, 2010. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ccf82be6b3a5147f900f535b6b954cbf6808d568/kr/%EC%A0%84%ED%86%B5%EC%8B%9C%EC%9E%A5%EB%B0%8F%EC%83%81%EC%A0%90%EA%B0%80%EC%9C%A1%EC%84%B1%EC%9D%84%EC%9C%84%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
