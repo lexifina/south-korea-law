@@ -1,0 +1,7 @@
+# 공공감사에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011250&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-07-01 | 대통령령 제22249호, 2010. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/55099c0aeb1410cb4597f3f05d12b9f05443bc52/kr/%EA%B3%B5%EA%B3%B5%EA%B0%90%EC%82%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
