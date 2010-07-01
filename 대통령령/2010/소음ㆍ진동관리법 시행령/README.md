@@ -1,0 +1,7 @@
+# 소음ㆍ진동관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003986&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-07-01 | 대통령령 제22224호, 2010. 6. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b1142c3a1c9b65466a566cadd5b3293a15a704aa/kr/%EC%86%8C%EC%9D%8C%E3%86%8D%EC%A7%84%EB%8F%99%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
