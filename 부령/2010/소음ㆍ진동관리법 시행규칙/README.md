@@ -1,0 +1,7 @@
+# 소음ㆍ진동관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007520&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-07-01 | 환경부령 제374호, 2010. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f8e75802d1a1af7fa234d957ac607469f0f7ce90/kr/%EC%86%8C%EC%9D%8C%E3%86%8D%EC%A7%84%EB%8F%99%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
