@@ -1,0 +1,7 @@
+# 천문법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011220&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-07-02 | 대통령령 제22229호, 2010. 6. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ba15b8b2e8b8493c2b0cf399f6ab9b274ea5d7cf/kr/%EC%B2%9C%EB%AC%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
