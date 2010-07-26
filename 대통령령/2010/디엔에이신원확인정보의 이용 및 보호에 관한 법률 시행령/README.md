@@ -1,0 +1,7 @@
+# 디엔에이신원확인정보의 이용 및 보호에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011235&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-07-26 | 대통령령 제22285호, 2010. 7. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/47179342254ee121c395a49262e97a704e255f06/kr/%EB%94%94%EC%97%94%EC%97%90%EC%9D%B4%EC%8B%A0%EC%9B%90%ED%99%95%EC%9D%B8%EC%A0%95%EB%B3%B4%EC%9D%98%EC%9D%B4%EC%9A%A9%EB%B0%8F%EB%B3%B4%ED%98%B8%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
