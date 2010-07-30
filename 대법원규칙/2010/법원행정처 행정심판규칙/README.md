@@ -1,0 +1,7 @@
+# 법원행정처 행정심판규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005857&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-07-30 | 대법원규칙 제2297호, 2010. 7. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b640dcaa369e65e5b2217bfcd5d3185ba76edff9/kr/%EB%B2%95%EC%9B%90%ED%96%89%EC%A0%95%EC%B2%98%ED%96%89%EC%A0%95%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
