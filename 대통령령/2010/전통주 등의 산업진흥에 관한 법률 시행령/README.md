@@ -1,0 +1,7 @@
+# 전통주 등의 산업진흥에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011241&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-08-05 | 대통령령 제22326호, 2010. 8. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/586dd528866cbaa22ab5080bf93655e4e77ec75f/kr/%EC%A0%84%ED%86%B5%EC%A3%BC%EB%93%B1%EC%9D%98%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
