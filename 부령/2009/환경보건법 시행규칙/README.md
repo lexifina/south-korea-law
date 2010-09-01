@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2009-04-17 | 환경부령 제330호, 2009. 4. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a654461ea34bb3217538b68d86d30fefd5e680c0/kr/%ED%99%98%EA%B2%BD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2010-09-01 | 환경부령 제373호, 2010. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3d37118575405e098d249034c98b42b82ca49038/kr/%ED%99%98%EA%B2%BD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
