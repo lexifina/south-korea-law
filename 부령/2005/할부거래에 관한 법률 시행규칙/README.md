@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2005-10-01 | 총리령 제800호, 2005. 9. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a80bef867bbee8d771af04333006c631225816ee/kr/%ED%95%A0%EB%B6%80%EA%B1%B0%EB%9E%98%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99%28%EC%B4%9D%EB%A6%AC%EB%A0%B9%29.md) |
+| 2010-09-18 | 총리령 제939호, 2010. 9. 17. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/da1724730d3a05f692bd34d0b752bd0434b90df1/kr/%ED%95%A0%EB%B6%80%EA%B1%B0%EB%9E%98%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99%28%EC%B4%9D%EB%A6%AC%EB%A0%B9%29.md) |
