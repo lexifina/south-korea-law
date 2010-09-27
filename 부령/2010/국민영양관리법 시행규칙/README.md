@@ -1,0 +1,7 @@
+# 국민영양관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011281&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-09-27 | 보건복지부령 제22호, 2010. 9. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d05e750c16830e3a8c4430046ea404c00ca842d2/kr/%EA%B5%AD%EB%AF%BC%EC%98%81%EC%96%91%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
