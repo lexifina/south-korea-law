@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2006-01-01 | 대통령령 제19220호, 2005. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/342b4610c239f6bca2baa3ca7a0ea8824b103ec9/kr/%EC%9C%A1%EA%B5%B0%EC%9D%B8%EC%82%AC%EC%82%AC%EB%A0%B9%EB%B6%80%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 2010-10-13 | 대통령령 제22434호, 2010. 10. 13. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a0449565ac5becf5ac40f5c21fa56a0352640e17/kr/%EC%9C%A1%EA%B5%B0%EC%9D%B8%EC%82%AC%EC%82%AC%EB%A0%B9%EB%B6%80%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
