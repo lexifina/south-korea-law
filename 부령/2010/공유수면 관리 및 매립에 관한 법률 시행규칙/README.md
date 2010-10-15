@@ -1,0 +1,7 @@
+# 공유수면 관리 및 매립에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011295&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-10-15 | 국토해양부령 제300호, 2010. 10. 15. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/33019c8c04c7da5ac4e0580c40825ae8a4498f48/kr/%EA%B3%B5%EC%9C%A0%EC%88%98%EB%A9%B4%EA%B4%80%EB%A6%AC%EB%B0%8F%EB%A7%A4%EB%A6%BD%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
