@@ -1,0 +1,7 @@
+# 동ㆍ서ㆍ남해안 및 내륙권 발전 특별법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010795&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-10-16 | 국토해양부령 제298호, 2010. 10. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0e62c545f4a72f3be8252a01373c3207f67433e0/kr/%EB%8F%99%E3%86%8D%EC%84%9C%E3%86%8D%EB%82%A8%ED%95%B4%EC%95%88%EB%B0%8F%EB%82%B4%EB%A5%99%EA%B6%8C%EB%B0%9C%EC%A0%84%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
