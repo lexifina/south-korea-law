@@ -1,0 +1,7 @@
+# 경제총조사 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011298&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-10-27 | 기획재정부령 제210호, 2010. 10. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/12ab9a669a93a6eb5e432dd40f6dbdf03233e358/kr/%EA%B2%BD%EC%A0%9C%EC%B4%9D%EC%A1%B0%EC%82%AC%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
