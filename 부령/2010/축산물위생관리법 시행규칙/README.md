@@ -1,0 +1,7 @@
+# 축산물위생관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008483&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-11-26 | 농림수산식품부령 제158호, 2010. 11. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/467ecb66317d7161282f3d563f0e0c95c6851832/kr/%EC%B6%95%EC%82%B0%EB%AC%BC%EC%9C%84%EC%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
