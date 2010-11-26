@@ -1,0 +1,7 @@
+# 축산물위생관리법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001507&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-11-26 | 법률 제10310호, 2010. 5. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9deb91df9336ac632091b241e3cb7cec94a6f1eb/kr/%EC%B6%95%EC%82%B0%EB%AC%BC%EC%9C%84%EC%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
