@@ -1,0 +1,7 @@
+# 축산물위생관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005249&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-11-26 | 대통령령 제22497호, 2010. 11. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/760db3a93bd2cf1519e48f85cb18d660e93ac199/kr/%EC%B6%95%EC%82%B0%EB%AC%BC%EC%9C%84%EC%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
