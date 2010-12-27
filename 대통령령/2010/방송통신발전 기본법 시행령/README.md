@@ -1,0 +1,7 @@
+# 방송통신발전 기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011313&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2010-12-27 | 대통령령 제22550호, 2010. 12. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c2e7e3d40a66b6e4a424500a420de49b20762b51/kr/%EB%B0%A9%EC%86%A1%ED%86%B5%EC%8B%A0%EB%B0%9C%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
