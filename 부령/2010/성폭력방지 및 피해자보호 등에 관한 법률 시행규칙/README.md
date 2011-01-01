@@ -1,0 +1,7 @@
+# 성폭력방지 및 피해자보호 등에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011327&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-01-01 | 여성가족부령 제10호, 2010. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b8a8aba77ec69e9a6b5493fd5c69d30c7223757b/kr/%EC%84%B1%ED%8F%AD%EB%A0%A5%EB%B0%A9%EC%A7%80%EB%B0%8F%ED%94%BC%ED%95%B4%EC%9E%90%EB%B3%B4%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
