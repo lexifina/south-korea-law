@@ -1,0 +1,7 @@
+# 취업 후 학자금 상환 특별법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011328&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-01-01 | 교육과학기술부령 제89호, 2010. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/34eb8b0fa58bf3af90dfff0025ac9db00c50d9d6/kr/%EC%B7%A8%EC%97%85%ED%9B%84%ED%95%99%EC%9E%90%EA%B8%88%EC%83%81%ED%99%98%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
