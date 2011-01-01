@@ -1,0 +1,7 @@
+# 범죄피해자보호기금법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011307&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-01-01 | 대통령령 제22528호, 2010. 12. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8e9edabf412f7984b4c006190018730a009e3818/kr/%EB%B2%94%EC%A3%84%ED%94%BC%ED%95%B4%EC%9E%90%EB%B3%B4%ED%98%B8%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
