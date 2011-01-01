@@ -1,0 +1,7 @@
+# 석면피해구제법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011305&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-01-01 | 대통령령 제22500호, 2010. 11. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1983d4a55dd9aac7aab70224fe757ac349984c41/kr/%EC%84%9D%EB%A9%B4%ED%94%BC%ED%95%B4%EA%B5%AC%EC%A0%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
