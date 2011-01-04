@@ -1,0 +1,7 @@
+# 방송통신설비의 기술기준에 관한 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010668&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-01-04 | 대통령령 제22616호, 2011. 1. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/14550a3b1c45546c2e025ea60ffbbf736b3586b4/kr/%EB%B0%A9%EC%86%A1%ED%86%B5%EC%8B%A0%EC%84%A4%EB%B9%84%EC%9D%98%EA%B8%B0%EC%88%A0%EA%B8%B0%EC%A4%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
