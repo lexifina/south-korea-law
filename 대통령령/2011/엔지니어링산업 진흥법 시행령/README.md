@@ -1,0 +1,7 @@
+# 엔지니어링산업 진흥법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004174&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-01-17 | 대통령령 제22626호, 2011. 1. 17. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d332d6b8b206fd3c819877c72827252dd11e9b1/kr/%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
