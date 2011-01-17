@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2005-07-01 | 건설교통부령 제452호, 2005. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ede440b1709370c78d8c50efb4be775a7f946982/kr/%EC%9C%84%ED%97%98%EB%AC%BC%EC%B2%A0%EB%8F%84%EC%9A%B4%EC%86%A1%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
 | 2008-03-14 | 국토해양부령 제4호, 2008. 3. 14. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e636049bc370bf9430a4de8a34159900aae2d69a/kr/%EC%9C%84%ED%97%98%EB%AC%BC%EC%B2%A0%EB%8F%84%EC%9A%B4%EC%86%A1%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
+| 2011-01-17 | 국토해양부령 제325호, 2011. 1. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/14b852ed4e3a05ec7066aa498954d01d1f1f5ee9/kr/%EC%9C%84%ED%97%98%EB%AC%BC%EC%B2%A0%EB%8F%84%EC%9A%B4%EC%86%A1%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
