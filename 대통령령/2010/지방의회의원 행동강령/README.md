@@ -1,0 +1,7 @@
+# 지방의회의원 행동강령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011299&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-02-03 | 대통령령 제22471호, 2010. 11. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/25613e99604b71fc3e348b709ecc27a642314f7c/kr/%EC%A7%80%EB%B0%A9%EC%9D%98%ED%9A%8C%EC%9D%98%EC%9B%90%ED%96%89%EB%8F%99%EA%B0%95%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
