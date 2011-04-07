@@ -15,3 +15,4 @@
 | 2010-03-12 | 보건복지가족부령 제167호, 2010. 3. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/04cacf7b2ea318716afc0a1c5fecdea2c1df6a3c/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-03-19 | 보건복지부령 제1호, 2010. 3. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a8bfa949c71a08b908c34c254937e4182a4c32e2/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-09-01 | 보건복지부령 제18호, 2010. 9. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e5beff2f0ecff7038ffc8becec6edb3847c86403/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2011-04-07 | 보건복지부령 제50호, 2011. 4. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f46eaf59862086c388c6345144a044978b4e2ea7/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
