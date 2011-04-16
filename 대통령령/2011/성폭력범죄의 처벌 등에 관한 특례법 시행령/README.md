@@ -1,0 +1,7 @@
+# 성폭력범죄의 처벌 등에 관한 특례법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011377&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-04-16 | 대통령령 제22900호, 2011. 4. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/df3e997aae08af5834552f1257c88f3f35323ca2/kr/%EC%84%B1%ED%8F%AD%EB%A0%A5%EB%B2%94%EC%A3%84%EC%9D%98%EC%B2%98%EB%B2%8C%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%A1%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
