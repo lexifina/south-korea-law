@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2006-07-01 | 행정자치부령 제333호, 2006. 6. 15. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c41e3d4b37006ae3099d24e4ead4f4013d4f3a8e/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A0%9C%EC%95%88%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-03-04 | 행정안전부령 제1호, 2008. 3. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31553cfe37c04ae20da36a8a12457b9468dbb4f3/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A0%9C%EC%95%88%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2011-06-08 | 행정안전부령 제224호, 2011. 6. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ff46a0fb121fa18b80b6107fff0b17030a64a99d/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A0%9C%EC%95%88%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
