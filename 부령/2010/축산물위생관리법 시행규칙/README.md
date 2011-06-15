@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2010-11-26 | 농림수산식품부령 제158호, 2010. 11. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/467ecb66317d7161282f3d563f0e0c95c6851832/kr/%EC%B6%95%EC%82%B0%EB%AC%BC%EC%9C%84%EC%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2011-06-15 | 농림수산식품부령 제194호, 2011. 6. 15. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31ad58c74c58848a45987db1bff32b1d0c965104/kr/%EC%B6%95%EC%82%B0%EB%AC%BC%EC%9C%84%EC%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
