@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2011-01-17 | 대통령령 제22626호, 2011. 1. 17. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d332d6b8b206fd3c819877c72827252dd11e9b1/kr/%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2011-06-24 | 대통령령 제22977호, 2011. 6. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c135d5b180d621b14d085d0d182761061b4c48a7/kr/%EC%97%94%EC%A7%80%EB%8B%88%EC%96%B4%EB%A7%81%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
