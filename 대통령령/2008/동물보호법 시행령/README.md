@@ -11,3 +11,4 @@
 | 2009-10-08 | 대통령령 제21774호, 2009. 10. 8. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/39b4130ad102a9bab844a3026d29ec3b9d9819e1/kr/%EB%8F%99%EB%AC%BC%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2011-03-29 | 대통령령 제22730호, 2011. 3. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2d06824f80b008e97ac35c7df2da64fdce279ef0/kr/%EB%8F%99%EB%AC%BC%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2011-06-15 | 대통령령 제22962호, 2011. 6. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b532169b543cbe9baebf154b68d634fc78b60261/kr/%EB%8F%99%EB%AC%BC%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2011-06-24 | 대통령령 제22977호, 2011. 6. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/404fa0c4a4ac13a4e7a5ca536c2b8dbd59957d43/kr/%EB%8F%99%EB%AC%BC%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
