@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2010-12-16 | 대법원규칙 제2318호, 2010. 12. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f151cdedebe52bf3227aa2bf3064b4826def9ab5/kr/%EB%B2%95%EA%B4%80%EC%9D%B8%EC%82%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2011-06-30 | 대법원규칙 제2341호, 2011. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dc3c9403a123213051215189886010350143a688/kr/%EB%B2%95%EA%B4%80%EC%9D%B8%EC%82%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
