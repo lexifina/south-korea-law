@@ -1,0 +1,7 @@
+# 군 장려금 지급 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011415&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-07-01 | 국방부령 제741호, 2011. 7. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5cfc7fd4f52f22fb05cf3f255f5c429bb118d81a/kr/%EA%B5%B0%EC%9E%A5%EB%A0%A4%EA%B8%88%EC%A7%80%EA%B8%89%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
