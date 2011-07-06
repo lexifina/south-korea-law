@@ -1,0 +1,7 @@
+# 산업안전보건기준에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007363&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-07-06 | 고용노동부령 제30호, 2011. 7. 6. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e3ed2838b2fa9804670c8319170893c56a78d84d/kr/%EC%82%B0%EC%97%85%EC%95%88%EC%A0%84%EB%B3%B4%EA%B1%B4%EA%B8%B0%EC%A4%80%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B3%A0%EC%9A%A9%EB%85%B8%EB%8F%99%EB%B6%80%EB%A0%B9.md) |
