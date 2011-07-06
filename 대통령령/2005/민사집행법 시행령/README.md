@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2005-07-28 | 대통령령 제18964호, 2005. 7. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f9077cfab5aaa448925b0fa8c111595578bb2148/kr/%EB%AF%BC%EC%82%AC%EC%A7%91%ED%96%89%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2011-07-06 | 대통령령 제23004호, 2011. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c52930c444c1095196a012e382a4b33b6f67673f/kr/%EB%AF%BC%EC%82%AC%EC%A7%91%ED%96%89%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
