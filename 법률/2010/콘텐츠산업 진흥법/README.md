@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2010-12-11 | 법률 제10369호, 2010. 6. 10. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/346f689d2bb8462db442e419a685d88fec1c51ba/kr/%EC%BD%98%ED%85%90%EC%B8%A0%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2011-07-20 | 법률 제10629호, 2011. 5. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0b506cec840573b2802aea98b1c8886becbd91b1/kr/%EC%BD%98%ED%85%90%EC%B8%A0%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
