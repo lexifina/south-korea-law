@@ -1,0 +1,7 @@
+# 성폭력범죄자의 성충동 약물치료에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011424&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-07-24 | 대통령령 제23033호, 2011. 7. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6ab386b41ab3d3f574621acbe7b030a225db3daa/kr/%EC%84%B1%ED%8F%AD%EB%A0%A5%EB%B2%94%EC%A3%84%EC%9E%90%EC%9D%98%EC%84%B1%EC%B6%A9%EB%8F%99%EC%95%BD%EB%AC%BC%EC%B9%98%EB%A3%8C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
