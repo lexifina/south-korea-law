@@ -26,3 +26,4 @@
 | 2010-03-17 | 법률 제10135호, 2010. 3. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7213823b116067d4b58d9bea9dd308519e652c5e/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2010-07-01 | 법률 제9770호, 2009. 6. 9. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c75f41099f3d339bcdd93c3a9c4dd2730bf18158/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2010-10-13 | 법률 제10250호, 2010. 4. 12. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a98dca2b867e0d0a7b5a79b168b3efd29e00ecd/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2011-08-04 | 법률 제11023호, 2011. 8. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2390857bfe6b7cb68d7f49a75486672ae2ecb046/kr/%ED%95%B4%EC%99%B8%EA%B1%B4%EC%84%A4%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
