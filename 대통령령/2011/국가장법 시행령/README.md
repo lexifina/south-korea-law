@@ -1,0 +1,7 @@
+# 국가장법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002920&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-08-31 | 대통령령 제23091호, 2011. 8. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/57f713ef9438177c0a2f08f9a5109a25ebb4aeee/kr/%EA%B5%AD%EA%B0%80%EC%9E%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
