@@ -1,0 +1,7 @@
+# 119구조ㆍ구급에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011452&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-09-09 | 대통령령 제23120호, 2011. 9. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/78360b3276b9237270f60454353c18f55e16bd78/kr/119%EA%B5%AC%EC%A1%B0%E3%86%8D%EA%B5%AC%EA%B8%89%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
