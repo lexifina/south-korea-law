@@ -1,0 +1,7 @@
+# 외식산업 진흥법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011454&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-09-10 | 대통령령 제23133호, 2011. 9. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9b44f6a7c172c8e53be6c15650eda9951a4a3400/kr/%EC%99%B8%EC%8B%9D%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
