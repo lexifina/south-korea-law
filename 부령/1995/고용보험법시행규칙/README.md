@@ -44,3 +44,4 @@
 | 2010-08-24 | 고용노동부령 제4호, 2010. 8. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7b3743f796495e490ee5ebc962f67934405c37be/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-09-01 | 고용노동부령 제5호, 2010. 8. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d13e3ced34e4b5304d3849afbf6dd11af17191e/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2011-01-03 | 고용노동부령 제17호, 2011. 1. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d77b513577b26cb4ddaf6a606812d49ff80065e9/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2011-09-16 | 고용노동부령 제32호, 2011. 9. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9f018b3d728ec6cbfab5b59c6475883883acb60a/kr/%EA%B3%A0%EC%9A%A9%EB%B3%B4%ED%97%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
