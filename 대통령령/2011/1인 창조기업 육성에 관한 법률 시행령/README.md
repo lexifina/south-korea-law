@@ -1,0 +1,7 @@
+# 1인 창조기업 육성에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011474&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-10-05 | 대통령령 제23191호, 2011. 9. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4298d756bfd3ce96fa0e0d256239ca7a98ac27cc/kr/1%EC%9D%B8%EC%B0%BD%EC%A1%B0%EA%B8%B0%EC%97%85%EC%9C%A1%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
