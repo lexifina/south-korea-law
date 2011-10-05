@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2008-09-22 | 보건복지가족부령 제62호, 2008. 9. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/447c0f153d27656c1fa7cd488970cb00002727a9/kr/%EB%8B%A4%EB%AC%B8%ED%99%94%EA%B0%80%EC%A1%B1%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-03-19 | 여성가족부령 제1호, 2010. 3. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f2768f6978fb8d49944544bd0f1e0e09261eea3a/kr/%EB%8B%A4%EB%AC%B8%ED%99%94%EA%B0%80%EC%A1%B1%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2011-10-05 | 여성가족부령 제18호, 2011. 10. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/020ab211a89600552f087edf1073a7561ecdcb84/kr/%EB%8B%A4%EB%AC%B8%ED%99%94%EA%B0%80%EC%A1%B1%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
