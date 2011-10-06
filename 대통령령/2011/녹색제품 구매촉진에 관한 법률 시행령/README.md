@@ -1,0 +1,7 @@
+# 녹색제품 구매촉진에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009978&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-10-06 | 대통령령 제23195호, 2011. 9. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3941fccfeb25dd0b44ef91deca78c6f4d67540b2/kr/%EB%85%B9%EC%83%89%EC%A0%9C%ED%92%88%EA%B5%AC%EB%A7%A4%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
