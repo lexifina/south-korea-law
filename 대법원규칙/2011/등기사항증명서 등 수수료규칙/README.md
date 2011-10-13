@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2011-10-13 | 대법원규칙 제2354호, 2011. 9. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0e6a185e20a465ad4d130470c3b1ec76c28d4a9d/kr/%EB%93%B1%EA%B8%B0%EC%82%AC%ED%95%AD%EC%A6%9D%EB%AA%85%EC%84%9C%EB%93%B1%EC%88%98%EC%88%98%EB%A3%8C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2011-10-13 | 대법원규칙 제2356호, 2011. 9. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6c12d5bf4f3723b757990a8ad00d3784a633d984/kr/%EB%93%B1%EA%B8%B0%EC%82%AC%ED%95%AD%EC%A6%9D%EB%AA%85%EC%84%9C%EB%93%B1%EC%88%98%EC%88%98%EB%A3%8C%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
