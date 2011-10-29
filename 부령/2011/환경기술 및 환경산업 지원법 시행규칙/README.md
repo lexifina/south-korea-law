@@ -1,0 +1,7 @@
+# 환경기술 및 환경산업 지원법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008748&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-10-29 | 환경부령 제428호, 2011. 10. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/550323eebc6cf918eb5855bad6efcc6f81f1cd7f/kr/%ED%99%98%EA%B2%BD%EA%B8%B0%EC%88%A0%EB%B0%8F%ED%99%98%EA%B2%BD%EC%82%B0%EC%97%85%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
