@@ -1,0 +1,7 @@
+# 환경범죄 등의 단속 및 가중처벌에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001143&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-10-29 | 법률 제10616호, 2011. 4. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/60b06c0e222b1201d371ed8e3df4e84b27ed8b1a/kr/%ED%99%98%EA%B2%BD%EB%B2%94%EC%A3%84%EB%93%B1%EC%9D%98%EB%8B%A8%EC%86%8D%EB%B0%8F%EA%B0%80%EC%A4%91%EC%B2%98%EB%B2%8C%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
