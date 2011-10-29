@@ -1,0 +1,7 @@
+# 환경기술 및 환경산업 지원법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=001774&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-10-29 | 법률 제10615호, 2011. 4. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/89c8b3241177f185bf94ab8a5434fb376d4afdd9/kr/%ED%99%98%EA%B2%BD%EA%B8%B0%EC%88%A0%EB%B0%8F%ED%99%98%EA%B2%BD%EC%82%B0%EC%97%85%EC%A7%80%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
