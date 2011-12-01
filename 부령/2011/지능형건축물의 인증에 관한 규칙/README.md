@@ -1,0 +1,7 @@
+# 지능형건축물의 인증에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011499&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-12-01 | 국토해양부령 제406호, 2011. 11. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3575318c10ed379745e3b1b63c9a48b7b01c295c/kr/%EC%A7%80%EB%8A%A5%ED%98%95%EA%B1%B4%EC%B6%95%EB%AC%BC%EC%9D%98%EC%9D%B8%EC%A6%9D%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%86%A0%EA%B5%90%ED%86%B5%EB%B6%80%EB%A0%B9.md) |
