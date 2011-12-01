@@ -1,0 +1,7 @@
+# 합동군사대학교령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011501&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2011-12-01 | 대통령령 제23333호, 2011. 11. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/40efbed6cff2ecb67c4cd21345058beb9d6b2bfc/kr/%ED%95%A9%EB%8F%99%EA%B5%B0%EC%82%AC%EB%8C%80%ED%95%99%EA%B5%90%EB%A0%B9/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
