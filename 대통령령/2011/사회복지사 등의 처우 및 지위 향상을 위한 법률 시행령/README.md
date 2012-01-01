@@ -1,0 +1,7 @@
+# 사회복지사 등의 처우 및 지위 향상을 위한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011514&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-01-01 | 대통령령 제23460호, 2011. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/365d0a3dc76fdc50d9b36dc45031738593e7365b/kr/%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%82%AC%EB%93%B1%EC%9D%98%EC%B2%98%EC%9A%B0%EB%B0%8F%EC%A7%80%EC%9C%84%ED%96%A5%EC%83%81%EC%9D%84%EC%9C%84%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
