@@ -1,0 +1,7 @@
+# 특허권 등의 등록령 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011502&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-01-01 | 지식경제부령 제221호, 2011. 12. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e1df766227c503f00b4861aeab48670a788a4bf6/kr/%ED%8A%B9%ED%97%88%EA%B6%8C%EB%93%B1%EC%9D%98%EB%93%B1%EB%A1%9D%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
