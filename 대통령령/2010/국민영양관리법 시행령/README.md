@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2010-09-27 | 대통령령 제22407호, 2010. 9. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9ac34ad50662d7cb47ba1798061446719feb6881/kr/%EA%B5%AD%EB%AF%BC%EC%98%81%EC%96%91%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2012-01-06 | 대통령령 제23488호, 2012. 1. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/223a8c268c4c7c81cc0b9655c305bac7ce3c012d/kr/%EA%B5%AD%EB%AF%BC%EC%98%81%EC%96%91%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
