@@ -1,0 +1,7 @@
+# 김치산업 진흥법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011518&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-01-22 | 대통령령 제23511호, 2012. 1. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/79e21d11394f4ad22f2a73f419eed9d3c1b7e89d/kr/%EA%B9%80%EC%B9%98%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
