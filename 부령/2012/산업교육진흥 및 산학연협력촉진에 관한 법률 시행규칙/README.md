@@ -1,0 +1,7 @@
+# 산업교육진흥 및 산학연협력촉진에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007354&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-01-26 | 교육과학기술부령 제136호, 2012. 1. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/907073c062fa0da9cf9417d524437ef4b7b4c0ea/kr/%EC%82%B0%EC%97%85%EA%B5%90%EC%9C%A1%EC%A7%84%ED%9D%A5%EB%B0%8F%EC%82%B0%ED%95%99%EC%97%B0%ED%98%91%EB%A0%A5%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
