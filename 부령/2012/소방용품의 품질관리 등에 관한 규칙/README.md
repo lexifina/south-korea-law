@@ -1,0 +1,7 @@
+# 소방용품의 품질관리 등에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007517&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-02-05 | 행정안전부령 제281호, 2012. 2. 3. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eb43d4f8a64723aa83e1a21e386903461b62994b/kr/%EC%86%8C%EB%B0%A9%EC%9A%A9%ED%92%88%EC%9D%98%ED%92%88%EC%A7%88%EA%B4%80%EB%A6%AC%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
