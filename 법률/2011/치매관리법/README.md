@@ -1,0 +1,7 @@
+# 치매관리법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011442&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-02-05 | 법률 제11013호, 2011. 8. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a79153de2fe15088326b41cd27e7e11500614024/kr/%EC%B9%98%EB%A7%A4%EA%B4%80%EB%A6%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
