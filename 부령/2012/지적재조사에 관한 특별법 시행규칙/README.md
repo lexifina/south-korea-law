@@ -1,0 +1,7 @@
+# 지적재조사에 관한 특별법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011571&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-03-17 | 국토해양부령 제448호, 2012. 3. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8d22d579848a8337dd58f2e9ed12a7a4ff4cd96b/kr/%EC%A7%80%EC%A0%81%EC%9E%AC%EC%A1%B0%EC%82%AC%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
