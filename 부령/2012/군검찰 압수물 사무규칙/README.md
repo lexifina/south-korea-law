@@ -1,0 +1,7 @@
+# 군검찰 압수물 사무규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011584&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-03-30 | 국방부령 제761호, 2012. 3. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0d6d5aa7f0bcca63009b0f4b248fb20dee631a2c/kr/%EA%B5%B0%EA%B2%80%EC%B0%B0%EC%95%95%EC%88%98%EB%AC%BC%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
