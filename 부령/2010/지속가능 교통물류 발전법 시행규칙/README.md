@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2010-01-21 | 국토해양부령 제217호, 2010. 1. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b30478135925ed49394f471382afce077c666a3b/kr/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EA%B5%90%ED%86%B5%EB%AC%BC%EB%A5%98%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2012-04-15 | 국토해양부령 제456호, 2012. 4. 13. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3279a2d029f2093d82a69147f2d718f0ddc43f2d/kr/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EA%B5%90%ED%86%B5%EB%AC%BC%EB%A5%98%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
