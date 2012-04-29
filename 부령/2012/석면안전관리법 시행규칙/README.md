@@ -1,0 +1,7 @@
+# 석면안전관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011602&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-04-29 | 환경부령 제452호, 2012. 4. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/66415287ef6c148a3603e36d9ad5a71827857d0e/kr/%EC%84%9D%EB%A9%B4%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
