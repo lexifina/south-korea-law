@@ -1,0 +1,7 @@
+# 방첩업무 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011611&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-05-14 | 대통령령 제23780호, 2012. 5. 14. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c419f239a2faae99a4457ae3bc9080af8a10132a/kr/%EB%B0%A9%EC%B2%A9%EC%97%85%EB%AC%B4%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
