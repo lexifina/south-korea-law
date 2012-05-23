@@ -1,0 +1,7 @@
+# 도시농업의 육성 및 지원에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011616&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-05-23 | 대통령령 제23794호, 2012. 5. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a12c94c7d61293c8dac5550e5c7008c818d3939/kr/%EB%8F%84%EC%8B%9C%EB%86%8D%EC%97%85%EC%9D%98%EC%9C%A1%EC%84%B1%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
