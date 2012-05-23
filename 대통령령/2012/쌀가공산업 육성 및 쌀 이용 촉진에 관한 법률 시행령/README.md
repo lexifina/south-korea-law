@@ -1,0 +1,7 @@
+# 쌀가공산업 육성 및 쌀 이용 촉진에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011614&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-05-23 | 대통령령 제23798호, 2012. 5. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7eb1c5e8d9a6afe591979f82fabbaf56b56718b8/kr/%EC%8C%80%EA%B0%80%EA%B3%B5%EC%82%B0%EC%97%85%EC%9C%A1%EC%84%B1%EB%B0%8F%EC%8C%80%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
