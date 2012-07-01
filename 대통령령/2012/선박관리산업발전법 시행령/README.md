@@ -1,0 +1,7 @@
+# 선박관리산업발전법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011646&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-07-01 | 대통령령 제23923호, 2012. 6. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/37aaa4554d38476d4733eb4228271cb1bd345c4c/kr/%EC%84%A0%EB%B0%95%EA%B4%80%EB%A6%AC%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
