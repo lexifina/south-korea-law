@@ -1,0 +1,7 @@
+# 한국해양과학기술원법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011516&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-07-01 | 법률 제11145호, 2011. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3c0df76bec5bb52cfa1287ed06dfe49a00ff7e9a/kr/%ED%95%9C%EA%B5%AD%ED%95%B4%EC%96%91%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9B%90%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
