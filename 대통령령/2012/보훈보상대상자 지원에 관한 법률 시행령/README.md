@@ -1,0 +1,7 @@
+# 보훈보상대상자 지원에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011642&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-07-01 | 대통령령 제23886호, 2012. 6. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/19b74430d506e5b3d96901fa95883a18599e0655/kr/%EB%B3%B4%ED%9B%88%EB%B3%B4%EC%83%81%EB%8C%80%EC%83%81%EC%9E%90%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
