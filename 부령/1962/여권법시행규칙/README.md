@@ -52,3 +52,4 @@
 | 2010-01-01 | 외교통상부령 제100호, 2009. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/807dc5ae31f81f34fabefc0796b48d6323621eca/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-10-08 | 외교통상부령 제109호, 2010. 10. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/58831ab19b0c15f716469d97cc4fb5e0f883543d/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-12-27 | 외교통상부령 제112호, 2010. 12. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2cd0c3a9029d39d371c9f9ca85504d724891fcd5/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2012-07-03 | 외교통상부령 제135호, 2012. 7. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6debee725a56664f5e5cde466b36dc5351c26310/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
