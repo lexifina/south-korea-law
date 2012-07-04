@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2009-01-01 | 지식경제부령 제41호, 2008. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/92e093ae13d892f6ecacc751e4e017c9bd31c434/kr/%EB%B0%A9%EC%82%AC%EC%84%B1%ED%8F%90%EA%B8%B0%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2012-07-04 | 지식경제부령 제257호, 2012. 7. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c81833d59f21f42155613e14707d324c00ddc848/kr/%EB%B0%A9%EC%82%AC%EC%84%B1%ED%8F%90%EA%B8%B0%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
