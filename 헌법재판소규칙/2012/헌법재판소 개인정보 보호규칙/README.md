@@ -1,0 +1,7 @@
+# 헌법재판소 개인정보 보호규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011654&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-07-13 | 헌법재판소규칙 제298호, 2012. 7. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ca52f11ac7fe2c10284fee0fe505065a67f0fa6e/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
