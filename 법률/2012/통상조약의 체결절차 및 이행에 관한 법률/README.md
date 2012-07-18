@@ -1,0 +1,7 @@
+# 통상조약의 체결절차 및 이행에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011525&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-07-18 | 법률 제11149호, 2012. 1. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2bd4edf43444b134255a2ecf3054928fd407e12e/kr/%ED%86%B5%EC%83%81%EC%A1%B0%EC%95%BD%EC%9D%98%EC%B2%B4%EA%B2%B0%EC%A0%88%EC%B0%A8%EB%B0%8F%EC%9D%B4%ED%96%89%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
