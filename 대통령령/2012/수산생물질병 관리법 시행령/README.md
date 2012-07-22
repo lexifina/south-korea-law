@@ -1,0 +1,7 @@
+# 수산생물질병 관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010886&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-07-22 | 대통령령 제23965호, 2012. 7. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/86860d83f25e7b3de068475b1e58e2a4a2f3135b/kr/%EC%88%98%EC%82%B0%EC%83%9D%EB%AC%BC%EC%A7%88%EB%B3%91%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
