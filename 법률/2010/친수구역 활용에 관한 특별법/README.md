@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2011-04-30 | 법률 제10421호, 2010. 12. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/da0770e325b6bfdd48e72457080d6d4d55f0f264/kr/%EC%B9%9C%EC%88%98%EA%B5%AC%EC%97%AD%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2012-07-22 | 법률 제10892호, 2011. 7. 21. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e3185e75009f06df0db774251c286019f5ce3f44/kr/%EC%B9%9C%EC%88%98%EA%B5%AC%EC%97%AD%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
