@@ -1,0 +1,7 @@
+# 생활주변방사선 안전관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011662&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-07-26 | 대통령령 제23991호, 2012. 7. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c7c831d7808a0e45553def97a9e107c699694ecc/kr/%EC%83%9D%ED%99%9C%EC%A3%BC%EB%B3%80%EB%B0%A9%EC%82%AC%EC%84%A0%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
