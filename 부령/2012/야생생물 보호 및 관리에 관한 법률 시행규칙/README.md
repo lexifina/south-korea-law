@@ -1,0 +1,7 @@
+# 야생생물 보호 및 관리에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009890&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-07-29 | 환경부령 제469호, 2012. 7. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fe6b74d2759d541f35bd584cc7e9cc95ede526f/kr/%EC%95%BC%EC%83%9D%EC%83%9D%EB%AC%BC%EB%B3%B4%ED%98%B8%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
