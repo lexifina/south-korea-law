@@ -1,0 +1,7 @@
+# 장애아동 복지지원법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011668&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-08-05 | 대통령령 제24016호, 2012. 8. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/08ba228f1284366b477cbb3478d6064cc6065e1e/kr/%EC%9E%A5%EC%95%A0%EC%95%84%EB%8F%99%EB%B3%B5%EC%A7%80%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
