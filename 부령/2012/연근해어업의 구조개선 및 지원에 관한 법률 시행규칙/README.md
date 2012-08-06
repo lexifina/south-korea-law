@@ -1,0 +1,7 @@
+# 연근해어업의 구조개선 및 지원에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011670&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-08-06 | 농림수산식품부령 제301호, 2012. 8. 6. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a5a9f5ee16543d2c25c1df40ec73d4331d714ef8/kr/%EC%97%B0%EA%B7%BC%ED%95%B4%EC%96%B4%EC%97%85%EC%9D%98%EA%B5%AC%EC%A1%B0%EA%B0%9C%EC%84%A0%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
