@@ -1,0 +1,7 @@
+# 소방공무원 보건안전 및 복지 기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011682&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-08-23 | 대통령령 제24051호, 2012. 8. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3444931cbaf04d1587f5a120af5c224c22240847/kr/%EC%86%8C%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B3%B4%EA%B1%B4%EC%95%88%EC%A0%84%EB%B0%8F%EB%B3%B5%EC%A7%80%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
