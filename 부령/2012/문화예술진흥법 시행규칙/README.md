@@ -1,0 +1,7 @@
+# 문화예술진흥법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011689&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-08-30 | 문화체육관광부령 제130호, 2012. 8. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9eae890b8eb4f99786fa76586c2784319a457c89/kr/%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
