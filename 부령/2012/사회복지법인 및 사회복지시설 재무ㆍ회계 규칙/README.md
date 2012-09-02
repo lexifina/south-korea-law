@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2012-08-07 | 보건복지부령 제152호, 2012. 8. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/546d94b12d8a38beb4eeab7738990217b6188aab/kr/%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EB%B2%95%EC%9D%B8%EB%B0%8F%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%EC%9E%AC%EB%AC%B4%E3%86%8D%ED%9A%8C%EA%B3%84%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
+| 2012-09-02 | 보건복지부령 제269호, 2012. 8. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a18e257c1e0197cb36b990a4aa05746d5acfdddd/kr/%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EB%B2%95%EC%9D%B8%EB%B0%8F%EC%82%AC%ED%9A%8C%EB%B3%B5%EC%A7%80%EC%8B%9C%EC%84%A4%EC%9E%AC%EB%AC%B4%E3%86%8D%ED%9A%8C%EA%B3%84%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
