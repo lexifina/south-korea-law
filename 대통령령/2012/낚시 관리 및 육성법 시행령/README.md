@@ -1,0 +1,7 @@
+# 낚시 관리 및 육성법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011692&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-09-10 | 대통령령 제24097호, 2012. 9. 7. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f947b6390b8422462f0a4a67455e9f6efe4a00a8/kr/%EB%82%9A%EC%8B%9C%EA%B4%80%EB%A6%AC%EB%B0%8F%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
