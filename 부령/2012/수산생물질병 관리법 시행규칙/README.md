@@ -1,0 +1,7 @@
+# 수산생물질병 관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010885&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-09-27 | 농림수산식품부령 제308호, 2012. 9. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7f7b8d509d009af7f627cd1ee6c664c7bed7e322/kr/%EC%88%98%EC%82%B0%EC%83%9D%EB%AC%BC%EC%A7%88%EB%B3%91%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
