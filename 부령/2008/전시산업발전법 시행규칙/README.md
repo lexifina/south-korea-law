@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2008-09-22 | 지식경제부령 제29호, 2008. 9. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d56aecb9b5b88f5724f1fe436dfa16a247b68db8/kr/%EC%A0%84%EC%8B%9C%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2011-12-16 | 지식경제부령 제225호, 2011. 12. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3f68fdb4f40daf90525cd336ed0cd084f6743503/kr/%EC%A0%84%EC%8B%9C%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2012-10-05 | 지식경제부령 제271호, 2012. 10. 5. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/43dcc6565fcb8c688fb84e7c860c0c759efd31bd/kr/%EC%A0%84%EC%8B%9C%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
