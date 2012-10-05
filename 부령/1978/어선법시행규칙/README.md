@@ -32,3 +32,4 @@
 | 2011-03-30 | 농림수산식품부령 제181호, 2011. 3. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0c9b5d93bedd8033e7839733577fe7c1172e6635/kr/%EC%96%B4%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2012-03-16 | 농림수산식품부령 제264호, 2012. 3. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/99642e0966e01cbabb7e7c76147b30f78be25213/kr/%EC%96%B4%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2012-06-07 | 농림수산식품부령 제280호, 2012. 6. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4676a2252b87034b6b75b448817907869b6f1401/kr/%EC%96%B4%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2012-10-05 | 농림수산식품부령 제309호, 2012. 10. 5. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5892e8ec60a289b843ee2c12eb935298b1574a02/kr/%EC%96%B4%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
