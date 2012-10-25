@@ -1,0 +1,7 @@
+# 국민권익위원회와 그 소속기관 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010684&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-10-25 | 대통령령 제24147호, 2012. 10. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cf5a9718dab5ad1ff16e5e73412e34059fc8e79a/kr/%EA%B5%AD%EB%AF%BC%EA%B6%8C%EC%9D%B5%EC%9C%84%EC%9B%90%ED%9A%8C%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
