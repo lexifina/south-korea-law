@@ -1,0 +1,7 @@
+# 선박관리산업발전법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011701&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-10-26 | 국토해양부령 제523호, 2012. 10. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/82e70895e97856283de114a69724acb6dc3743fd/kr/%EC%84%A0%EB%B0%95%EA%B4%80%EB%A6%AC%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
