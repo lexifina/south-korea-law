@@ -1,0 +1,7 @@
+# 경제자유구역 내 외국의료기관의 개설허가절차 등에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011702&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-10-29 | 보건복지부령 제164호, 2012. 10. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dcd3e96c83f67a5820d1325462bd2747c8ecad3e/kr/%EA%B2%BD%EC%A0%9C%EC%9E%90%EC%9C%A0%EA%B5%AC%EC%97%AD%EB%82%B4%EC%99%B8%EA%B5%AD%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B4%80%EC%9D%98%EA%B0%9C%EC%84%A4%ED%97%88%EA%B0%80%EC%A0%88%EC%B0%A8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
