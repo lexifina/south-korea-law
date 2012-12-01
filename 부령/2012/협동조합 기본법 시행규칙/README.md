@@ -1,0 +1,7 @@
+# 협동조합 기본법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011718&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2012-12-01 | 기획재정부령 제303호, 2012. 11. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/461ed657f844b120af681f591b87a2c7159a7374/kr/%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
