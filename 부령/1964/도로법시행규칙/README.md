@@ -34,3 +34,4 @@
 | 2009-05-22 | 국토해양부령 제131호, 2009. 5. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6de9567f86a172c3aa45cebeaf27b0c930a6a59e/kr/%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2009-12-31 | 국토해양부령 제196호, 2009. 12. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/59c166751d2802abfb772766eb4cb88a05e20461/kr/%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-09-23 | 국토해양부령 제281호, 2010. 9. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b0d6592d90e483f909d878f6336d32b882c81044/kr/%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2012-12-02 | 국토해양부령 제543호, 2012. 11. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/75f110177560c06baeb82d34dbd108ec8c47fbb4/kr/%EB%8F%84%EB%A1%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
