@@ -105,3 +105,4 @@
 | 2012-02-28 | 기획재정부령 제273호, 2012. 2. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/347e4f3e81e64bc80346d8df6bbcbb5d7773f231/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2012-07-02 | 기획재정부령 제291호, 2012. 7. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2bedcd227f3c06e28a6b407f9bdcc6b53b569fe8/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2012-10-05 | 기획재정부령 제299호, 2012. 10. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5424aaab6e02b5abe671152b06828765afa9de2e/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2013-01-01 | 기획재정부령 제308호, 2012. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/48b5e63c6d3055a8b4705fee226ace98e0e01761/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
