@@ -8,3 +8,4 @@
 | 1999-08-19 | 행정자치부령 제63호, 1999. 8. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c7ca145e3e04257e90debe3a7b9ea7f686b2677d/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2005-02-11 | 행정자치부령 제267호, 2005. 2. 11. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/72ff4e31415f0800aec945bff1691a7efed56f87/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2008-03-04 | 행정안전부령 제1호, 2008. 3. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e2135c31d79a4f8ba9632b57c55e46d64651e01/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2013-01-01 | 행정안전부령 제259호, 2011. 12. 6. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1800e08cbbe46d52c03ff714bb4af9e5fb618448/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
