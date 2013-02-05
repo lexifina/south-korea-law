@@ -1,0 +1,7 @@
+# 학교체육 진흥법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011763&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-02-05 | 대통령령 제24347호, 2013. 2. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e7c85b9c3dfecc28f151cb52dbc3e8e63e006bbc/kr/%ED%95%99%EA%B5%90%EC%B2%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
