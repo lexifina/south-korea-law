@@ -1,0 +1,7 @@
+# 재판연구원규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011488&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-02-18 | 대법원규칙 제2455호, 2013. 2. 18. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b141fa27dd623567223a8a3770474e3f9b33fca0/kr/%EC%9E%AC%ED%8C%90%EC%97%B0%EA%B5%AC%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
