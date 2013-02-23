@@ -1,0 +1,7 @@
+# 농수산자조금의 조성 및 운용에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011767&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-02-23 | 대통령령 제24387호, 2013. 2. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bc5a7861cb5f2b8d8ccafe1d8eb1a38de84ec4d5/kr/%EB%86%8D%EC%88%98%EC%82%B0%EC%9E%90%EC%A1%B0%EA%B8%88%EC%9D%98%EC%A1%B0%EC%84%B1%EB%B0%8F%EC%9A%B4%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
