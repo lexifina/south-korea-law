@@ -1,0 +1,7 @@
+# 녹색건축물 조성 지원법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011770&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-02-23 | 국토해양부령 제570호, 2013. 2. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d6e4c420eb71b5e5ba208a7fb946d0c0c1340cdf/kr/%EB%85%B9%EC%83%89%EA%B1%B4%EC%B6%95%EB%AC%BC%EC%A1%B0%EC%84%B1%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
