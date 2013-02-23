@@ -1,0 +1,7 @@
+# 탄소흡수원 유지 및 증진에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011554&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-02-23 | 법률 제11360호, 2012. 2. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8597f861a7c38d99d9991012f5cb5e4291777b7d/kr/%ED%83%84%EC%86%8C%ED%9D%A1%EC%88%98%EC%9B%90%EC%9C%A0%EC%A7%80%EB%B0%8F%EC%A6%9D%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
