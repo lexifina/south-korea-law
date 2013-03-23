@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2012-11-02 | 외교통상부령 제134호, 2012. 11. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/047af4227614ff06e6a1638d3aec5503c3f20ee7/kr/%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%84%9C%ED%9B%88%EC%B6%94%EC%B2%9C%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EC%99%B8%EA%B5%90%EB%B6%80%EB%A0%B9.md) |
+| 2013-03-23 | 외교부령 제1호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/24b3bb69f35dd38ad0f3d066e623ad8e9a8011ee/kr/%EC%99%B8%EA%B5%AD%EC%9D%B8%EC%84%9C%ED%9B%88%EC%B6%94%EC%B2%9C%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EC%99%B8%EA%B5%90%EB%B6%80%EB%A0%B9.md) |
