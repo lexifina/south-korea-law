@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2013-01-27 | 법률 제11222호, 2012. 1. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/02bcbdac27c2813ed84ead4b065c5ba61fb64084/kr/%ED%95%99%EA%B5%90%EC%B2%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2013-03-23 | 법률 제11690호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f342f2135b4158e1f44ab1f4b5acef9505c193ed/kr/%ED%95%99%EA%B5%90%EC%B2%B4%EC%9C%A1%EC%A7%84%ED%9D%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
