@@ -1,0 +1,7 @@
+# 국무총리비서실 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011786&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-03-23 | 대통령령 제24430호, 2013. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b2f8ff079e0bc9e3b3f4e9d9ffc3af56c987dd39/kr/%EA%B5%AD%EB%AC%B4%EC%B4%9D%EB%A6%AC%EB%B9%84%EC%84%9C%EC%8B%A4%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
