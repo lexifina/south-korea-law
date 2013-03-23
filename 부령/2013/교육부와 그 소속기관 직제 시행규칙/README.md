@@ -1,0 +1,7 @@
+# 교육부와 그 소속기관 직제 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011811&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-03-23 | 교육부령 제1호, 2013. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/14ff59f7df8faf6cf0f0c5b34022e912b87b1d17/kr/%EA%B5%90%EC%9C%A1%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99%28%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9%29.md) |
