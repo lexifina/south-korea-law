@@ -1,0 +1,7 @@
+# 인체조직 안전에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011799&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-03-23 | 총리령 제1018호, 2013. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bddaa116a48f8e9697a176d787a2ae8c06cab379/kr/%EC%9D%B8%EC%B2%B4%EC%A1%B0%EC%A7%81%EC%95%88%EC%A0%84%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
