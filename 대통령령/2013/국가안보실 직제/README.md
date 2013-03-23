@@ -1,0 +1,7 @@
+# 국가안보실 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011792&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-03-23 | 대통령령 제24427호, 2013. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5511670dcd19e455199d2be4ac2c33905952cd94/kr/%EA%B5%AD%EA%B0%80%EC%95%88%EB%B3%B4%EC%8B%A4%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
