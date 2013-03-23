@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2013-02-23 | 대통령령 제24391호, 2013. 2. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/50290901ca89de8717d5e6d4514db2548da56429/kr/%EB%85%B9%EC%83%89%EA%B1%B4%EC%B6%95%EB%AC%BC%EC%A1%B0%EC%84%B1%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2013-03-23 | 대통령령 제24443호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31616d52cc97f8a39ce11732e540a5b6ecb628c3/kr/%EB%85%B9%EC%83%89%EA%B1%B4%EC%B6%95%EB%AC%BC%EC%A1%B0%EC%84%B1%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
