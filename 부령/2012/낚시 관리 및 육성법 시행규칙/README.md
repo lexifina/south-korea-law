@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2012-10-05 | 농림수산식품부령 제309호, 2012. 10. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d2eb6cefd366bfc04447b202b33155438db76bbe/kr/%EB%82%9A%EC%8B%9C%EA%B4%80%EB%A6%AC%EB%B0%8F%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2013-03-24 | 해양수산부령 제1호, 2013. 3. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eb977fd733bea3ffd61871c0021975bd0d30758c/kr/%EB%82%9A%EC%8B%9C%EA%B4%80%EB%A6%AC%EB%B0%8F%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
