@@ -1,0 +1,7 @@
+# 검사의 국선변호사 선정 등에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011572&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-06-19 | 법무부령 제790호, 2013. 6. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8c2d3c63b992c5d76af1aa43bb8a11661ec17e90/kr/%EA%B2%80%EC%82%AC%EC%9D%98%EA%B5%AD%EC%84%A0%EB%B3%80%ED%98%B8%EC%82%AC%EC%84%A0%EC%A0%95%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EB%B2%95%EB%AC%B4%EB%B6%80%EB%A0%B9.md) |
