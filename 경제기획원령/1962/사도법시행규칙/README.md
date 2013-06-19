@@ -7,3 +7,4 @@
 | 1962-04-12 | 경제기획원령 제9호, 1962. 4. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/66ae1ac9a9c143d9bc6d4c1c5fcfdd51f2c9cb8e/kr/%EC%82%AC%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 1969-05-29 | 건설부령 제65호, 1969. 5. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fa4da54c83eebae3f66e599bb9fef90ab42f173/kr/%EC%82%AC%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2005-05-31 | 건설교통부령 제439호, 2005. 5. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ea6c20e35c5cbc70250358bc54fa9759ae05a833/kr/%EC%82%AC%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2013-06-19 | 국토교통부령 제13호, 2013. 6. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ab5cff690cf4f25316e2656e389f419b28d612ee/kr/%EC%82%AC%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
