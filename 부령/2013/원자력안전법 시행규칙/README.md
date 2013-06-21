@@ -1,0 +1,7 @@
+# 원자력안전법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011880&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-06-21 | 총리령 제1025호, 2013. 6. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f5d3938e0b3801c35b8bf55741c2ce327a6cd2bf/kr/%EC%9B%90%EC%9E%90%EB%A0%A5%EC%95%88%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
