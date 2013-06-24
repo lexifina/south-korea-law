@@ -1,0 +1,7 @@
+# 우정사업본부 직제 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011883&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-06-24 | 미래창조과학부령 제5호, 2013. 6. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d37728cf3401062857fea15633162d0b5a7ab26e/kr/%EC%9A%B0%EC%A0%95%EC%82%AC%EC%97%85%EB%B3%B8%EB%B6%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
