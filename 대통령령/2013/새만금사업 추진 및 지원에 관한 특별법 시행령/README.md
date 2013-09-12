@@ -1,0 +1,7 @@
+# 새만금사업 추진 및 지원에 관한 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011908&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-09-12 | 대통령령 제24720호, 2013. 9. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9b6b6694adbc7cf4c58afe9bfcbece11552057e3/kr/%EC%83%88%EB%A7%8C%EA%B8%88%EC%82%AC%EC%97%85%EC%B6%94%EC%A7%84%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
