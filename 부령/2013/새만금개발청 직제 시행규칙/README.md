@@ -1,0 +1,7 @@
+# 새만금개발청 직제 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011911&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-09-12 | 국토교통부령 제27호, 2013. 9. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6dea4d9a2da9031092c9cb2fc794960671380116/kr/%EC%83%88%EB%A7%8C%EA%B8%88%EA%B0%9C%EB%B0%9C%EC%B2%AD%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
