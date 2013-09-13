@@ -1,0 +1,7 @@
+# 국립생태원의 설립 및 운영에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011907&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-09-13 | 대통령령 제24718호, 2013. 9. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0481f266a8cbdd99d2bf5022a4ddc0c770048ae5/kr/%EA%B5%AD%EB%A6%BD%EC%83%9D%ED%83%9C%EC%9B%90%EC%9D%98%EC%84%A4%EB%A6%BD%EB%B0%8F%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
