@@ -1,0 +1,7 @@
+# 군 공항 이전 및 지원에 관한 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011917&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-10-06 | 대통령령 제24782호, 2013. 10. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f520a657c1def7d38d55b96426bcc0686a8e13ea/kr/%EA%B5%B0%EA%B3%B5%ED%95%AD%EC%9D%B4%EC%A0%84%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
