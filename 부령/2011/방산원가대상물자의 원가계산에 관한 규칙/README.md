@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2011-05-09 | 국방부령 제737호, 2011. 5. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9cdfe0fa5c9ce2f24b8421b48bb191459d571f22/kr/%EB%B0%A9%EC%82%B0%EC%9B%90%EA%B0%80%EB%8C%80%EC%83%81%EB%AC%BC%EC%9E%90%EC%9D%98%EC%9B%90%EA%B0%80%EA%B3%84%EC%82%B0%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
+| 2013-10-10 | 국방부령 제805호, 2013. 10. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/98d594d2faecdbb1d3148a92242e9f37b0dbbcb9/kr/%EB%B0%A9%EC%82%B0%EC%9B%90%EA%B0%80%EB%8C%80%EC%83%81%EB%AC%BC%EC%9E%90%EC%9D%98%EC%9B%90%EA%B0%80%EA%B3%84%EC%82%B0%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
