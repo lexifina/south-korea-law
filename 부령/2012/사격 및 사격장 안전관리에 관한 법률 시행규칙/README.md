@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2012-11-01 | 행정안전부령 제321호, 2012. 11. 1. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1c0471920053a49ee89201b13268e342d7984b92/kr/%EC%82%AC%EA%B2%A9%EB%B0%8F%EC%82%AC%EA%B2%A9%EC%9E%A5%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2013-10-22 | 안전행정부령 제20호, 2013. 10. 22. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b7a3d958ba9fd9aafde48a3055c109f11c899589/kr/%EC%82%AC%EA%B2%A9%EB%B0%8F%EC%82%AC%EA%B2%A9%EC%9E%A5%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
