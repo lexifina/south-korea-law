@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2012-11-24 | 대통령령 제24192호, 2012. 11. 23. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9e5549d755480e6a79b90999b317d19ab8d1ae79/kr/%EC%82%AC%ED%96%89%EC%82%B0%EC%97%85%ED%86%B5%ED%95%A9%EA%B0%90%EB%8F%85%EC%9C%84%EC%9B%90%ED%9A%8C%EC%82%AC%EB%AC%B4%EC%B2%98%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 2013-11-05 | 대통령령 제24832호, 2013. 11. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6b5c37543776401e893e42d70bddab5539a57a1/kr/%EC%82%AC%ED%96%89%EC%82%B0%EC%97%85%ED%86%B5%ED%95%A9%EA%B0%90%EB%8F%85%EC%9C%84%EC%9B%90%ED%9A%8C%EC%82%AC%EB%AC%B4%EC%B2%98%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
