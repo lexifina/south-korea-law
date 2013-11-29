@@ -31,3 +31,4 @@
 | 2012-07-04 | 환경부령 제463호, 2012. 7. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/357be15d342d49af4e5c035350bda2ccff25e21f/kr/%ED%95%98%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2012-11-01 | 환경부령 제484호, 2012. 11. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6ae300195aa13d4a8dd9ee77eafc696989e77229/kr/%ED%95%98%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-02-02 | 환경부령 제494호, 2013. 1. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5c25ac7adfd05903518f26136ae2fed6b8973c1d/kr/%ED%95%98%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2013-11-29 | 환경부령 제526호, 2013. 11. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/11990a1d62aafa39e4f4eca9fbde6ee587c228e9/kr/%ED%95%98%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
