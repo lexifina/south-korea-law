@@ -11,3 +11,4 @@
 | 2001-05-19 | 국방부령 제527호, 2001. 5. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e90d52747b04dbf6244241e2da543b8f51d2fc9b/kr/%EA%B5%B0%ED%91%9C%EC%B0%BD%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
 | 2005-09-06 | 국방부령 제583호, 2005. 9. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0e97e2d5de2dae673ab454485f5cc1ed4da6dc92/kr/%EA%B5%B0%ED%91%9C%EC%B0%BD%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
 | 2012-09-10 | 국방부령 제777호, 2012. 9. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1fba84a1366db2703ce2755e0d971869d677f967/kr/%EA%B5%B0%ED%91%9C%EC%B0%BD%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
+| 2013-12-03 | 국방부령 제807호, 2013. 12. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ade744aba836a92f810a3315911166f370e9c198/kr/%EA%B5%B0%ED%91%9C%EC%B0%BD%EA%B7%9C%EC%B9%99/%EA%B5%AD%EB%B0%A9%EB%B6%80%EB%A0%B9.md) |
