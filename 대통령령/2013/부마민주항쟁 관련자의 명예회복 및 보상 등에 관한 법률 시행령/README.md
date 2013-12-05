@@ -1,0 +1,7 @@
+# 부마민주항쟁 관련자의 명예회복 및 보상 등에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011937&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-12-05 | 대통령령 제24901호, 2013. 12. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/193fb4f5a2b5f877aabc8c45344ec7812921506f/kr/%EB%B6%80%EB%A7%88%EB%AF%BC%EC%A3%BC%ED%95%AD%EC%9F%81%EA%B4%80%EB%A0%A8%EC%9E%90%EC%9D%98%EB%AA%85%EC%98%88%ED%9A%8C%EB%B3%B5%EB%B0%8F%EB%B3%B4%EC%83%81%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
