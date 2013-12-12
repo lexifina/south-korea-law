@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2013-06-24 | 미래창조과학부령 제5호, 2013. 6. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d37728cf3401062857fea15633162d0b5a7ab26e/kr/%EC%9A%B0%EC%A0%95%EC%82%AC%EC%97%85%EB%B3%B8%EB%B6%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-10-22 | 미래창조과학부령 제8호, 2013. 10. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d4229b9a142a873096a347e14146b1b7a54e1e00/kr/%EC%9A%B0%EC%A0%95%EC%82%AC%EC%97%85%EB%B3%B8%EB%B6%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2013-12-12 | 미래창조과학부령 제11호, 2013. 12. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f8fbda44718f28857635d010f164e1d3da76946f/kr/%EC%9A%B0%EC%A0%95%EC%82%AC%EC%97%85%EB%B3%B8%EB%B6%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
