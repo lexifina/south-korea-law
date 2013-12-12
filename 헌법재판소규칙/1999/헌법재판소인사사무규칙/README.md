@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1999-12-17 | 헌법재판소규칙 제107호, 1999. 12. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b002f07d272c00af229e3c42abb04f75f147f811/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9D%B8%EC%82%AC%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
+| 2013-12-12 | 헌법재판소규칙 제312호, 2013. 12. 10. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4e4ebbfee3965724dad1d171163c6245ca9af790/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EC%9D%B8%EC%82%AC%EC%82%AC%EB%AC%B4%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
