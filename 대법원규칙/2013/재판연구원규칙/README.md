@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2013-02-18 | 대법원규칙 제2455호, 2013. 2. 18. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b141fa27dd623567223a8a3770474e3f9b33fca0/kr/%EC%9E%AC%ED%8C%90%EC%97%B0%EA%B5%AC%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2013-12-12 | 대법원규칙 제2507호, 2013. 12. 10. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ed067126222a0fe7841a084d41a59c78b6877ba0/kr/%EC%9E%AC%ED%8C%90%EC%97%B0%EA%B5%AC%EC%9B%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
