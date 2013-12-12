@@ -1,0 +1,7 @@
+# 전문경력관 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011930&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-12-12 | 대통령령 제24854호, 2013. 11. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/31abd1e5d6cd7eb0982552fb423639c59cb645da/kr/%EC%A0%84%EB%AC%B8%EA%B2%BD%EB%A0%A5%EA%B4%80%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
