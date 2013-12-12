@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2013-03-23 | 외교부령 제1호, 2013. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5ea1ed8023120b736d3c9cab54d4bb2046fdea87/kr/%EC%99%B8%EA%B5%90%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-10-08 | 외교부령 제5호, 2013. 10. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a756c20ed514aa3b9f1eb3e026a4439c77e371a0/kr/%EC%99%B8%EA%B5%90%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2013-12-12 | 외교부령 제7호, 2013. 12. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d741dca3f8790452d3fa0642295ea4b4f1e63052/kr/%EC%99%B8%EA%B5%90%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
