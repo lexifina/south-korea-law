@@ -1,0 +1,7 @@
+# 지방전문경력관 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011931&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-12-12 | 대통령령 제24855호, 2013. 11. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/562e40822e2c5ddf9c05ca72cf7b9ef95fba4fad/kr/%EC%A7%80%EB%B0%A9%EC%A0%84%EB%AC%B8%EA%B2%BD%EB%A0%A5%EA%B4%80%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
