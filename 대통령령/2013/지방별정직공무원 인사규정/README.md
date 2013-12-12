@@ -1,0 +1,7 @@
+# 지방별정직공무원 인사규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011944&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2013-12-12 | 대통령령 제24914호, 2013. 12. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a612de0fb781d11cae0504d74e7832736b0f1b86/kr/%EC%A7%80%EB%B0%A9%EB%B3%84%EC%A0%95%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9D%B8%EC%82%AC%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
