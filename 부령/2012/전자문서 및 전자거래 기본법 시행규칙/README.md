@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2012-09-02 | 지식경제부령 제269호, 2012. 8. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cb00d1812e28169129dffbd96ba740125198849f/kr/%EC%A0%84%EC%9E%90%EB%AC%B8%EC%84%9C%EB%B0%8F%EC%A0%84%EC%9E%90%EA%B1%B0%EB%9E%98%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-03-24 | 미래창조과학부령 제1호, 2013. 3. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/39513834d4778b61c61db065c43ba2190e184385/kr/%EC%A0%84%EC%9E%90%EB%AC%B8%EC%84%9C%EB%B0%8F%EC%A0%84%EC%9E%90%EA%B1%B0%EB%9E%98%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2013-12-31 | 미래창조과학부령 제14호, 2013. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/20fe636fa7b5cfbca7afc3437e4d2e6ea974190c/kr/%EC%A0%84%EC%9E%90%EB%AC%B8%EC%84%9C%EB%B0%8F%EC%A0%84%EC%9E%90%EA%B1%B0%EB%9E%98%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
