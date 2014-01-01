@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 1999-01-27 | 대법원규칙 제1584호, 1999. 1. 27. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/49da5790f2dbb4da71ef955076e18f73dfa32b88/kr/%EB%B2%95%EA%B4%80%EC%A7%95%EA%B3%84%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2014-01-01 | 대법원규칙 제2512호, 2013. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/06f6546a23629a82ac80c930bf145c5a8d474637/kr/%EB%B2%95%EA%B4%80%EC%A7%95%EA%B3%84%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
