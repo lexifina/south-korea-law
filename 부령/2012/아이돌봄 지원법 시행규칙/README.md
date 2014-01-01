@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2012-08-17 | 여성가족부령 제32호, 2012. 8. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/efce8e3fe6c567636f01fa98e2b95806d50638f9/kr/%EC%95%84%EC%9D%B4%EB%8F%8C%EB%B4%84%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-11-29 | 여성가족부령 제44호, 2013. 11. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a803d87d9c05e3319b5de2652c5dcb2c638c7eb0/kr/%EC%95%84%EC%9D%B4%EB%8F%8C%EB%B4%84%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-01-01 | 여성가족부령 제48호, 2013. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/203c91379dff5913fde3da3631ab8bbe470c3cea/kr/%EC%95%84%EC%9D%B4%EB%8F%8C%EB%B4%84%EC%A7%80%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
