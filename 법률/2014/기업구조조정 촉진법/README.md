@@ -1,0 +1,7 @@
+# 기업구조조정 촉진법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011980&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-01-01 | 법률 제12155호, 2014. 1. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec56fa35458ad6df90df43f8f1b43f9b9e431b30/kr/%EA%B8%B0%EC%97%85%EA%B5%AC%EC%A1%B0%EC%A1%B0%EC%A0%95%EC%B4%89%EC%A7%84%EB%B2%95/%EB%B2%95%EB%A5%A0%28%EB%B2%95%EB%A5%A0%29.md) |
