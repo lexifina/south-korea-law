@@ -1,0 +1,7 @@
+# 헌법재판소공무원 수당 등에 관한 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=006079&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-01-24 | 헌법재판소규칙 제318호, 2014. 1. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f627d3a3a90e86a762528ad050ae06f1d9f58eca/kr/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%88%98%EB%8B%B9%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%ED%97%8C%EB%B2%95%EC%9E%AC%ED%8C%90%EC%86%8C%EA%B7%9C%EC%B9%99.md) |
