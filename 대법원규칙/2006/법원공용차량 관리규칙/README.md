@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2006-11-13 | 대법원규칙 제2045호, 2006. 11. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3c32ace91f15011e9a129a6e73181e13386bfe98/kr/%EB%B2%95%EC%9B%90%EA%B3%B5%EC%9A%A9%EC%B0%A8%EB%9F%89%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
 | 2011-12-12 | 대법원규칙 제2370호, 2011. 12. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e2db9895badfd956b9cbc83013c6c68474a7d26c/kr/%EB%B2%95%EC%9B%90%EA%B3%B5%EC%9A%A9%EC%B0%A8%EB%9F%89%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2014-02-07 | 대법원규칙 제2515호, 2014. 2. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7d1c2fe6a065caffe5776433509f87bd7c0ddb91/kr/%EB%B2%95%EC%9B%90%EA%B3%B5%EC%9A%A9%EC%B0%A8%EB%9F%89%EA%B4%80%EB%A6%AC%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
