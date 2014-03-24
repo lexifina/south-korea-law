@@ -72,3 +72,4 @@
 | 2013-03-23 | 대통령령 제24441호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bc29b2476a8fcea8cfbad0cdba751bddd45ac900/kr/%EA%B5%AD%EC%9C%A0%EC%9E%AC%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2013-06-19 | 대통령령 제24495호, 2013. 4. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e99437b1ab18635d31ed58763158eb635e5e139c/kr/%EA%B5%AD%EC%9C%A0%EC%9E%AC%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2013-12-30 | 대통령령 제25031호, 2013. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/faf8fd3896342a1863157bf49aa2c6e277f5bdcf/kr/%EA%B5%AD%EC%9C%A0%EC%9E%AC%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2014-03-24 | 대통령령 제25279호, 2014. 3. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/77ad4563280fd553e81a633c611c8cfaef1f2b3c/kr/%EA%B5%AD%EC%9C%A0%EC%9E%AC%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
