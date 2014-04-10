@@ -55,3 +55,4 @@
 | 2013-03-23 | 산업통상자원부령 제3호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/324cd253dd4cacaaf020087184c49aa8dc0d3338/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-07-01 | 산업통상자원부령 제13호, 2013. 6. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fddd1f89cedc0730f76d0b20da5f34074e5c646b/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2014-01-31 | 산업통상자원부령 제47호, 2014. 1. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9c6f3f37e66958248145b4405c8546a502084184/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-04-10 | 산업통상자원부령 제56호, 2014. 4. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/98ff962e815fae37178cc01f1c3fcf021677a7e1/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
