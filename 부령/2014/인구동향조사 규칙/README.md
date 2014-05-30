@@ -1,0 +1,7 @@
+# 인구동향조사 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010611&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-05-30 | 기획재정부령 제425호, 2014. 5. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9fcb830017ba17ea866df18b37392b9c8d39cd7b/kr/%EC%9D%B8%EA%B5%AC%EB%8F%99%ED%96%A5%EC%A1%B0%EC%82%AC%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
