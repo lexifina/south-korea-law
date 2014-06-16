@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2013-09-12 | 국토교통부령 제27호, 2013. 9. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6dea4d9a2da9031092c9cb2fc794960671380116/kr/%EC%83%88%EB%A7%8C%EA%B8%88%EA%B0%9C%EB%B0%9C%EC%B2%AD%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-12-12 | 국토교통부령 제46호, 2013. 12. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a6cc23583bd6e1a0af3fc5a17229e894d1083e00/kr/%EC%83%88%EB%A7%8C%EA%B8%88%EA%B0%9C%EB%B0%9C%EC%B2%AD%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-06-16 | 국토교통부령 제100호, 2014. 6. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fcb532fc4dbf50c9a47c9e4f9776ed4ff78a6644/kr/%EC%83%88%EB%A7%8C%EA%B8%88%EA%B0%9C%EB%B0%9C%EC%B2%AD%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
