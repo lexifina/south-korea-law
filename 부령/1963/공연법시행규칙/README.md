@@ -33,3 +33,4 @@
 | 2011-03-30 | 문화체육관광부령 제84호, 2011. 3. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c7e5bb85b7e22a58e6b0da0f781c99a883ad6efd/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2011-11-26 | 문화체육관광부령 제94호, 2011. 11. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bed7ff2fd1d517bfa80eb6002814e0e4c9a1bc97/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2014-01-01 | 문화체육관광부령 제162호, 2013. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a1317462fe2a40bbb0da1bbb810fcf0f832cfea1/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-06-19 | 문화체육관광부령 제173호, 2014. 6. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/645edff0b9e14d2e3ef9661685d01933afa17132/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
