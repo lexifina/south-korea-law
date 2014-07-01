@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2010-07-01 | 보건복지부령 제12호, 2010. 6. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b1069dc5157b40904223048e483dfcc39ef7fc50/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-07-01 | 보건복지부령 제239호, 2014. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/301e5ff529b434e3e8e5dcf686ff6203bc771e55/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EC%97%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
