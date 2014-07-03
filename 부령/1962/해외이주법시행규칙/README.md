@@ -23,3 +23,4 @@
 | 2008-05-13 | 외교통상부령 제88호, 2008. 5. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b3ae4a4c522599986f7a38a9cbd6ae7afd500e82/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2010-06-18 | 외교통상부령 제106호, 2010. 6. 18. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d9b03012dda634411c001f4e6d211826994d94e0/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-03-23 | 외교부령 제1호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec486ef54032154bf33a9458f978def2d921d5d0/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-07-03 | 외교부령 제13호, 2014. 7. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/45580ed703a8ee974f5fc922f6692b49547c2a45/kr/%ED%95%B4%EC%99%B8%EC%9D%B4%EC%A3%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
