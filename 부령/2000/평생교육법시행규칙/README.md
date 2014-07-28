@@ -16,3 +16,4 @@
 | 2011-02-21 | 교육과학기술부령 제91호, 2011. 1. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7dfc9279f2302775728d44945cb8175df33e0475/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-03-23 | 교육부령 제1호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1c60df026c9250cb373f02195dde41a72298112a/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-11-23 | 교육부령 제13호, 2013. 11. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a32407e6b5c064876488074e9875830e8cd88d7/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-07-28 | 교육부령 제42호, 2014. 7. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f44433d68f24b673c3ddf578b4c7ce0cddf549ec/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
