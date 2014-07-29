@@ -1,0 +1,7 @@
+# 대중문화예술산업발전법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012108&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-07-29 | 대통령령 제25510호, 2014. 7. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ffa90d33d162b7f51fe1aceccb76414dcd0b91cc/kr/%EB%8C%80%EC%A4%91%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
