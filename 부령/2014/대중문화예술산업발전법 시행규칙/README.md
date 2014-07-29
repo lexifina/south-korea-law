@@ -1,0 +1,7 @@
+# 대중문화예술산업발전법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012117&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-07-29 | 문화체육관광부령 제177호, 2014. 7. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/47a44a701879fd5c3f9768e71f505844ea717714/kr/%EB%8C%80%EC%A4%91%EB%AC%B8%ED%99%94%EC%98%88%EC%88%A0%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
