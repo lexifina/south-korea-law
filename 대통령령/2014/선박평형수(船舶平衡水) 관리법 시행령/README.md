@@ -1,0 +1,7 @@
+# 선박평형수(船舶平衡水) 관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011343&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-09-25 | 대통령령 제25635호, 2014. 9. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/689e12e35bafc680d33372f0dfd32923af7056bc/kr/%EC%84%A0%EB%B0%95%ED%8F%89%ED%98%95%EC%88%98%28%E8%88%B9%E8%88%B6%E5%B9%B3%E8%A1%A1%E6%B0%B4%29%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
