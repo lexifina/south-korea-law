@@ -10,3 +10,4 @@
 | 2008-03-04 | 행정안전부령 제1호, 2008. 3. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e2135c31d79a4f8ba9632b57c55e46d64651e01/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-01-01 | 행정안전부령 제259호, 2011. 12. 6. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1800e08cbbe46d52c03ff714bb4af9e5fb618448/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-03-23 | 안전행정부령 제1호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cb6935a0285e05f792d9cc702b69598ac2f6cdd9/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-11-17 | 안전행정부령 제99호, 2014. 11. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/281996a8fb79c0d3e2637602f13255e44e3c3688/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
