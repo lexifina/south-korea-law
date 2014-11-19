@@ -123,3 +123,4 @@
 | 2014-03-14 | 기획재정부령 제409호, 2014. 3. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/61cdf69f2784132066c391e64823cf30af01322a/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2014-07-22 | 기획재정부령 제429호, 2014. 7. 22. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ccb8e2f6f6cc6e8cf2de18f4808c151c1fc552f1/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2014-10-31 | 기획재정부령 제439호, 2014. 10. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/af6e4c31c20aae1e99f7ab0518c0a6657841f2c3/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-11-19 | 기획재정부령 제444호, 2014. 11. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0efcddb27a24709f6c54aa88859a410aa97e19d1/kr/%EB%B2%95%EC%9D%B8%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
