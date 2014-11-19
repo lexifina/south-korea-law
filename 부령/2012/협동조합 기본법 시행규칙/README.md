@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2012-12-01 | 기획재정부령 제303호, 2012. 11. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/461ed657f844b120af681f591b87a2c7159a7374/kr/%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2014-07-22 | 기획재정부령 제429호, 2014. 7. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a9ae361ec25e39e8fef70621cb1bb8497dce1d3d/kr/%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-11-19 | 기획재정부령 제444호, 2014. 11. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/db6719171a554518fc85f030b6ff2c452e329e28/kr/%ED%98%91%EB%8F%99%EC%A1%B0%ED%95%A9%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
