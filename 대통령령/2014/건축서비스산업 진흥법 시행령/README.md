@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2014-06-05 | 대통령령 제25370호, 2014. 6. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eb3df3c0ebf21db9d7cd5ddb7932e2101f58b2e5/kr/%EA%B1%B4%EC%B6%95%EC%84%9C%EB%B9%84%EC%8A%A4%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2014-11-29 | 대통령령 제25781호, 2014. 11. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9cba21725a91c73929c7ae7d78c023eb6811484d/kr/%EA%B1%B4%EC%B6%95%EC%84%9C%EB%B9%84%EC%8A%A4%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
