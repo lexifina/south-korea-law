@@ -1,0 +1,7 @@
+# 지방재정투자사업 심사규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008346&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-11-29 | 행정자치부령 제4호, 2014. 11. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8d05c1646a05596e06583a38a1b0070affd8a0ac/kr/%EC%A7%80%EB%B0%A9%EC%9E%AC%EC%A0%95%ED%88%AC%EC%9E%90%EC%82%AC%EC%97%85%EC%8B%AC%EC%82%AC%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
