@@ -1,0 +1,7 @@
+# 중소기업기술 보호 지원에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012169&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-11-29 | 대통령령 제25737호, 2014. 11. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c4540fb2d2d27f68ee7c3490d4f53ed6381db68f/kr/%EC%A4%91%EC%86%8C%EA%B8%B0%EC%97%85%EA%B8%B0%EC%88%A0%EB%B3%B4%ED%98%B8%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
