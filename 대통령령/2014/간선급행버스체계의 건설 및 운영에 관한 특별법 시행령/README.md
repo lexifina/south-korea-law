@@ -1,0 +1,7 @@
+# 간선급행버스체계의 건설 및 운영에 관한 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012179&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-12-04 | 대통령령 제25812호, 2014. 12. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4730a06cdfb02e9fa688d344dbb5c38b9c14f8a0/kr/%EA%B0%84%EC%84%A0%EA%B8%89%ED%96%89%EB%B2%84%EC%8A%A4%EC%B2%B4%EA%B3%84%EC%9D%98%EA%B1%B4%EC%84%A4%EB%B0%8F%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
