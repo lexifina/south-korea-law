@@ -1,0 +1,7 @@
+# 해수욕장의 이용 및 관리에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012185&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-12-04 | 해양수산부령 제117호, 2014. 12. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0046b0e95f8a870f3fb594715dab9f854a2d2260/kr/%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%EC%9D%98%EC%9D%B4%EC%9A%A9%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
