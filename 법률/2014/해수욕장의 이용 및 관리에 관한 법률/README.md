@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2014-12-04 | 법률 제12741호, 2014. 6. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/53074c87b04b26b79716640919b6ff149f13c1b0/kr/%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%EC%9D%98%EC%9D%B4%EC%9A%A9%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
+| 2014-12-04 | 법률 제12844호, 2014. 11. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/018214800e47c53a6cb425f88ee68f9b58cc8a22/kr/%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5%EC%9D%98%EC%9D%B4%EC%9A%A9%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
