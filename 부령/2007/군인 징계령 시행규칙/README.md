@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2007-11-23 | 국방부령 제638호, 2007. 11. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4fc8b83edff15a75d8c480cc06cb9a4a09e4cd1f/kr/%EA%B5%B0%EC%9D%B8%EC%A7%95%EA%B3%84%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2009-12-30 | 국방부령 제700호, 2009. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6de648145e9dc08d0b06cc44a236c09c4b61be68/kr/%EA%B5%B0%EC%9D%B8%EC%A7%95%EA%B3%84%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-12-12 | 국방부령 제843호, 2014. 12. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e7f0b00b201fe88aed0f0fdd10695ce6fab35e90/kr/%EA%B5%B0%EC%9D%B8%EC%A7%95%EA%B3%84%EB%A0%B9/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
