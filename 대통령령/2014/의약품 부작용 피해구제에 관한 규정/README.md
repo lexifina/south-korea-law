@@ -1,0 +1,7 @@
+# 의약품 부작용 피해구제에 관한 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012189&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2014-12-19 | 대통령령 제25862호, 2014. 12. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/661ed6500d8d84530b40104dc9033289b2edc91d/kr/%EC%9D%98%EC%95%BD%ED%92%88%EB%B6%80%EC%9E%91%EC%9A%A9%ED%94%BC%ED%95%B4%EA%B5%AC%EC%A0%9C%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
