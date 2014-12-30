@@ -58,3 +58,4 @@
 | 2013-04-11 | 농림축산식품부령 제25호, 2013. 4. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8cf258a6469967c5edd64fe9f72b5159f3ce9ebf/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-07-01 | 농림축산식품부령 제30호, 2013. 5. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b2753dee07bf371d7ea32cf345cb56bc1274935e/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2014-01-01 | 농림축산식품부령 제67호, 2013. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ae4be51c6d6fb325ed831b39f0734c19430682b7/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-12-30 | 농림축산식품부령 제120호, 2014. 12. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9ffb908c63ee18e3c65868477fcef4745d1702bf/kr/%EC%B6%95%EC%82%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
