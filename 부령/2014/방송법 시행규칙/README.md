@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2014-06-24 | 미래창조과학부령 제21호, 2014. 6. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/806ea7c4efc3ae16b8ecca00a5483e095a37ddb6/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2014-12-30 | 미래창조과학부령 제32호, 2014. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c8e56cee152fc3fa4683b3620f4997d0ab54436d/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
