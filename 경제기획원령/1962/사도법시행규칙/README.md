@@ -9,3 +9,4 @@
 | 2005-05-31 | 건설교통부령 제439호, 2005. 5. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ea6c20e35c5cbc70250358bc54fa9759ae05a833/kr/%EC%82%AC%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-06-19 | 국토교통부령 제13호, 2013. 6. 19. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ab5cff690cf4f25316e2656e389f419b28d612ee/kr/%EC%82%AC%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2014-01-01 | 국토교통부령 제54호, 2013. 12. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a4fbbc590fd6e62b27dff5cb5671483980b4369b/kr/%EC%82%AC%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2015-01-01 | 국토교통부령 제169호, 2014. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c8d7c2c47832478204aaf8dee21f40f75b383565/kr/%EC%82%AC%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
