@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2012-01-22 | 농림수산식품부령 제247호, 2012. 1. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/246e0896b060bb241c2808c8d1c2e18aa4bf3237/kr/%EA%B9%80%EC%B9%98%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-03-23 | 농림축산식품부령 제1호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/af19e942732c78276a3b8810066411ca34f6f410/kr/%EA%B9%80%EC%B9%98%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2015-01-06 | 농림축산식품부령 제129호, 2015. 1. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f48e1a7e9182854987f775e43002e4567c837ebf/kr/%EA%B9%80%EC%B9%98%EC%82%B0%EC%97%85%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
