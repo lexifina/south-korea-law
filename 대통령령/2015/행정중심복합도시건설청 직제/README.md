@@ -1,0 +1,7 @@
+# 행정중심복합도시건설청 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010080&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-01-06 | 대통령령 제26003호, 2015. 1. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d557ee8a8bf1ed3dd3a3e63c3a18474131c38797/kr/%ED%96%89%EC%A0%95%EC%A4%91%EC%8B%AC%EB%B3%B5%ED%95%A9%EB%8F%84%EC%8B%9C%EA%B1%B4%EC%84%A4%EC%B2%AD%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
