@@ -1,0 +1,7 @@
+# 지진ㆍ지진해일ㆍ화산의 관측 및 경보에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012244&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-01-22 | 환경부령 제592호, 2015. 1. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ba244b0464d903554ca6032ae30994a969f4bf40/kr/%EC%A7%80%EC%A7%84%E3%86%8D%EC%A7%80%EC%A7%84%ED%95%B4%EC%9D%BC%E3%86%8D%ED%99%94%EC%82%B0%EC%9D%98%EA%B4%80%EC%B8%A1%EB%B0%8F%EA%B2%BD%EB%B3%B4%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
