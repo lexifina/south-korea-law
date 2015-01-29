@@ -1,0 +1,7 @@
+# 택시운송사업의 발전에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012003&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-01-29 | 법률 제12378호, 2014. 1. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4ce17fdca3892740d06ce49068a5eae5f2f0717a/kr/%ED%83%9D%EC%8B%9C%EC%9A%B4%EC%86%A1%EC%82%AC%EC%97%85%EC%9D%98%EB%B0%9C%EC%A0%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
