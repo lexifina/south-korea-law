@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2014-12-30 | 농림축산식품부령 제120호, 2014. 12. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cb114fc2ffef2ff001615f210b16d00552cc54a2/kr/%EA%B0%80%EC%B6%95%EB%B0%8F%EC%B6%95%EC%82%B0%EB%AC%BC%EC%9D%B4%EB%A0%A5%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2015-02-27 | 농림축산식품부령 제136호, 2015. 2. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bca86538b7d0a9408199fd28ebfcc0c0ac601516/kr/%EA%B0%80%EC%B6%95%EB%B0%8F%EC%B6%95%EC%82%B0%EB%AC%BC%EC%9D%B4%EB%A0%A5%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
