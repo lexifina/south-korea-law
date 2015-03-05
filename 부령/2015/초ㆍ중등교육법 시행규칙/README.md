@@ -1,0 +1,7 @@
+# 초ㆍ중등교육법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012258&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-03-05 | 교육부령 제57호, 2015. 3. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/71f77d15f85247c49307dc5df642fa2916f8fdd9/kr/%EC%B4%88%E3%86%8D%EC%A4%91%EB%93%B1%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
