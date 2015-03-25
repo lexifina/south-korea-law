@@ -1,0 +1,7 @@
+# 양육비 이행확보 및 지원에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012262&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-03-25 | 대통령령 제26161호, 2015. 3. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/743d80c0f70ca8524826f185fb8f6279a399b740/kr/%EC%96%91%EC%9C%A1%EB%B9%84%EC%9D%B4%ED%96%89%ED%99%95%EB%B3%B4%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
