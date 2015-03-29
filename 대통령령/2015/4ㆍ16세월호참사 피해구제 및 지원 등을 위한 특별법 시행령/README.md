@@ -1,0 +1,7 @@
+# 4ㆍ16세월호참사 피해구제 및 지원 등을 위한 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012272&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-03-29 | 대통령령 제26163호, 2015. 3. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ff35c7b4bd013e551d209e1c7b1490f24345c94/kr/4%E3%86%8D16%EC%84%B8%EC%9B%94%ED%98%B8%EC%B0%B8%EC%82%AC%ED%94%BC%ED%95%B4%EA%B5%AC%EC%A0%9C%EB%B0%8F%EC%A7%80%EC%9B%90%EB%93%B1%EC%9D%84%EC%9C%84%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
