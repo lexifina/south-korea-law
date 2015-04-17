@@ -1,0 +1,7 @@
+# 지방교육행정기관 재정투자사업 심사규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009253&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-04-17 | 교육부령 제60호, 2015. 4. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/10e9aa3e0398958fc6727f8af849fb07eac54eb3/kr/%EC%A7%80%EB%B0%A9%EA%B5%90%EC%9C%A1%ED%96%89%EC%A0%95%EA%B8%B0%EA%B4%80%EC%9E%AC%EC%A0%95%ED%88%AC%EC%9E%90%EC%82%AC%EC%97%85%EC%8B%AC%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%90%EC%9C%A1%EB%B6%80%EB%A0%B9.md) |
