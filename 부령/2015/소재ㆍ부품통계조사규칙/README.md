@@ -1,0 +1,7 @@
+# 소재ㆍ부품통계조사규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009261&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-05-06 | 산업통상자원부령 제126호, 2015. 5. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dc80b2de2f883d388b317e0624091f49e16149d4/kr/%EC%86%8C%EC%9E%AC%E3%86%8D%EB%B6%80%ED%92%88%ED%86%B5%EA%B3%84%EC%A1%B0%EC%82%AC%EA%B7%9C%EC%B9%99/%EC%82%B0%EC%97%85%ED%86%B5%EC%83%81%EB%B6%80%EB%A0%B9.md) |
