@@ -1,0 +1,7 @@
+# 소상공인 보호 및 지원에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003945&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-05-28 | 대통령령 제26248호, 2015. 5. 26. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f28a49d49ad2207b89120195080290cbafddd547/kr/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%EB%B3%B4%ED%98%B8%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
