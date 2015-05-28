@@ -1,0 +1,7 @@
+# 소상공인 보호 및 지원에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011657&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-05-28 | 산업통상자원부령 제131호, 2015. 5. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa39644ade7af779b85c564ecedcebef2b260fff/kr/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%EB%B3%B4%ED%98%B8%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
