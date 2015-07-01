@@ -1,0 +1,7 @@
+# 주택도시기금법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012323&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-07-01 | 대통령령 제26369호, 2015. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0d13e9a7c580ba911ccfc707d77f7a6b20e00534/kr/%EC%A3%BC%ED%83%9D%EB%8F%84%EC%8B%9C%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
