@@ -1,0 +1,7 @@
+# 해외농업ㆍ산림자원 개발협력법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011423&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-07-21 | 법률 제13032호, 2015. 1. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4d941be65b90d2c92079e2333d730d477bdd104a/kr/%ED%95%B4%EC%99%B8%EB%86%8D%EC%97%85%E3%86%8D%EC%82%B0%EB%A6%BC%EC%9E%90%EC%9B%90%EA%B0%9C%EB%B0%9C%ED%98%91%EB%A0%A5%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
