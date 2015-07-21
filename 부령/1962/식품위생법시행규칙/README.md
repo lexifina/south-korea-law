@@ -98,3 +98,4 @@
 | 2014-12-26 | 총리령 제1117호, 2014. 12. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/30d6b977d05442e002400ddc79dd03ff5eeafc27/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2015-05-27 | 총리령 제1159호, 2015. 5. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e8ffb3c5e87f16b72967d59ed5ee6a6ddb81c45f/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2015-05-27 | 총리령 제1160호, 2015. 5. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1469f89888a6fec68db0e96e86de0e3819704f87/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2015-07-21 | 총리령 제1179호, 2015. 7. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/59e2360152fc74bd3b548268dbe4769b7c38afa8/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
