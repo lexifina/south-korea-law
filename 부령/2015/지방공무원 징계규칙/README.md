@@ -1,0 +1,7 @@
+# 지방공무원 징계규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012388&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-11-19 | 행정자치부령 제44호, 2015. 11. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ee24e96815b3db4333a450ed019889225c5338b8/kr/%EC%A7%80%EB%B0%A9%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%A7%95%EA%B3%84%EA%B7%9C%EC%B9%99/%ED%96%89%EC%A0%95%EC%95%88%EC%A0%84%EB%B6%80%EB%A0%B9.md) |
