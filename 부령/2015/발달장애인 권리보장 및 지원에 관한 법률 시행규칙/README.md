@@ -1,0 +1,7 @@
+# 발달장애인 권리보장 및 지원에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012391&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-11-21 | 보건복지부령 제368호, 2015. 11. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/02a40cbed67bbc85f55f9104606306676d18d145/kr/%EB%B0%9C%EB%8B%AC%EC%9E%A5%EC%95%A0%EC%9D%B8%EA%B6%8C%EB%A6%AC%EB%B3%B4%EC%9E%A5%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
