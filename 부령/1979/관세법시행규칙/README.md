@@ -121,3 +121,4 @@
 | 2015-02-06 | 기획재정부령 제458호, 2015. 2. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5c9c36c0b50340238844f06e80db797d55c99ace/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2015-03-06 | 기획재정부령 제475호, 2015. 3. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/57ca66e59ee3d9f031b694d4e4a28831c2cb9822/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2015-07-16 | 기획재정부령 제491호, 2015. 7. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/94283f0b94bd94e52ff01d3e83ae9097cb2b06c1/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2015-12-01 | 기획재정부령 제513호, 2015. 12. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fcc9e20df637c4893bd0c96435eadec6ebe72cd/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
