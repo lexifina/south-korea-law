@@ -1,0 +1,7 @@
+# 주거기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012415&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-12-23 | 대통령령 제26749호, 2015. 12. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/251b05cb631bfcb458162400b84c18403bd877b5/kr/%EC%A3%BC%EA%B1%B0%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
