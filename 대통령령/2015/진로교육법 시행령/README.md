@@ -1,0 +1,7 @@
+# 진로교육법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012400&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2015-12-23 | 대통령령 제26727호, 2015. 12. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ae24bd3cc7eb783d50ed98170994687379cc4bd3/kr/%EC%A7%84%EB%A1%9C%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
