@@ -28,3 +28,4 @@
 | 2014-01-01 | 법률 제11913호, 2013. 7. 16. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eeae808318837fef13eab203534694dd99c6e511/kr/%ED%99%98%EA%B2%BD%EC%A0%95%EC%B1%85%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2014-01-17 | 법률 제11917호, 2013. 7. 16. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/959f5c43f102cba3a398a32dccba1ec23ba86913/kr/%ED%99%98%EA%B2%BD%EC%A0%95%EC%B1%85%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2015-10-21 | 법률 제13410호, 2015. 7. 20. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/103499716bb82a42e321129573b223839198c176/kr/%ED%99%98%EA%B2%BD%EC%A0%95%EC%B1%85%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2015-12-31 | 법률 제13550호, 2015. 12. 15. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c85fb9814550e09cef9365fd58161065d298607f/kr/%ED%99%98%EA%B2%BD%EC%A0%95%EC%B1%85%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
