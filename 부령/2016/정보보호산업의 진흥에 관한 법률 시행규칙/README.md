@@ -1,0 +1,7 @@
+# 정보보호산업의 진흥에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012465&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-01-05 | 미래창조과학부령 제60호, 2016. 1. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/942e9aa6109fa6d2a02cda57500d0fbdff48a12f/kr/%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EC%82%B0%EC%97%85%EC%9D%98%EC%A7%84%ED%9D%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
