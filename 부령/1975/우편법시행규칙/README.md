@@ -38,3 +38,4 @@
 | 2013-12-31 | 미래창조과학부령 제14호, 2013. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1112114f2f20a9369cabb94896a775f56c67e968/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2014-12-04 | 미래창조과학부령 제29호, 2014. 12. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/edf65ee56aa8a65e80fa334d32e6dfc43d6d06bb/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2015-07-21 | 미래창조과학부령 제46호, 2015. 7. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/abecc76190f1332b69322b82e0f7dda74e8f0e3b/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2016-01-06 | 미래창조과학부령 제61호, 2016. 1. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5f17cec91aef7b5dbe7ffa6f6bd7e44a6d834e66/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
