@@ -206,3 +206,4 @@
 | 2015-12-29 | 대통령령 제26763호, 2015. 12. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/80226b79a02efaed86009791683d39dc0cab457b/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2016-01-01 | 대통령령 제26836호, 2015. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2cd53f0108406f20e3b25e3b1df566202bd967b5/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2016-01-07 | 대통령령 제26858호, 2016. 1. 6. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e9fcc9640cd19d6ed3082b1323f49cb06d9b4759/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2016-01-21 | 대통령령 제26916호, 2016. 1. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0ecd95c6c562bc9457b3b0cf9b554c8761387d75/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
