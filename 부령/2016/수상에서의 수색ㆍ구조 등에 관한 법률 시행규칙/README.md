@@ -1,0 +1,7 @@
+# 수상에서의 수색ㆍ구조 등에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007528&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-01-25 | 총리령 제1244호, 2016. 1. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/99181cf0dd00d3e8ffab4a221fe4611bd335e02f/kr/%EC%88%98%EC%83%81%EC%97%90%EC%84%9C%EC%9D%98%EC%88%98%EC%83%89%E3%86%8D%EA%B5%AC%EC%A1%B0%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
