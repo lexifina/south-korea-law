@@ -1,0 +1,7 @@
+# 한국재정정보원법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012549&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-05-23 | 대통령령 제27167호, 2016. 5. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aedcdd326c94f1bedf0804f38d8ca75b270c706d/kr/%ED%95%9C%EA%B5%AD%EC%9E%AC%EC%A0%95%EC%A0%95%EB%B3%B4%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
