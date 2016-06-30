@@ -1,0 +1,7 @@
+# 방위산업기술 보호법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012592&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-06-30 | 대통령령 제27264호, 2016. 6. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a60eb2fd911abf03b267ed973bf85d5b63fa4241/kr/%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
