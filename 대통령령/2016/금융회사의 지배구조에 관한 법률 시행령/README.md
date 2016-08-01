@@ -1,0 +1,7 @@
+# 금융회사의 지배구조에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012620&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-08-01 | 대통령령 제27414호, 2016. 7. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5ffd4b5b7e409b1feaca4b2247c37927182640ea/kr/%EA%B8%88%EC%9C%B5%ED%9A%8C%EC%82%AC%EC%9D%98%EC%A7%80%EB%B0%B0%EA%B5%AC%EC%A1%B0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
