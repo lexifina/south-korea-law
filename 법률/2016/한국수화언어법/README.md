@@ -1,0 +1,7 @@
+# 한국수화언어법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012491&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-08-04 | 법률 제13978호, 2016. 2. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ab7022a914c1c10fa1fd6487a7ce53c3b959710b/kr/%ED%95%9C%EA%B5%AD%EC%88%98%ED%99%94%EC%96%B8%EC%96%B4%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
