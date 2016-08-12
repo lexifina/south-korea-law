@@ -1,0 +1,7 @@
+# 공동주택관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012644&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-08-12 | 대통령령 제27445호, 2016. 8. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/501550a794a1b469bc13dc456b31a5dd9d500a50/kr/%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
