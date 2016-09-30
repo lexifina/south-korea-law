@@ -1,0 +1,7 @@
+# 기술보증기금법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004100&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-09-30 | 대통령령 제27205호, 2016. 5. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2c5309ac7d22d6c17a719eed26b6441cdf1918d5/kr/%EA%B8%B0%EC%88%A0%EB%B3%B4%EC%A6%9D%EA%B8%B0%EA%B8%88%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
