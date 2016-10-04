@@ -61,3 +61,4 @@
 | 2015-07-29 | 산업통상자원부령 제144호, 2015. 7. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2fc5697679cacbbbbd208f2537cce7e48b95d929/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-01-01 | 산업통상자원부령 제177호, 2015. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa44244d0628232912d3d4154d79dc7522199989/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-09-01 | 산업통상자원부령 제213호, 2016. 9. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6d43dcd1340bd1d16df020cb2e36603d74cd5363/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2016-10-04 | 산업통상자원부령 제220호, 2016. 10. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/38b16a97d9e1ae16c889e35e953ab5d0d038eafc/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
