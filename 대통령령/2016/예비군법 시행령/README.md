@@ -1,0 +1,7 @@
+# 예비군법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005634&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-11-29 | 대통령령 제27619호, 2016. 11. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/664bca4cf722b6e3a982ebbf340ad701c5aed099/kr/%EC%98%88%EB%B9%84%EA%B5%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
