@@ -21,3 +21,4 @@
 | 2013-06-23 | 법률 제11635호, 2013. 3. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/381a6e527122cf12cb724069a3d6a1686de3960a/kr/%ED%86%B5%ED%95%A9%EB%B0%A9%EC%9C%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2014-08-10 | 법률 제12566호, 2014. 5. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fc14d2deae3a7928ba3071dc93c88d11a8ca797e/kr/%ED%86%B5%ED%95%A9%EB%B0%A9%EC%9C%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2014-11-19 | 법률 제12844호, 2014. 11. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8bd8463c83a97490756a27404266777d270b7be1/kr/%ED%86%B5%ED%95%A9%EB%B0%A9%EC%9C%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2016-11-30 | 법률 제14184호, 2016. 5. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/92aa4c546813f1fc24cb5b09fb91a0ebb4bd87be/kr/%ED%86%B5%ED%95%A9%EB%B0%A9%EC%9C%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
