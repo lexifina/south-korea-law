@@ -1,0 +1,7 @@
+# 경비교도대 폐지에 따른 보상 등에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012676&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-11-30 | 대통령령 제27617호, 2016. 11. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/68b3c072abc61ff037d03e5ccf660fadf86c141b/kr/%EA%B2%BD%EB%B9%84%EA%B5%90%EB%8F%84%EB%8C%80%ED%8F%90%EC%A7%80%EC%97%90%EB%94%B0%EB%A5%B8%EB%B3%B4%EC%83%81%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
