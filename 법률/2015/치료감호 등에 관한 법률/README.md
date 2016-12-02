@@ -1,0 +1,7 @@
+# 치료감호 등에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009998&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-12-02 | 법률 제13525호, 2015. 12. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d1a5bc8b3ae42d8b67e81fae3d62a531b769af1/kr/%EC%B9%98%EB%A3%8C%EA%B0%90%ED%98%B8%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
