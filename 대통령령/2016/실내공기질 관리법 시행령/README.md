@@ -1,0 +1,7 @@
+# 실내공기질 관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=005137&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-12-23 | 대통령령 제27675호, 2016. 12. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d8578e58a630039b2111023f3027a3078fc8860/kr/%EC%8B%A4%EB%82%B4%EA%B3%B5%EA%B8%B0%EC%A7%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
