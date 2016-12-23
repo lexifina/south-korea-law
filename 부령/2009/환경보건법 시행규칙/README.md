@@ -13,3 +13,4 @@
 | 2014-09-25 | 환경부령 제575호, 2014. 9. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e76ac32fd2073744bbd57b38aea6a21b519bc0f4/kr/%ED%99%98%EA%B2%BD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2015-01-01 | 환경부령 제583호, 2014. 12. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4ea0741a70972df8f5df521f157313c7ec15eb9d/kr/%ED%99%98%EA%B2%BD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-07-28 | 환경부령 제673호, 2016. 7. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5b2c4ddf888c1c627b75a72bd987bbe52d901466/kr/%ED%99%98%EA%B2%BD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2016-12-23 | 환경부령 제681호, 2016. 12. 22. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a1d3a772622e46978634136d25b0ab712de19332/kr/%ED%99%98%EA%B2%BD%EB%B3%B4%EA%B1%B4%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
