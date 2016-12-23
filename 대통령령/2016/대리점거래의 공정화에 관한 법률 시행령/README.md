@@ -1,0 +1,7 @@
+# 대리점거래의 공정화에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012703&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-12-23 | 대통령령 제27677호, 2016. 12. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0a5e70007f73bad0d1b1fe9fdb4cbcc2fd553dae/kr/%EB%8C%80%EB%A6%AC%EC%A0%90%EA%B1%B0%EB%9E%98%EC%9D%98%EA%B3%B5%EC%A0%95%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
