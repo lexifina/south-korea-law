@@ -1,0 +1,7 @@
+# 과학기술유공자 예우 및 지원에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012701&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2016-12-23 | 대통령령 제27679호, 2016. 12. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/90e325d7dfc8fb46600d9d4ef3db5bbd4136cfd1/kr/%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9C%A0%EA%B3%B5%EC%9E%90%EC%98%88%EC%9A%B0%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
