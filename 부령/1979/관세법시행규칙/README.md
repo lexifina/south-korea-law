@@ -125,3 +125,4 @@
 | 2016-01-18 | 기획재정부령 제532호, 2016. 1. 18. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f88a0d9f79d0b5ef07677680421feca1722c8e86/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-03-09 | 기획재정부령 제551호, 2016. 3. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2708383050d9a9ace283ee891e7cb7e4661f6beb/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-07-08 | 기획재정부령 제567호, 2016. 7. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9849f194a2fa1c34cd14a6cf558f3f7ae0683921/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2017-01-01 | 기획재정부령 제588호, 2016. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2b1c64f1527966f936e25185b7b8294faab51fa8/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
