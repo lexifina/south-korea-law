@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2015-07-21 | 대통령령 제26416호, 2015. 7. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/922da88971c1c4d92c2c8c32fc4eb6508728bf56/kr/%EC%88%98%EB%AA%A9%EC%9B%90%E3%86%8D%EC%A0%95%EC%9B%90%EC%9D%98%EC%A1%B0%EC%84%B1%EB%B0%8F%EC%A7%84%ED%9D%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2017-01-01 | 대통령령 제27751호, 2016. 12. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/78ac9365105bcba4c0901d55ec53da2636071726/kr/%EC%88%98%EB%AA%A9%EC%9B%90%E3%86%8D%EC%A0%95%EC%9B%90%EC%9D%98%EC%A1%B0%EC%84%B1%EB%B0%8F%EC%A7%84%ED%9D%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
