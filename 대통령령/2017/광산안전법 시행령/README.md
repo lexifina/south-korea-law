@@ -1,0 +1,7 @@
+# 광산안전법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=002531&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-01-07 | 대통령령 제27767호, 2017. 1. 6. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/15dc3489953e9a89a0bb7763e6a0ef92cd7d74ac/kr/%EA%B4%91%EC%82%B0%EC%95%88%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
