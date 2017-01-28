@@ -1,0 +1,7 @@
+# 전기용품 및 생활용품 안전관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008044&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-01-28 | 산업통상자원부령 제238호, 2017. 1. 26. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d662dcb4f33175024a3e819414fa2a24479e8c81/kr/%EC%A0%84%EA%B8%B0%EC%9A%A9%ED%92%88%EB%B0%8F%EC%83%9D%ED%99%9C%EC%9A%A9%ED%92%88%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
