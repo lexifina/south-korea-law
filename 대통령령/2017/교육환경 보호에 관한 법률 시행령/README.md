@@ -1,0 +1,7 @@
+# 교육환경 보호에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012799&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-02-04 | 대통령령 제27830호, 2017. 2. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7936a58621976ba234f59bf86301c7f86f9f6554/kr/%EA%B5%90%EC%9C%A1%ED%99%98%EA%B2%BD%EB%B3%B4%ED%98%B8%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
