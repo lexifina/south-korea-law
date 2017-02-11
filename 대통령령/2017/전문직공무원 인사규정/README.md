@@ -1,0 +1,7 @@
+# 전문직공무원 인사규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012787&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-02-11 | 대통령령 제27787호, 2017. 1. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/61da5affbe39dda77d4b9dfc6a5e83a30a25016d/kr/%EC%A0%84%EB%AC%B8%EC%A7%81%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9D%B8%EC%82%AC%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
