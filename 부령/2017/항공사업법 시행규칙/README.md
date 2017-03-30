@@ -1,0 +1,7 @@
+# 항공사업법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012849&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-03-30 | 국토교통부령 제411호, 2017. 3. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c56254616c92e503c3d7a48526649f1f8f7367df/kr/%ED%95%AD%EA%B3%B5%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
