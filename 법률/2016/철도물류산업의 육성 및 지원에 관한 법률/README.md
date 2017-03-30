@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2016-09-23 | 법률 제14094호, 2016. 3. 22. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8e29979fa15771fa728cf291e0fb349f43b5c56c/kr/%EC%B2%A0%EB%8F%84%EB%AC%BC%EB%A5%98%EC%82%B0%EC%97%85%EC%9D%98%EC%9C%A1%EC%84%B1%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
+| 2017-03-30 | 법률 제14113호, 2016. 3. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5a1b1d10b54b04b53ae4588dbaa86ae9c0a3e60c/kr/%EC%B2%A0%EB%8F%84%EB%AC%BC%EB%A5%98%EC%82%B0%EC%97%85%EC%9D%98%EC%9C%A1%EC%84%B1%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
