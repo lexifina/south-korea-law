@@ -1,0 +1,7 @@
+# 국가공무원 복무규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012857&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-04-13 | 총리령 제1387호, 2017. 4. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3213a64207134b78abefb7f122d5a6d4df60df46/kr/%EA%B5%AD%EA%B0%80%EA%B3%B5%EB%AC%B4%EC%9B%90%EB%B3%B5%EB%AC%B4%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
