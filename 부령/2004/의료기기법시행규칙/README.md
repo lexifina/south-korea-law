@@ -30,3 +30,4 @@
 | 2016-06-15 | 총리령 제1284호, 2016. 6. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8e7dea0b30c9548c0eb12140a64f6cd0ca119ff9/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-07-29 | 총리령 제1307호, 2016. 7. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5a592f9e8e53b3c4ea6d7ecd84b7b4988c8ba0c3/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2017-01-04 | 총리령 제1354호, 2017. 1. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fb0c1401094e5dcc755ef7d4983f8689178d66f/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2017-05-01 | 총리령 제1389호, 2017. 5. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a69a372aaf91c41434a6bb8bb10e12f3d5c1989d/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
