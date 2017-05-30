@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2012-03-31 | 보건복지부령 제116호, 2012. 3. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d87ac80598d9fb0295d6131b73d45b7fdfd5f160/kr/%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%EB%B0%8F%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%EB%AC%B8%ED%99%94%EC%A1%B0%EC%84%B1%EC%9D%84%EC%9C%84%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2017-05-30 | 보건복지부령 제497호, 2017. 5. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8758eb4c27cd649203df236ab52c3769439b7cf1/kr/%EC%9E%90%EC%82%B4%EC%98%88%EB%B0%A9%EB%B0%8F%EC%83%9D%EB%AA%85%EC%A1%B4%EC%A4%91%EB%AC%B8%ED%99%94%EC%A1%B0%EC%84%B1%EC%9D%84%EC%9C%84%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
