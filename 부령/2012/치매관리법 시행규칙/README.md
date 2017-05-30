@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2012-02-05 | 보건복지부령 제106호, 2012. 2. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d75e281e912b18b4083077df00c879b2657c0654/kr/%EC%B9%98%EB%A7%A4%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2015-12-15 | 보건복지부령 제373호, 2015. 12. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e3eaffb16514ba67cc2c1eb674ab2d226d077715/kr/%EC%B9%98%EB%A7%A4%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2017-05-30 | 보건복지부령 제497호, 2017. 5. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1f9848e20e9bb4f8495cee18f1aade208ad43ea6/kr/%EC%B9%98%EB%A7%A4%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
