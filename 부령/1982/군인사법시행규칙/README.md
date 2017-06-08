@@ -41,3 +41,4 @@
 | 2016-11-29 | 국방부령 제906호, 2016. 11. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/604fc9330e6a9164726252308d46bdc3b2b249e6/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-11-30 | 국방부령 제907호, 2016. 11. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c8ee4eb1a1fa9e62f7e7bd18b0ed8dd3745281a3/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-12-14 | 국방부령 제911호, 2016. 12. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e30b3bcd9211d8735bfeb7239425cb87a6ecf3ce/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2017-06-08 | 국방부령 제926호, 2017. 6. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b204dfa3ce3e2b9595b08afcd0069ae9315c76c5/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
