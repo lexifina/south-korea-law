@@ -1,0 +1,7 @@
+# 해양수산과학기술 육성법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012896&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-06-28 | 해양수산부령 제243호, 2017. 6. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/16c26b68287cd9259a86c6e20403c34d0bf195de/kr/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9C%A1%EC%84%B1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
