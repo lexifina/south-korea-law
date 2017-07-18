@@ -1,0 +1,7 @@
+# 수자원의 조사ㆍ계획 및 관리에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012900&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-07-18 | 대통령령 제28190호, 2017. 7. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2578a8ef9d7ee0fe0e156054c315413b14da0ed5/kr/%EC%88%98%EC%9E%90%EC%9B%90%EC%9D%98%EC%A1%B0%EC%82%AC%E3%86%8D%EA%B3%84%ED%9A%8D%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
