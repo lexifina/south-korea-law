@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2017-03-30 | 대통령령 제27970호, 2017. 3. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e715d653701ec0988988c1ccfec4069b5b0c47b8/kr/%ED%95%AD%EA%B3%B5%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2017-07-18 | 대통령령 제28194호, 2017. 7. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/137216a3dc5870e96dbe8e0561af79055e2270ab/kr/%ED%95%AD%EA%B3%B5%EC%82%AC%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
