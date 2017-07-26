@@ -1,0 +1,7 @@
+# 소방청과 그 소속기관 직제 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012938&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-07-26 | 행정안전부령 제2호, 2017. 7. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ba2f2b032280f69a0317fd4fec4fd3cd5f8ad8bb/kr/%EC%86%8C%EB%B0%A9%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
