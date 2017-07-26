@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2016-01-25 | 총리령 제1246호, 2016. 1. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0deece58f4c19a731673fb3a331a471dcbadb37e/kr/%EC%A7%80%EC%A7%84%E3%86%8D%ED%99%94%EC%82%B0%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2017-07-26 | 행정안전부령 제1호, 2017. 7. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de08c0729c34accb42d01ff3b746a7503f0e6018/kr/%EC%A7%80%EC%A7%84%E3%86%8D%ED%99%94%EC%82%B0%EC%9E%AC%ED%95%B4%EB%8C%80%EC%B1%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
