@@ -1,0 +1,7 @@
+# 중소벤처기업부와 그 소속기관 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012914&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-07-26 | 대통령령 제28213호, 2017. 7. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/567df21070fa29d9116b98b762a08dd4e03c70e0/kr/%EC%A4%91%EC%86%8C%EB%B2%A4%EC%B2%98%EA%B8%B0%EC%97%85%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
