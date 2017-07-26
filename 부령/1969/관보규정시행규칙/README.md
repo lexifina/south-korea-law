@@ -17,3 +17,4 @@
 | 2011-08-03 | 행정안전부령 제230호, 2011. 8. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/426e7a54b75a6037201c35b34a66de5821e27b2c/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-03-23 | 안전행정부령 제1호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3af791aaada64a9bbabc91db4386d920cb638fb3/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2014-11-19 | 행정자치부령 제1호, 2014. 11. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bd93d15932751ac8855d056f92eb00c105c0a964/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2017-07-26 | 행정안전부령 제1호, 2017. 7. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f6e254ba5aa6305d0bcf057d144f69fbba1b5773/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
