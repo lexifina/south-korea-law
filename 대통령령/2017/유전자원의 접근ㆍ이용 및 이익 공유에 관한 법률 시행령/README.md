@@ -1,0 +1,7 @@
+# 유전자원의 접근ㆍ이용 및 이익 공유에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012974&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-08-17 | 대통령령 제28246호, 2017. 8. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/df1784c78ebf6168483149b19bdf194abb2ee188/kr/%EC%9C%A0%EC%A0%84%EC%9E%90%EC%9B%90%EC%9D%98%EC%A0%91%EA%B7%BC%E3%86%8D%EC%9D%B4%EC%9A%A9%EB%B0%8F%EC%9D%B4%EC%9D%B5%EA%B3%B5%EC%9C%A0%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
