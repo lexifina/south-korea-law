@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2016-08-12 | 국토교통부령 제354호, 2016. 8. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4bf741c4305df72f5aa1b300f55216e54765c044/kr/%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-12-30 | 국토교통부령 제382호, 2016. 12. 30. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de25cebd4653cb9478330501ea7c47d628496fb1/kr/%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2017-10-18 | 국토교통부령 제452호, 2017. 10. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4a0bcb21e9c34e529bd6fe12cff0d878acba5371/kr/%EA%B3%B5%EB%8F%99%EC%A3%BC%ED%83%9D%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
