@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 1984-07-12 | 국회규칙 제29호, 1984. 7. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/47c5dbd4616ef5846cc0e0174bd3b1f748a0b1d2/kr/%EA%B5%AD%ED%9A%8C%EC%B2%AD%EC%9B%90%EC%8B%AC%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
 | 1995-03-18 | 국회규칙 제93호, 1995. 3. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9048fae2c406fad14663d28b0643973b6f3e722f/kr/%EA%B5%AD%ED%9A%8C%EC%B2%AD%EC%9B%90%EC%8B%AC%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
+| 2017-11-24 | 국회규칙 제210호, 2017. 11. 24. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0d98748da406913b2d3d643242b5ce110195cfdb/kr/%EA%B5%AD%ED%9A%8C%EC%B2%AD%EC%9B%90%EC%8B%AC%EC%82%AC%EA%B7%9C%EC%B9%99/%EA%B5%AD%ED%9A%8C%EA%B7%9C%EC%B9%99.md) |
