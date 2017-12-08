@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2016-06-30 | 감사원규칙 제286호, 2016. 6. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/71c9b53afb24e768eeb12a9d4c80571737dbcd0c/kr/%EA%B0%90%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EC%9D%98%EC%9A%B4%EC%98%81%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2017-12-08 | 감사원규칙 제299호, 2017. 12. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/54f06956fe428434e13656d288eddd3e46d87432/kr/%EA%B0%90%EC%82%AC%EC%9C%84%EC%9B%90%ED%9A%8C%EC%9D%98%EC%9A%B4%EC%98%81%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
