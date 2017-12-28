@@ -1,0 +1,7 @@
+# 국제항해선박 등에 대한 해적행위 피해예방에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013034&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-12-28 | 대통령령 제28470호, 2017. 12. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/52d65ddd9d92d917678b4f7fdecfff0ed44388b9/kr/%EA%B5%AD%EC%A0%9C%ED%95%AD%ED%95%B4%EC%84%A0%EB%B0%95%EB%93%B1%EC%97%90%EB%8C%80%ED%95%9C%ED%95%B4%EC%A0%81%ED%96%89%EC%9C%84%ED%94%BC%ED%95%B4%EC%98%88%EB%B0%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
