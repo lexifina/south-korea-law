@@ -24,3 +24,4 @@
 | 2016-04-20 | 교육부령 제96호, 2016. 4. 20. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a6bed3302bf4fcaddde70acddf5fd354697aab46/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2016-08-10 | 교육부령 제106호, 2016. 8. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/83e2e039cd18e3a3bf3e4074f40773f208b8e67c/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2017-07-26 | 교육부령 제135호, 2017. 7. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/718ba9a1cf597ba605ccda8802cb8d42b73cf6d0/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2017-12-29 | 교육부령 제141호, 2017. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5e26d4f69b89dedb5251829424a82d7af1e89d99/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
