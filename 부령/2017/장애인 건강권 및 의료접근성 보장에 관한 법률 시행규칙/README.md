@@ -1,0 +1,7 @@
+# 장애인 건강권 및 의료접근성 보장에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013060&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2017-12-30 | 보건복지부령 제548호, 2017. 12. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e5c96d4c202542e14dddaed90b2056b6548b4ca2/kr/%EC%9E%A5%EC%95%A0%EC%9D%B8%EA%B1%B4%EA%B0%95%EA%B6%8C%EB%B0%8F%EC%9D%98%EB%A3%8C%EC%A0%91%EA%B7%BC%EC%84%B1%EB%B3%B4%EC%9E%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
