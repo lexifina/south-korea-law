@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2012-04-29 | 환경부령 제452호, 2012. 4. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/66415287ef6c148a3603e36d9ad5a71827857d0e/kr/%EC%84%9D%EB%A9%B4%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2013-03-23 | 환경부령 제503호, 2013. 3. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4cd94f84610e8bb176a88a0c2816123e8783c605/kr/%EC%84%9D%EB%A9%B4%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2018-01-01 | 환경부령 제736호, 2017. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f4adc3b4122309ee98534e505a749da66aced160/kr/%EC%84%9D%EB%A9%B4%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
