@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2018-01-01 | 국토교통부령 제466호, 2017. 11. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5adf574ffbeab0204774e65a4479e54848a05538/kr/%EC%A7%80%ED%95%98%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2018-01-18 | 국토교통부령 제483호, 2018. 1. 18. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/59ca0315c9deca6c06e023a2339b01088b29d2f7/kr/%EC%A7%80%ED%95%98%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
