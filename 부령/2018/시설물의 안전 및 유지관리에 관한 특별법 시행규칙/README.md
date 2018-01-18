@@ -1,0 +1,7 @@
+# 시설물의 안전 및 유지관리에 관한 특별법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=007619&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2018-01-18 | 국토교통부령 제483호, 2018. 1. 18. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/95a2cef5518b3a8eb642179ac1694b3c65958cbe/kr/%EC%8B%9C%EC%84%A4%EB%AC%BC%EC%9D%98%EC%95%88%EC%A0%84%EB%B0%8F%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
