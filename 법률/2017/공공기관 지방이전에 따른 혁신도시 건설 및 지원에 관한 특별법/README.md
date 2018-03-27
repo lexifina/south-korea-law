@@ -1,0 +1,7 @@
+# 공공기관 지방이전에 따른 혁신도시 건설 및 지원에 관한 특별법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010372&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2018-03-27 | 법률 제15309호, 2017. 12. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b80ac1b41259ff306596b496859e4acefa732708/kr/%ED%98%81%EC%8B%A0%EB%8F%84%EC%8B%9C%EC%A1%B0%EC%84%B1%EB%B0%8F%EB%B0%9C%EC%A0%84%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
