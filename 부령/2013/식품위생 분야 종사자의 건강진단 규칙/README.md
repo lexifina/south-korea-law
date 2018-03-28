@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2013-03-23 | 총리령 제1015호, 2013. 3. 23. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9b6e59c44d346bdfa0eb80e560fe8b30e2526a21/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B6%84%EC%95%BC%EC%A2%85%EC%82%AC%EC%9E%90%EC%9D%98%EA%B1%B4%EA%B0%95%EC%A7%84%EB%8B%A8%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
+| 2018-03-28 | 총리령 제1444호, 2018. 3. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a45f0f1cf49dcca1616689fbcb37ff5f9a08dbc6/kr/%EC%8B%9D%ED%92%88%EC%9C%84%EC%83%9D%EB%B6%84%EC%95%BC%EC%A2%85%EC%82%AC%EC%9E%90%EC%9D%98%EA%B1%B4%EA%B0%95%EC%A7%84%EB%8B%A8%EA%B7%9C%EC%B9%99/%EC%B4%9D%EB%A6%AC%EB%A0%B9.md) |
