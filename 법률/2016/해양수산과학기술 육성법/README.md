@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2017-06-28 | 법률 제14515호, 2016. 12. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f160f39bd61df7e4d45a5295fe0fe90023a7e3f9/kr/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9C%A1%EC%84%B1%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2018-04-17 | 법률 제15344호, 2018. 1. 16. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c11a9cba771ae8b924b37123bd749c680ce26fd6/kr/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EA%B3%BC%ED%95%99%EA%B8%B0%EC%88%A0%EC%9C%A1%EC%84%B1%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
