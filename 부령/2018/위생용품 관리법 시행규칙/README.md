@@ -1,0 +1,7 @@
+# 위생용품 관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013110&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2018-04-19 | 총리령 제1454호, 2018. 4. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ca541f957b7edf0b31592e180c8d1c376f60579a/kr/%EC%9C%84%EC%83%9D%EC%9A%A9%ED%92%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
