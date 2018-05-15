@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2013-07-01 | 법무부령 제795호, 2013. 6. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/454f657be88ca4ed915cd6005ada5683baea1075/kr/%EB%82%9C%EB%AF%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2018-05-15 | 법무부령 제927호, 2018. 5. 15. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0d42b50d2cf0618a8c3e9711842dd1f0aefcf5fe/kr/%EB%82%9C%EB%AF%BC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
