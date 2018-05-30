@@ -1,0 +1,7 @@
+# 장기요양기관 재무ㆍ회계 규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013107&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2018-05-30 | 보건복지부령 제564호, 2018. 3. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/80e44d1d04f82d11399c9a1ce59a37c8302000ae/kr/%EC%9E%A5%EA%B8%B0%EC%9A%94%EC%96%91%EA%B8%B0%EA%B4%80%EC%9E%AC%EB%AC%B4%E3%86%8D%ED%9A%8C%EA%B3%84%EA%B7%9C%EC%B9%99/%EB%B3%B4%EA%B1%B4%EB%B3%B5%EC%A7%80%EB%B6%80%EB%A0%B9.md) |
