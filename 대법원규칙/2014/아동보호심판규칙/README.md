@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2014-09-29 | 대법원규칙 제2556호, 2014. 9. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f670cf50b28286b3ca50c038345d438d53b3264d/kr/%EC%95%84%EB%8F%99%EB%B3%B4%ED%98%B8%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
 | 2016-11-30 | 대법원규칙 제2689호, 2016. 11. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8b0c7a20f16f5ce5fc2baf6079a642528e3f3e33/kr/%EC%95%84%EB%8F%99%EB%B3%B4%ED%98%B8%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2018-06-20 | 대법원규칙 제2786호, 2018. 4. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/03f02a1786dcaac402ef4ac421062e33636a6b10/kr/%EC%95%84%EB%8F%99%EB%B3%B4%ED%98%B8%EC%8B%AC%ED%8C%90%EA%B7%9C%EC%B9%99/%EB%8C%80%EB%B2%95%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
