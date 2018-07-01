@@ -1,0 +1,7 @@
+# 한국해양진흥공사법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013071&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2018-07-01 | 법률 제15359호, 2018. 1. 16. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4bab2a2d9162e309561a4563cd836961d322c4b5/kr/%ED%95%9C%EA%B5%AD%ED%95%B4%EC%96%91%EC%A7%84%ED%9D%A5%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
