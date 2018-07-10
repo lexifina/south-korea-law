@@ -1,0 +1,7 @@
+# 지방공휴일에 관한 규정
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013154&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2018-07-10 | 대통령령 제29036호, 2018. 7. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/299c34205aaa284ba0a08f9d41ae62426ea91e94/kr/%EC%A7%80%EB%B0%A9%EA%B3%B5%ED%9C%B4%EC%9D%BC%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
