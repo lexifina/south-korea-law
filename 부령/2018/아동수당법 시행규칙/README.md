@@ -1,0 +1,7 @@
+# 아동수당법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013145&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2018-09-01 | 보건복지부령 제578호, 2018. 6. 20. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e9337076bb48f4bcc705b830f38a67b3083be715/kr/%EC%95%84%EB%8F%99%EC%88%98%EB%8B%B9%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
