@@ -1,0 +1,7 @@
+# 공무원 재해보상법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013174&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2018-09-21 | 총리령 제1490호, 2018. 9. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5f0f8bfe36647ef6351fb9f5dc0c956f4adf68a4/kr/%EA%B3%B5%EB%AC%B4%EC%9B%90%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
