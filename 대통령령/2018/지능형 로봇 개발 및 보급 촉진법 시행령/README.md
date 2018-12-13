@@ -1,0 +1,7 @@
+# 지능형 로봇 개발 및 보급 촉진법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013201&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2018-12-13 | 대통령령 제29343호, 2018. 12. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/70c3570279959f3ff03efa0ee3ed10bdbf88ea6c/kr/%EC%A7%80%EB%8A%A5%ED%98%95%EB%A1%9C%EB%B4%87%EA%B0%9C%EB%B0%9C%EB%B0%8F%EB%B3%B4%EA%B8%89%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
