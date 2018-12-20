@@ -90,3 +90,4 @@
 | 2017-11-28 | 보건복지부령 제536호, 2017. 11. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fad0bc6b889e35c3cf900f30601d1841756b0d34/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2018-01-01 | 보건복지부령 제485호, 2017. 3. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/71c90e10bb139ebf287604bd5864883854644da1/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2018-09-28 | 보건복지부령 제596호, 2018. 9. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dc3f715081eb8c362c42ac0c98e534b4688d4897/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2018-12-20 | 보건복지부령 제604호, 2018. 12. 20. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1019aafa43c12b4fa1b621300dd962a21007a232/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
