@@ -1,0 +1,7 @@
+# 생활화학제품 및 살생물제의 안전관리에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013221&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-01-01 | 대통령령 제29412호, 2018. 12. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/99c4687ee2b3d6eae4174df7549772754bddf8e4/kr/%EC%83%9D%ED%99%9C%ED%99%94%ED%95%99%EC%A0%9C%ED%92%88%EB%B0%8F%EC%82%B4%EC%83%9D%EB%AC%BC%EC%A0%9C%EC%9D%98%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
