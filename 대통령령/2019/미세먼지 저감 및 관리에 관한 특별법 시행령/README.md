@@ -1,0 +1,7 @@
+# 미세먼지 저감 및 관리에 관한 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013447&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-02-15 | 대통령령 제29514호, 2019. 2. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9f5105dd457bcb0aa3234fb83169edc0283f5b51/kr/%EB%AF%B8%EC%84%B8%EB%A8%BC%EC%A7%80%EC%A0%80%EA%B0%90%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
