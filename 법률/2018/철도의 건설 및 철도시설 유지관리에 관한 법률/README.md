@@ -1,0 +1,7 @@
+# 철도의 건설 및 철도시설 유지관리에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009847&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-03-14 | 법률 제15460호, 2018. 3. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c178d1bdaaf129c492b96d15ec015327de7d7acd/kr/%EC%B2%A0%EB%8F%84%EC%9D%98%EA%B1%B4%EC%84%A4%EB%B0%8F%EC%B2%A0%EB%8F%84%EC%8B%9C%EC%84%A4%EC%9C%A0%EC%A7%80%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
