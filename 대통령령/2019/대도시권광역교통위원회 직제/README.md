@@ -1,0 +1,7 @@
+# 대도시권광역교통위원회 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013454&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-03-19 | 대통령령 제29635호, 2019. 3. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bb1db894e4c1bd61ed0183deba6799a88615e611/kr/%EB%8C%80%EB%8F%84%EC%8B%9C%EA%B6%8C%EA%B4%91%EC%97%AD%EA%B5%90%ED%86%B5%EC%9C%84%EC%9B%90%ED%9A%8C%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
