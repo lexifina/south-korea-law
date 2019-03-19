@@ -1,0 +1,7 @@
+# 대도시권광역교통위원회 직제 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013455&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-03-19 | 국토교통부령 제608호, 2019. 3. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eb2602e4c244275ccac5ceb62fd9acc3d4b73355/kr/%EB%8C%80%EB%8F%84%EC%8B%9C%EA%B6%8C%EA%B4%91%EC%97%AD%EA%B5%90%ED%86%B5%EC%9C%84%EC%9B%90%ED%9A%8C%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
