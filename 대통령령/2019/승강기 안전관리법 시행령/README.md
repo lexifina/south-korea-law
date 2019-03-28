@@ -1,0 +1,7 @@
+# 승강기 안전관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=004066&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-03-28 | 대통령령 제29498호, 2019. 1. 22. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a3927e005c248a30c4f41af51523ad5faeac1034/kr/%EC%8A%B9%EA%B0%95%EA%B8%B0%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
