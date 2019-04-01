@@ -1,0 +1,7 @@
+# 금융혁신지원 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013456&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-04-01 | 대통령령 제29668호, 2019. 3. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c791a95a1b71b60deadc7480c96f47e7e848f1ee/kr/%EA%B8%88%EC%9C%B5%ED%98%81%EC%8B%A0%EC%A7%80%EC%9B%90%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
