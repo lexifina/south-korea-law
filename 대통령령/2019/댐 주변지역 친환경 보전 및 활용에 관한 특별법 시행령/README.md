@@ -1,0 +1,7 @@
+# 댐 주변지역 친환경 보전 및 활용에 관한 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013490&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-06-13 | 대통령령 제29847호, 2019. 6. 11. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/62e41679c3cccbcd0bee9732e28324b43b3ef60d/kr/%EB%8C%90%EC%A3%BC%EB%B3%80%EC%A7%80%EC%97%AD%EC%B9%9C%ED%99%98%EA%B2%BD%EB%B3%B4%EC%A0%84%EB%B0%8F%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
