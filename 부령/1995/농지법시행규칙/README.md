@@ -44,3 +44,4 @@
 | 2017-01-02 | 농림축산식품부령 제237호, 2017. 1. 2. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f1a02ad956ac599544fb9546415f2175e2ffbf73/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2017-01-19 | 농림축산식품부령 제239호, 2017. 1. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/09efe769efd1fcab1ba005c07fa0daf8632486e2/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2018-05-01 | 농림축산식품부령 제318호, 2018. 5. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/52311d7837b9a2da79e6b05ddcf00d8ff7eb025d/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2019-07-01 | 농림축산식품부령 제370호, 2019. 6. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51a16395b654dcaef00608698af5c9ad53f0892a/kr/%EB%86%8D%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
