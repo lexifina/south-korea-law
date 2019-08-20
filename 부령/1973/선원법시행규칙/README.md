@@ -60,3 +60,4 @@
 | 2017-07-28 | 해양수산부령 제251호, 2017. 7. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a0d00245e34f986eb8087bb2b5203dd5c96b15fe/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2018-05-29 | 해양수산부령 제290호, 2018. 5. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a8a08930ac30b92150ceadd8c2a0ab3bafc3aa9/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-07-16 | 해양수산부령 제337호, 2019. 4. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1214a21df794d01be4dedd4a3a18c02e093a7b0f/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2019-08-20 | 해양수산부령 제366호, 2019. 8. 20. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3487b388f4456906e6075a8923894c96d241d687/kr/%EC%84%A0%EC%9B%90%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
