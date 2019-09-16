@@ -1,0 +1,7 @@
+# 주식ㆍ사채 등의 전자등록에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013496&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-09-16 | 대통령령 제29892호, 2019. 6. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fe7429871f8f4775e29674d6cf765332bb4cb081/kr/%EC%A3%BC%EC%8B%9D%E3%86%8D%EC%82%AC%EC%B1%84%EB%93%B1%EC%9D%98%EC%A0%84%EC%9E%90%EB%93%B1%EB%A1%9D%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
