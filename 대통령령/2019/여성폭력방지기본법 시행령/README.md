@@ -1,0 +1,7 @@
+# 여성폭력방지기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013630&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2019-12-25 | 대통령령 제30260호, 2019. 12. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c0641a863368f9d42cac2d70770151c14d6ade43/kr/%EC%97%AC%EC%84%B1%ED%8F%AD%EB%A0%A5%EB%B0%A9%EC%A7%80%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
