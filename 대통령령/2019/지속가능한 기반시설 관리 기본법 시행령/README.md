@@ -1,0 +1,7 @@
+# 지속가능한 기반시설 관리 기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013638&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-01-01 | 대통령령 제30301호, 2019. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b35f32fb1d7e400fc3fd6a1872693c1129d0e099/kr/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B8%B0%EB%B0%98%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
