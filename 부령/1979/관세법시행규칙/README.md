@@ -139,3 +139,4 @@
 | 2019-08-02 | 기획재정부령 제744호, 2019. 8. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/593f1906bd06e8d0d3b7c43f9906f4abe1ea897c/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-09-01 | 기획재정부령 제748호, 2019. 8. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/953671a3074699b34793ece448735cf0cee7c515/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-12-03 | 기획재정부령 제756호, 2019. 12. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/683be85e3ea9bf415eed0507122821458dc246de/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2020-01-01 | 기획재정부령 제758호, 2019. 12. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51b645ebbc79b791b8880ab965744c84d158b4b4/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
