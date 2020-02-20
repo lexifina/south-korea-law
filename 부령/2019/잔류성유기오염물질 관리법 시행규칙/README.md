@@ -1,0 +1,7 @@
+# 잔류성유기오염물질 관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010642&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-02-20 | 환경부령 제805호, 2019. 4. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2e6b043c3fda6dcc0a0403e9934c821ed7e4ca18/kr/%EC%9E%94%EB%A5%98%EC%84%B1%EC%98%A4%EC%97%BC%EB%AC%BC%EC%A7%88%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
