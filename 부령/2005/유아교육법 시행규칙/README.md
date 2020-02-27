@@ -23,3 +23,4 @@
 | 2015-12-31 | 교육부령 제88호, 2015. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7556f59d77a8711633d69c6f3cbfc0d2403b5c6d/kr/%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2017-12-29 | 교육부령 제142호, 2017. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e7cd2ff5c4159ec5b2ef9f8585799cedbf2be6d6/kr/%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-08-06 | 교육부령 제189호, 2019. 8. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/85073758745e46aef185687658d38efa351f59ce/kr/%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2020-02-27 | 교육부령 제200호, 2020. 2. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6529daeddf3c014381a45151327fd1639234b9be/kr/%EC%9C%A0%EC%95%84%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
