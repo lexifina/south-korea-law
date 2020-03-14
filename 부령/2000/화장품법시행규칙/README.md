@@ -36,3 +36,4 @@
 | 2019-10-15 | 총리령 제1566호, 2019. 10. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6fa968198016c060ed5f9df628a44c89d7bc28ce/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-12-12 | 총리령 제1577호, 2019. 12. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/259a4312a98e828b3ee88d6cf56ab0487bc087c6/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2020-01-22 | 총리령 제1592호, 2020. 1. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bca028b7d97e67243cd71faa73fc7e54ab172046/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2020-03-14 | 총리령 제1603호, 2020. 3. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bd6384b393aa4d68d8fcc635e0bf8af70b6af530/kr/%ED%99%94%EC%9E%A5%ED%92%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
