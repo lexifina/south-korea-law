@@ -73,3 +73,4 @@
 | 2020-02-09 | 대통령령 제30372호, 2020. 1. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b1ad95ae80c42c2e1cb567a3caebcacf3a4c78e4/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2020-03-03 | 대통령령 제30509호, 2020. 3. 3. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2408d281761553e589112f2a39df84dc3deee6ca/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2020-03-03 | 대통령령 제30510호, 2020. 3. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/47931039507c204b63b73c208bc242b48bbc7676/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2020-03-24 | 대통령령 제30545호, 2020. 3. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7891000a5ff1aabce2a572941f7b5b7140e042e3/kr/%EC%95%BD%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
