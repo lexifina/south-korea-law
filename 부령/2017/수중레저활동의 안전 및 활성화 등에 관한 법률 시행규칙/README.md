@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2017-05-30 | 해양수산부령 제232호, 2017. 5. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8d0749ae10c2ff26267fce93bf388713fcb0fb4e/kr/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EC%9D%98%EC%95%88%EC%A0%84%EB%B0%8F%ED%99%9C%EC%84%B1%ED%99%94%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2020-03-27 | 해양수산부령 제398호, 2020. 3. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ac06d8fc119b397dcc234eb330c220848eff1f14/kr/%EC%88%98%EC%A4%91%EB%A0%88%EC%A0%80%ED%99%9C%EB%8F%99%EC%9D%98%EC%95%88%EC%A0%84%EB%B0%8F%ED%99%9C%EC%84%B1%ED%99%94%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
