@@ -71,3 +71,4 @@
 | 2018-12-31 | 산업통상자원부령 제323호, 2018. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5d13fe6564ced545c8aec8b382e545cc6848ee59/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-06-10 | 산업통상자원부령 제337호, 2019. 6. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2c853b423308401bced5646271d7d26bbff4b26b/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-07-09 | 산업통상자원부령 제339호, 2019. 6. 14. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ed31950f8a037ad87d8bc8bfa3e2fce101252502/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2020-03-30 | 산업통상자원부령 제368호, 2020. 3. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5a562d1bc2a0e5f5bd62d7c33fed2c4387c8a3bb/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
