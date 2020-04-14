@@ -17,3 +17,4 @@
 | 2014-10-31 | 기획재정부령 제438호, 2014. 10. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9c710240090625ddbb1cb450bdc1a25725f4981f/kr/%EA%B4%80%EC%84%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2015-03-06 | 기획재정부령 제476호, 2015. 3. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/042ecad90b97f0c71fa287fc8aaa9548e7dff2c7/kr/%EA%B4%80%EC%84%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2017-07-01 | 기획재정부령 제608호, 2017. 3. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f1ea4e3ff27f47a13cb05674bb39bf54f460a7af/kr/%EA%B4%80%EC%84%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2020-04-14 | 기획재정부령 제790호, 2020. 4. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/11b42780b7ec934cf3ea8d35c68f0fd4f8c68c4f/kr/%EA%B4%80%EC%84%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
