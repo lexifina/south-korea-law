@@ -1,0 +1,7 @@
+# 기계설비법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013740&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-04-18 | 국토교통부령 제717호, 2020. 4. 17. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3f40e7c000241339f06658380c6a4b8eb0ece4ef/kr/%EA%B8%B0%EA%B3%84%EC%84%A4%EB%B9%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
