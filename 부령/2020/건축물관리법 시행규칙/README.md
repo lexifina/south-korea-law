@@ -1,0 +1,7 @@
+# 건축물관리법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013747&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-05-01 | 국토교통부령 제722호, 2020. 5. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0fd8f1f1da950a33436236768469e85df98bfe0a/kr/%EA%B1%B4%EC%B6%95%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
