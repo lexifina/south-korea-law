@@ -1,0 +1,7 @@
+# 드론 활용의 촉진 및 기반조성에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013743&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-05-01 | 대통령령 제30647호, 2020. 4. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6378522ea0eb7c616ba0cb8567551de2e964df96/kr/%EB%93%9C%EB%A1%A0%ED%99%9C%EC%9A%A9%EC%9D%98%EC%B4%89%EC%A7%84%EB%B0%8F%EA%B8%B0%EB%B0%98%EC%A1%B0%EC%84%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
