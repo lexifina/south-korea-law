@@ -1,0 +1,7 @@
+# 체외진단의료기기법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013481&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-05-01 | 법률 제16433호, 2019. 4. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/29c69c39bb374c8e57c9cbd85626437fc2439013/kr/%EC%B2%B4%EC%99%B8%EC%A7%84%EB%8B%A8%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
