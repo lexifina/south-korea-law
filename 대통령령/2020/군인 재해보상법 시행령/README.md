@@ -1,0 +1,7 @@
+# 군인 재해보상법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013791&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-06-11 | 대통령령 제30760호, 2020. 6. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/32ec3092b2c84593dc8b7ddbbee1404ff8043a5c/kr/%EA%B5%B0%EC%9D%B8%EC%9E%AC%ED%95%B4%EB%B3%B4%EC%83%81%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
