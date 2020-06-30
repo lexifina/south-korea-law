@@ -72,3 +72,4 @@
 | 2018-06-11 | 국방부령 제963호, 2018. 6. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/99c95bfc6de064b015d7bc566cff166d8a7934ea/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-02-27 | 국방부령 제978호, 2019. 2. 27. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eefa2b5688dafbc8d4a634b974df86b728e8e367/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2020-01-07 | 국방부령 제1006호, 2020. 1. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/787d343a3c7a0619385f928972d2f5b65d31d932/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2020-06-30 | 국방부령 제1027호, 2020. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8bf6320ce05c435d9adc7bbcc48692597a98adc1/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
