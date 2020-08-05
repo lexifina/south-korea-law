@@ -1,0 +1,7 @@
+# 전자장치 부착 등에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=010834&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-08-05 | 대통령령 제30908호, 2020. 8. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/92181e7ac0d41643c976f4ca3cead026f1f3c0c2/kr/%EC%A0%84%EC%9E%90%EC%9E%A5%EC%B9%98%EB%B6%80%EC%B0%A9%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
