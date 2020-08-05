@@ -1,0 +1,7 @@
+# 청년기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013822&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-08-05 | 대통령령 제30901호, 2020. 8. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7672a9c9ad74130db82c9eab15e1580fc999bb63/kr/%EC%B2%AD%EB%85%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
