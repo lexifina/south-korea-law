@@ -1,0 +1,7 @@
+# 양식산업발전법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013846&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-08-28 | 대통령령 제30977호, 2020. 8. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e6afbf37096e47b8377123072e90359ff0c96db8/kr/%EC%96%91%EC%8B%9D%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
