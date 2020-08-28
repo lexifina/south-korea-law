@@ -1,0 +1,7 @@
+# 양식산업발전법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013851&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-08-28 | 해양수산부령 제432호, 2020. 8. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2dc0831fbb22814d87cab877e86e307346cb4326/kr/%EC%96%91%EC%8B%9D%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
