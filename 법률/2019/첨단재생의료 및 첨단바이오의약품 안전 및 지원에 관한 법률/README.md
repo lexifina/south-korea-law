@@ -1,0 +1,7 @@
+# 첨단재생의료 및 첨단바이오의약품 안전 및 지원에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013572&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-08-28 | 법률 제16556호, 2019. 8. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ebc3570e4e52043c2bc7faa826a16f2dbc04332f/kr/%EC%B2%A8%EB%8B%A8%EC%9E%AC%EC%83%9D%EC%9D%98%EB%A3%8C%EB%B0%8F%EC%B2%A8%EB%8B%A8%EB%B0%94%EC%9D%B4%EC%98%A4%EC%9D%98%EC%95%BD%ED%92%88%EC%95%88%EC%A0%84%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
