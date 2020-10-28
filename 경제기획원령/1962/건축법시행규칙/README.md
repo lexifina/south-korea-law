@@ -87,3 +87,4 @@
 | 2019-11-18 | 국토교통부령 제671호, 2019. 11. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7aaa14828beb4b739a49363f1d5f09db3bbd9b26/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2020-03-02 | 국토교통부령 제704호, 2020. 3. 2. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/446279ae61545bd18131a86d7847ffcd6a50e6c6/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2020-05-01 | 국토교통부령 제722호, 2020. 5. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/747e3c15b7c41488d7c14cca0f11b29e81585c13/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2020-10-28 | 국토교통부령 제774호, 2020. 10. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/25da863f55b4aca807bb1985d92ef764de8bab94/kr/%EA%B1%B4%EC%B6%95%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
