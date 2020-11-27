@@ -1,0 +1,7 @@
+# 어린이안전관리에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013890&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-11-27 | 대통령령 제31175호, 2020. 11. 24. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4bb75541109490fe38ad3ff6b13272850654fc9d/kr/%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
