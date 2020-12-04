@@ -1,0 +1,7 @@
+# 해양폐기물 및 해양오염퇴적물 관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013903&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-12-04 | 대통령령 제31212호, 2020. 12. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/048e4b9b32901d60b9b9061e67f67d28dce6e701/kr/%ED%95%B4%EC%96%91%ED%8F%90%EA%B8%B0%EB%AC%BC%EB%B0%8F%ED%95%B4%EC%96%91%EC%98%A4%EC%97%BC%ED%87%B4%EC%A0%81%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
