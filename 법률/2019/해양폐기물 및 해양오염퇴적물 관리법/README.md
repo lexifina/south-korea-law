@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2020-12-04 | 법률 제16699호, 2019. 12. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f6d3b5013c6ee3a715e4a373826ae41054503c48/kr/%ED%95%B4%EC%96%91%ED%8F%90%EA%B8%B0%EB%AC%BC%EB%B0%8F%ED%95%B4%EC%96%91%EC%98%A4%EC%97%BC%ED%87%B4%EC%A0%81%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2020-12-04 | 법률 제17110호, 2020. 3. 24. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/64758fe6fd47f47e965f5b5e59c54bcba2353815/kr/%ED%95%B4%EC%96%91%ED%8F%90%EA%B8%B0%EB%AC%BC%EB%B0%8F%ED%95%B4%EC%96%91%EC%98%A4%EC%97%BC%ED%87%B4%EC%A0%81%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
