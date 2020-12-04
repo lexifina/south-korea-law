@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2020-05-01 | 대통령령 제30645호, 2020. 4. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/57563e87132eae1e64d23a8fee371a634bdb8894/kr/%EA%B1%B4%EC%B6%95%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2020-12-04 | 대통령령 제31194호, 2020. 12. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/92e841e5a967de5780c51a245816f1de595ddc14/kr/%EA%B1%B4%EC%B6%95%EB%AC%BC%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
