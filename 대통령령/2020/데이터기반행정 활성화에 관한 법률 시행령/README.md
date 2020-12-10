@@ -1,0 +1,7 @@
+# 데이터기반행정 활성화에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013909&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2020-12-10 | 대통령령 제31226호, 2020. 12. 8. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2671cd21075d4350a3415e4d0de9f3d59a7c52f6/kr/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5%EB%B0%8F%EB%8D%B0%EC%9D%B4%ED%84%B0%EA%B8%B0%EB%B0%98%ED%96%89%EC%A0%95%ED%99%9C%EC%84%B1%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
