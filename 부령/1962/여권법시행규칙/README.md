@@ -64,3 +64,4 @@
 | 2018-09-28 | 외교부령 제57호, 2018. 9. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/86fcd87a77cb3223453d213cfc4941726c050fda/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-06-12 | 외교부령 제67호, 2019. 6. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cbc29cced2e1a4175c13b755660ef9c8896a1ec3/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-12-05 | 외교부령 제73호, 2019. 12. 5. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/638b90a40a521013703864bf178bf55ff30e4e2b/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2020-12-21 | 외교부령 제86호, 2020. 12. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/be9c64fd1d04cf7c2852c4e5afba3de50ed29ee6/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
