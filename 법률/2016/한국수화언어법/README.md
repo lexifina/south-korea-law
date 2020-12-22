@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2016-08-04 | 법률 제13978호, 2016. 2. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ab7022a914c1c10fa1fd6487a7ce53c3b959710b/kr/%ED%95%9C%EA%B5%AD%EC%88%98%ED%99%94%EC%96%B8%EC%96%B4%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2020-12-22 | 법률 제17722호, 2020. 12. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5f192b204c1d7e6af330b3c834861dd1556ef65c/kr/%ED%95%9C%EA%B5%AD%EC%88%98%ED%99%94%EC%96%B8%EC%96%B4%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
