@@ -108,3 +108,4 @@
 | 2020-01-01 | 행정안전부령 제152호, 2019. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2b86714425fd6a2ace40560a5cede5bf88bacab4/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2020-08-18 | 행정안전부령 제197호, 2020. 8. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/759f49defeaf390c9f3491923af7c8cb014c7c2a/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2020-08-20 | 행정안전부령 제196호, 2020. 8. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c047c234014636a1e157eae80c27bcb6a4dfcbb7/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-01-01 | 행정안전부령 제228호, 2020. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0b86d9a1d6b78bd2b216b55c8e0843b72b281063/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
