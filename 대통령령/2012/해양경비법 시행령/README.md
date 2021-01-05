@@ -12,3 +12,4 @@
 | 2017-07-26 | 대통령령 제28217호, 2017. 7. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/624675991cc4840fce95509f306675bf640417b9/kr/%ED%95%B4%EC%96%91%EA%B2%BD%EB%B9%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2017-10-19 | 대통령령 제28344호, 2017. 9. 26. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/12f534700622a1e48897d5ae1053c51ac81dc6b8/kr/%ED%95%B4%EC%96%91%EA%B2%BD%EB%B9%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2020-03-04 | 대통령령 제30508호, 2020. 3. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4566a29a80eaf698e22ea0e93bdc8dbedd1f2ccd/kr/%ED%95%B4%EC%96%91%EA%B2%BD%EB%B9%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2021-01-05 | 대통령령 제31380호, 2021. 1. 5. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/57ac9351f1135107d683e93d03ed48402943dd9c/kr/%ED%95%B4%EC%96%91%EA%B2%BD%EB%B9%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
