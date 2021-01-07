@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2018-12-27 | 행정안전부령 제86호, 2018. 12. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/be6684a0168480cfd2f2408b519a7ac1bfe35286/kr/%EC%86%8C%EB%B0%A9%EC%9E%A5%EB%B9%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-01-07 | 행정안전부령 제234호, 2021. 1. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/46773556829dd649d71e9b531e31ecad68f8aab9/kr/%EC%86%8C%EB%B0%A9%EC%9E%A5%EB%B9%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
