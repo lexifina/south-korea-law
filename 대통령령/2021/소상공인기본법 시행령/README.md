@@ -1,0 +1,7 @@
+# 소상공인기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014004&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2021-02-05 | 대통령령 제31429호, 2021. 2. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d88041cc8348387bdb89a09fff4d02facc15037d/kr/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
