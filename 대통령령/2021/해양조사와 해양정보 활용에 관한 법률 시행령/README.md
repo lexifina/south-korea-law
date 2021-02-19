@@ -1,0 +1,7 @@
+# 해양조사와 해양정보 활용에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014018&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2021-02-19 | 대통령령 제31438호, 2021. 2. 9. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5ed2d6fe345d0346bc1e1073717c5e328e56318f/kr/%ED%95%B4%EC%96%91%EC%A1%B0%EC%82%AC%EC%99%80%ED%95%B4%EC%96%91%EC%A0%95%EB%B3%B4%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
