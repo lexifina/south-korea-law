@@ -1,0 +1,7 @@
+# 해양치유자원의 관리 및 활용에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013688&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2021-02-19 | 법률 제17064호, 2020. 2. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c44025ea5cc07aaab24e12da4dcf7f3f6409c47e/kr/%ED%95%B4%EC%96%91%EC%B9%98%EC%9C%A0%EC%9E%90%EC%9B%90%EC%9D%98%EA%B4%80%EB%A6%AC%EB%B0%8F%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
