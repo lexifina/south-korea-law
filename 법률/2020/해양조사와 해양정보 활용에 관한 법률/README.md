@@ -1,0 +1,7 @@
+# 해양조사와 해양정보 활용에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=013687&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2021-02-19 | 법률 제17063호, 2020. 2. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1613ab25a715252df6041e09ebef99359dc971f3/kr/%ED%95%B4%EC%96%91%EC%A1%B0%EC%82%AC%EC%99%80%ED%95%B4%EC%96%91%EC%A0%95%EB%B3%B4%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
