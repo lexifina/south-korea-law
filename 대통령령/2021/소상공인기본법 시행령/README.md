@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2021-02-05 | 대통령령 제31429호, 2021. 2. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d88041cc8348387bdb89a09fff4d02facc15037d/kr/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2021-03-09 | 대통령령 제31532호, 2021. 3. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8d42df4519d35c7487a3f37338e6b504ed43444e/kr/%EC%86%8C%EC%83%81%EA%B3%B5%EC%9D%B8%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
