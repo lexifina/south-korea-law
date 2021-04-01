@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2017-01-07 | 산업통상자원부령 제235호, 2017. 1. 6. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3b4bfc343a4f1d200fc5596b2dc7a030a7b043d2/kr/%EA%B4%91%EC%82%B0%EC%95%88%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-04-01 | 산업통상자원부령 제415호, 2021. 4. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ce593b7e958dbb94c98db6b355bea3732738404/kr/%EA%B4%91%EC%82%B0%EC%95%88%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
