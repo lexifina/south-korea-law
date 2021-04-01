@@ -1,0 +1,7 @@
+# 전기안전관리법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014047&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2021-04-01 | 대통령령 제31576호, 2021. 3. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/81a319e6bc9734e04e773c1997585128fbd14fcd/kr/%EC%A0%84%EA%B8%B0%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
