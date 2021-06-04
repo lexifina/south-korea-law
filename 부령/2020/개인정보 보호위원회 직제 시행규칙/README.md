@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2020-08-05 | 총리령 제1637호, 2020. 8. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/903f7e55bc482338796b7676cd7a3906f690c467/kr/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EC%9C%84%EC%9B%90%ED%9A%8C%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-06-04 | 총리령 제1704호, 2021. 6. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/12b288189bee63617d75ef1a86c6d1d366c7e522/kr/%EA%B0%9C%EC%9D%B8%EC%A0%95%EB%B3%B4%EB%B3%B4%ED%98%B8%EC%9C%84%EC%9B%90%ED%9A%8C%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
