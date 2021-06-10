@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2020-12-10 | 대통령령 제31220호, 2020. 12. 8. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a3cc9ebec62518b9908b4a6beac61a6ae16daea3/kr/%EC%A7%80%EB%8A%A5%EC%A0%95%EB%B3%B4%ED%99%94%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2021-06-10 | 대통령령 제31763호, 2021. 6. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7d64674ab92b073969359362556b1b92f8336ca2/kr/%EC%A7%80%EB%8A%A5%EC%A0%95%EB%B3%B4%ED%99%94%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
