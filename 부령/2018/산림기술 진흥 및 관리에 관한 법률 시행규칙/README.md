@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2018-11-29 | 농림축산식품부령 제344호, 2018. 11. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4beccbb0796b2749cbf349fc87fa081a21e2959d/kr/%EC%82%B0%EB%A6%BC%EA%B8%B0%EC%88%A0%EC%A7%84%ED%9D%A5%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-06-14 | 농림축산식품부령 제481호, 2021. 6. 14. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f62e14283b6f73b13eec63c057caf91b41cf3e98/kr/%EC%82%B0%EB%A6%BC%EA%B8%B0%EC%88%A0%EC%A7%84%ED%9D%A5%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
