@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2016-06-30 | 국방부령 제898호, 2016. 6. 28. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8bc4a49066d976c7fd424d848c5e77eca4a64052/kr/%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-06-23 | 국방부령 제1055호, 2021. 6. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d6b9001080a0514d55351b47e829adbdc38d9fd7/kr/%EB%B0%A9%EC%9C%84%EC%82%B0%EC%97%85%EA%B8%B0%EC%88%A0%EB%B3%B4%ED%98%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
