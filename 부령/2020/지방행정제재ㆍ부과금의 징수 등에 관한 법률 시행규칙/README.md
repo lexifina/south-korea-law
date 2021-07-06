@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2020-03-24 | 행정안전부령 제175호, 2020. 3. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fdcbe9d2e05eeb047daf043276496148f9bcff29/kr/%EC%A7%80%EB%B0%A9%ED%96%89%EC%A0%95%EC%A0%9C%EC%9E%AC%E3%86%8D%EB%B6%80%EA%B3%BC%EA%B8%88%EC%9D%98%EC%A7%95%EC%88%98%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-07-06 | 행정안전부령 제266호, 2021. 7. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6b0f789b71793337897d69f3d4b4037d7f3e13b3/kr/%EC%A7%80%EB%B0%A9%ED%96%89%EC%A0%95%EC%A0%9C%EC%9E%AC%E3%86%8D%EB%B6%80%EA%B3%BC%EA%B8%88%EC%9D%98%EC%A7%95%EC%88%98%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
