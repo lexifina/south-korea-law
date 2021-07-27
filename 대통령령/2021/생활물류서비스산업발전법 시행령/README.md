@@ -1,0 +1,7 @@
+# 생활물류서비스산업발전법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014130&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2021-07-27 | 대통령령 제31923호, 2021. 7. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/33839d21a997f8445e4f87b42fc3e1bc44f5a379/kr/%EC%83%9D%ED%99%9C%EB%AC%BC%EB%A5%98%EC%84%9C%EB%B9%84%EC%8A%A4%EC%82%B0%EC%97%85%EB%B0%9C%EC%A0%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
