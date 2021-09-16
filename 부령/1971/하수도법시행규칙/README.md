@@ -47,3 +47,4 @@
 | 2020-02-24 | 환경부령 제851호, 2020. 2. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5669a12551bfd9485eb16eb6660ae0443fb4ee89/kr/%ED%95%98%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2021-02-01 | 환경부령 제902호, 2021. 2. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f57c41c8b1d862e3d246a37cfd4964729b97f219/kr/%ED%95%98%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2021-07-13 | 환경부령 제930호, 2021. 7. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3caf5842eba476e18e31e8ce69e32c95a390add9/kr/%ED%95%98%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-09-16 | 환경부령 제942호, 2021. 9. 16. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d3acdcdb17046d071e61804ba8fd549191293ff8/kr/%ED%95%98%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
