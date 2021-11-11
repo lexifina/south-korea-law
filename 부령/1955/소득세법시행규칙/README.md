@@ -126,3 +126,4 @@
 | 2021-03-16 | 기획재정부령 제848호, 2021. 3. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a5e8f3fc8b73ae2e31447e07525deb1d438b775b/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2021-07-01 | 기획재정부령 제855호, 2021. 5. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/21d639814830c5150bdd6e5956e78f32c9aad0ca/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2021-10-28 | 기획재정부령 제867호, 2021. 10. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0dcd040488ecd089cd769c2a289e47faa2acd9c4/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-11-11 | 기획재정부령 제869호, 2021. 11. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f20b412cb4eef17f26a53e1ff195390734667713/kr/%EC%86%8C%EB%93%9D%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
