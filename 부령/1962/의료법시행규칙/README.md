@@ -101,3 +101,4 @@
 | 2020-09-12 | 보건복지부령 제749호, 2020. 9. 11. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e78c4ac53aa99acc3bf4ff03e36f3733d8f5f1ff/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2021-03-01 | 보건복지부령 제511호, 2017. 8. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ffd993851f054a4e81ed6096ba3ac4d75e3f8055/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2021-06-30 | 보건복지부령 제809호, 2021. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c4b36802646818424277580e737afde73e585c23/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2021-12-31 | 보건복지부령 제851호, 2021. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a90e28de9aa2e38eb4e9133cd9a593822737afb7/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
