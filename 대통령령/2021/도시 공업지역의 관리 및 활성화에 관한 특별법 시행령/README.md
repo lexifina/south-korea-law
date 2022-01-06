@@ -1,0 +1,7 @@
+# 도시 공업지역의 관리 및 활성화에 관한 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014203&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2022-01-06 | 대통령령 제32239호, 2021. 12. 21. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bf3c3771c8d7a60dcac0ad0e224a6f43834a1b5b/kr/%EB%8F%84%EC%8B%9C%EA%B3%B5%EC%97%85%EC%A7%80%EC%97%AD%EC%9D%98%EA%B4%80%EB%A6%AC%EB%B0%8F%ED%99%9C%EC%84%B1%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
