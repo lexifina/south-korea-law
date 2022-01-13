@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2020-08-05 | 법률 제16956호, 2020. 2. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/749e13a050261ae5e99dc7c42000ce7584846070/kr/%EC%B2%AD%EB%85%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2022-01-13 | 법률 제17893호, 2021. 1. 12. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c33370ce68782f4a8a63ca7927dc9b92c059f957/kr/%EC%B2%AD%EB%85%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
