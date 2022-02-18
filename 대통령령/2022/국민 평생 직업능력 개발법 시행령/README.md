@@ -1,0 +1,7 @@
+# 국민 평생 직업능력 개발법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003069&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2022-02-18 | 대통령령 제32447호, 2022. 2. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0adbc47f9f39b38f913c03bea9f4270d44e6b525/kr/%EA%B5%AD%EB%AF%BC%ED%8F%89%EC%83%9D%EC%A7%81%EC%97%85%EB%8A%A5%EB%A0%A5%EA%B0%9C%EB%B0%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
