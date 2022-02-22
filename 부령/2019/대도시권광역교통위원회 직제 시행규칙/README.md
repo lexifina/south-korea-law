@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2019-03-19 | 국토교통부령 제608호, 2019. 3. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eb2602e4c244275ccac5ceb62fd9acc3d4b73355/kr/%EB%8C%80%EB%8F%84%EC%8B%9C%EA%B6%8C%EA%B4%91%EC%97%AD%EA%B5%90%ED%86%B5%EC%9C%84%EC%9B%90%ED%9A%8C%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-06-28 | 국토교통부령 제631호, 2019. 6. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3726d9119a10b6662ff540a63d1ff613ba79574f/kr/%EB%8C%80%EB%8F%84%EC%8B%9C%EA%B6%8C%EA%B4%91%EC%97%AD%EA%B5%90%ED%86%B5%EC%9C%84%EC%9B%90%ED%9A%8C%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2022-02-22 | 국토교통부령 제1110호, 2022. 2. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ef6a6a7d2fe4f05dad09bb7f9cae6962b0d0097c/kr/%EB%8C%80%EB%8F%84%EC%8B%9C%EA%B6%8C%EA%B4%91%EC%97%AD%EA%B5%90%ED%86%B5%EC%9C%84%EC%9B%90%ED%9A%8C%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
