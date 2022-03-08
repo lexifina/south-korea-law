@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2022-01-01 | 대통령령 제32297호, 2021. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fdb28f47977ef11f9aae6c271633525071fb5ef6/kr/%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EC%9D%98%EC%9B%90%EC%82%B0%EC%A7%80%ED%91%9C%EC%8B%9C%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2022-03-08 | 대통령령 제32528호, 2022. 3. 8. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/72282afeb69b5367425e814e6031fabae219e206/kr/%EB%86%8D%EC%88%98%EC%82%B0%EB%AC%BC%EC%9D%98%EC%9B%90%EC%82%B0%EC%A7%80%ED%91%9C%EC%8B%9C%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
