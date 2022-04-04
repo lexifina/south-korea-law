@@ -1,0 +1,7 @@
+# 감사원 운영규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=008774&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2022-04-04 | 감사원규칙 제348호, 2022. 4. 4. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2cda6da1e7845deee596a7d8ef092729525bab53/kr/%EA%B0%90%EC%82%AC%EC%9B%90%EC%9A%B4%EC%98%81%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
