@@ -1,0 +1,7 @@
+# 비상대비에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003706&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2022-07-05 | 대통령령 제32753호, 2022. 7. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c517629d502b58fc5b33f6cd3695bbc223a4b101/kr/%EB%B9%84%EC%83%81%EB%8C%80%EB%B9%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
