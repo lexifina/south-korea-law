@@ -1,0 +1,7 @@
+# 지속가능발전 기본법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014306&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2022-07-05 | 대통령령 제32764호, 2022. 7. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/43adab9a5f2a21f1b57f5e922073622d53c1a2c7/kr/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%EB%B0%9C%EC%A0%84%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9%28%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9%29.md) |
