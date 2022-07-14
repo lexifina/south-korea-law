@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2022-04-04 | 감사원규칙 제347호, 2022. 4. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7b015888159e11d2921b7766a4f07d8c08191d83/kr/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B0%90%EC%82%AC%EC%82%AC%EB%AC%B4%EC%B2%98%EB%A6%AC%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
+| 2022-07-14 | 감사원규칙 제356호, 2022. 7. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/abef019cbed6674c7bd7029f8675cb684894ba04/kr/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B0%90%EC%82%AC%EC%82%AC%EB%AC%B4%EC%B2%98%EB%A6%AC%EA%B7%9C%EC%B9%99/%EA%B0%90%EC%82%AC%EC%9B%90%EA%B7%9C%EC%B9%99.md) |
