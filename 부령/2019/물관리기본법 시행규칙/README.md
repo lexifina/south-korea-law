@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2019-06-13 | 환경부령 제809호, 2019. 6. 12. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/13e6506c382043e4fcad3f077dc9a99eb37a4f9e/kr/%EB%AC%BC%EA%B4%80%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2022-07-19 | 환경부령 제995호, 2022. 7. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/faa43ae34aa344586291cf34ab644e4695547aa0/kr/%EB%AC%BC%EA%B4%80%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
