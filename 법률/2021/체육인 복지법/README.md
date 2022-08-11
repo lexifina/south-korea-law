@@ -1,0 +1,7 @@
+# 체육인 복지법
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014136&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2022-08-11 | 법률 제18381호, 2021. 8. 10. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fa6dd39cd6d2ef4ffca6c806de274a92362ccc92/kr/%EC%B2%B4%EC%9C%A1%EC%9D%B8%EB%B3%B5%EC%A7%80%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
