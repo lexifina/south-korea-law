@@ -151,3 +151,4 @@
 | 2022-01-01 | 기획재정부령 제881호, 2021. 12. 31. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/012cf2af05e25f27a5ae31a2821c2adc14059634/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-03-18 | 기획재정부령 제895호, 2022. 3. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/34b239a048f2c8bdbbe1326f1bf642711c3b96fd/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-07-28 | 기획재정부령 제929호, 2022. 7. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/933726ac521e444b99c6f83675f80676ce7c97ff/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2022-09-06 | 기획재정부령 제933호, 2022. 9. 6. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bf3c8c219c7b5c3fa3862edab1a95eac14eca7b6/kr/%EA%B4%80%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
