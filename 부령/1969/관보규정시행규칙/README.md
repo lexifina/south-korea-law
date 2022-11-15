@@ -19,3 +19,4 @@
 | 2014-11-19 | 행정자치부령 제1호, 2014. 11. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bd93d15932751ac8855d056f92eb00c105c0a964/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2017-07-26 | 행정안전부령 제1호, 2017. 7. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f6e254ba5aa6305d0bcf057d144f69fbba1b5773/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2019-09-02 | 행정안전부령 제135호, 2019. 9. 2. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8399a7a31f1b6a4e68f6296634d013362d8e4892/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2022-11-15 | 행정안전부령 제358호, 2022. 11. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/915353b10c0bdc535c9f25ae03fd3199aa1adf7d/kr/%EA%B4%80%EB%B3%B4%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
