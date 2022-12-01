@@ -1,0 +1,7 @@
+# 소방시설 설치 및 관리에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009730&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2022-12-01 | 행정안전부령 제360호, 2022. 12. 1. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/09ea942a7d4a6c170e0ab6b340aa338932f000d0/kr/%EC%86%8C%EB%B0%A9%EC%8B%9C%EC%84%A4%EC%84%A4%EC%B9%98%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
