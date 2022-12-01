@@ -1,0 +1,7 @@
+# 소방시설 설치 및 관리에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=009694&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2022-12-01 | 대통령령 제33004호, 2022. 11. 29. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/292dbcc16904d84264a487af27c25f8ad3c76dcb/kr/%EC%86%8C%EB%B0%A9%EC%8B%9C%EC%84%A4%EC%84%A4%EC%B9%98%EB%B0%8F%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
