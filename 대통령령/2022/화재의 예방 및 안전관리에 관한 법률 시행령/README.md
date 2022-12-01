@@ -1,0 +1,7 @@
+# 화재의 예방 및 안전관리에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014353&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2022-12-01 | 대통령령 제33005호, 2022. 11. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/590c89bc489e1ec6a1c3c154c0505639c2b6d69d/kr/%ED%99%94%EC%9E%AC%EC%9D%98%EC%98%88%EB%B0%A9%EB%B0%8F%EC%95%88%EC%A0%84%EA%B4%80%EB%A6%AC%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
