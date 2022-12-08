@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2020-01-01 | 국토교통부령 제685호, 2019. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4599d5454f84e98c4d07677426d7d6fd4a7ec2ef/kr/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B8%B0%EB%B0%98%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2022-12-08 | 국토교통부령 제1165호, 2022. 12. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fdca83e2eeae4cf29d612bf6ebbea31c4660779f/kr/%EC%A7%80%EC%86%8D%EA%B0%80%EB%8A%A5%ED%95%9C%EA%B8%B0%EB%B0%98%EC%8B%9C%EC%84%A4%EA%B4%80%EB%A6%AC%EA%B8%B0%EB%B3%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
