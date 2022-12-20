@@ -22,3 +22,4 @@
 | 2018-05-15 | 법무부령 제927호, 2018. 5. 15. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7131c9f2049039ea0e7ce1e7f85e1f7fdfbddcaf/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2018-12-20 | 법무부령 제942호, 2018. 12. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/dfdc902855849faa976448ef66bf306b905a1f52/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2020-12-22 | 법무부령 제989호, 2020. 12. 22. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8303463b60fb3619e19cfda23ad88ef61c5042a9/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2022-12-20 | 법무부령 제1040호, 2022. 12. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ef24c7b96c5858667ea089b4dd2e7216020f5b7b/kr/%EA%B5%AD%EC%A0%81%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
