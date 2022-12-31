@@ -157,3 +157,4 @@
 | 2022-07-05 | 대통령령 제32745호, 2022. 6. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7193ba9db3568af5a9be7340b4a0d1b709748c14/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2022-10-04 | 대통령령 제32934호, 2022. 10. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0a4e3df579d694ff33eff49843c47215386a2535/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2022-11-22 | 대통령령 제33000호, 2022. 11. 22. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/865ea3e23195238feff398fb85ccc1dd0f7eadb8/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2022-12-31 | 대통령령 제33059호, 2022. 12. 13. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/88e0cabe6c1a570a636605288d39916db5755870/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
