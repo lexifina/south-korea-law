@@ -1,0 +1,7 @@
+# 고향사랑 기부금에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014333&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2023-01-01 | 대통령령 제32904호, 2022. 9. 13. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c6702aca5b5dcba9181b3581531438134433d1c5/kr/%EA%B3%A0%ED%96%A5%EC%82%AC%EB%9E%91%EA%B8%B0%EB%B6%80%EA%B8%88%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
