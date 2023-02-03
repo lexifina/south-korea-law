@@ -1,0 +1,7 @@
+# 수산업법 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014396&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2023-02-03 | 해양수산부령 제581호, 2023. 2. 3. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/08cfafec99f09e56de65325336fbf67c4f695563/kr/%EC%88%98%EC%82%B0%EC%97%85%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
