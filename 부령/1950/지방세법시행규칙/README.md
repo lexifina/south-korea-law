@@ -117,3 +117,4 @@
 | 2022-06-07 | 행정안전부령 제334호, 2022. 6. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4a460c092bfc6a469c079845f66af3e781276764/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2023-03-14 | 행정안전부령 제385호, 2023. 3. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b9456c3cfef2beea71af45411ef5203fd28dadaa/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2023-03-28 | 행정안전부령 제388호, 2023. 3. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/794a93e5c8f87596bffa73df589650327c6e94d4/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2023-05-03 | 행정안전부령 제400호, 2023. 5. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a4c44b84e71b3fcb48da57e0b9a1ee1b93eaf61b/kr/%EC%A7%80%EB%B0%A9%EC%84%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
