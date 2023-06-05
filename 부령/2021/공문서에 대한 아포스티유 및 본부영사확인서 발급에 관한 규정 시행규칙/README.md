@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2021-04-28 | 외교부령 제93호, 2021. 4. 27. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/143269b9a327dd1ea28c5eb273e85260aa6eb25d/kr/%EA%B3%B5%EB%AC%B8%EC%84%9C%EC%97%90%EB%8C%80%ED%95%9C%EC%95%84%ED%8F%AC%EC%8A%A4%ED%8B%B0%EC%9C%A0%EB%B0%8F%EB%B3%B8%EB%B6%80%EC%98%81%EC%82%AC%ED%99%95%EC%9D%B8%EC%84%9C%EB%B0%9C%EA%B8%89%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2023-06-05 | 외교부령 제113호, 2023. 5. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b71dc4a8f45be011a40c4dfc29ae6035d12ed5ab/kr/%EA%B3%B5%EB%AC%B8%EC%84%9C%EC%97%90%EB%8C%80%ED%95%9C%EC%95%84%ED%8F%AC%EC%8A%A4%ED%8B%B0%EC%9C%A0%EB%B0%8F%EB%B3%B8%EB%B6%80%EC%98%81%EC%82%AC%ED%99%95%EC%9D%B8%EC%84%9C%EB%B0%9C%EA%B8%89%EC%97%90%EA%B4%80%ED%95%9C%EA%B7%9C%EC%A0%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
