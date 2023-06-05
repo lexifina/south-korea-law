@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2021-01-01 | 외교부령 제87호, 2020. 12. 30. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a6f230ea657f96d310c353d38d1601611d00a9fa/kr/%EC%82%AC%ED%95%A0%EB%A6%B0%EB%8F%99%ED%8F%AC%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2023-06-05 | 외교부령 제113호, 2023. 5. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bc862c4899446e887f5fc382c0addfa148dd7820/kr/%EC%82%AC%ED%95%A0%EB%A6%B0%EB%8F%99%ED%8F%AC%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
