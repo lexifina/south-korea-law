@@ -1,0 +1,7 @@
+# 재외동포청 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014421&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2023-06-05 | 대통령령 제33377호, 2023. 4. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cf1d6b07705ef187dc117991dda25b3e53864318/kr/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%B2%AD%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
