@@ -1,0 +1,7 @@
+# 국가보훈부와 그 소속기관 직제 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014454&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2023-06-05 | 국가보훈부령 제1호, 2023. 6. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/847876dd37215b837af5f8e8e5c5886ffef677ef/kr/%EA%B5%AD%EA%B0%80%EB%B3%B4%ED%9B%88%EB%B6%80%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
