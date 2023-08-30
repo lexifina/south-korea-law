@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2023-06-05 | 외교부령 제113호, 2023. 5. 4. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/124e15298161ed7480bff42ec5cf4b974a359d56/kr/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%B2%AD%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2023-08-30 | 외교부령 제119호, 2023. 8. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4262a3b73c2f9339904912e40276d211a4ae75a4/kr/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%B2%AD%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
