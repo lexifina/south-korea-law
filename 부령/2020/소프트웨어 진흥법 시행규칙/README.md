@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2020-12-23 | 과학기술정보통신부령 제62호, 2020. 12. 23. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/005e2b7f94ffef5926763c545e107aa0a92d3d3a/kr/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2023-10-19 | 과학기술정보통신부령 제115호, 2023. 10. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/14994ddc7825f8d00d8ecd7d000dd84a177063c8/kr/%EC%86%8C%ED%94%84%ED%8A%B8%EC%9B%A8%EC%96%B4%EC%A7%84%ED%9D%A5%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
