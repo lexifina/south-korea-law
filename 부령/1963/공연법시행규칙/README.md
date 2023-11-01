@@ -42,3 +42,4 @@
 | 2019-10-07 | 문화체육관광부령 제371호, 2019. 10. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2f703f8c3db1c69c4bc661f9094010a25d10dade/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-07-19 | 문화체육관광부령 제485호, 2022. 7. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e928850d63e4d9ebc5c0c316917feaf3c80413c3/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2023-05-04 | 문화체육관광부령 제512호, 2023. 5. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a6800cc54b37da2296d346be336fb6bf4cdfad17/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2023-11-01 | 문화체육관광부령 제527호, 2023. 11. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/062afdb4677e0a753eb556aecdd4f1a8185c92cb/kr/%EA%B3%B5%EC%97%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
