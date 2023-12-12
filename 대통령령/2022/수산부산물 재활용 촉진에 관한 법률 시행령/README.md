@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2022-07-21 | 대통령령 제32811호, 2022. 7. 19. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bbff528569e6dcd7905e823e511ea10d9207f680/kr/%EC%88%98%EC%82%B0%EB%B6%80%EC%82%B0%EB%AC%BC%EC%9E%AC%ED%99%9C%EC%9A%A9%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2023-12-12 | 대통령령 제33913호, 2023. 12. 12. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/41f46a7a758a4059dd1c02501a12edcb68d8ce4d/kr/%EC%88%98%EC%82%B0%EB%B6%80%EC%82%B0%EB%AC%BC%EC%9E%AC%ED%99%9C%EC%9A%A9%EC%B4%89%EC%A7%84%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
