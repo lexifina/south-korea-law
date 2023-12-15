@@ -56,3 +56,4 @@
 | 2022-02-15 | 국방부령 제1086호, 2022. 2. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aafd36ab71143d7006521239b8b9c57bac213241/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-07-01 | 국방부령 제1809호, 2022. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/32141dc2931a89cad7eeb49c8c06d173f5d55f8d/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-07-28 | 국방부령 제1091호, 2022. 7. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f47aac6ab37bcb83b7c331ea0a12de8bac8317e1/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2023-12-15 | 국방부령 제1117호, 2023. 6. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/81f8c98b3ac774d41787bd7bb3ec01f84a4fb123/kr/%EA%B5%B0%EC%9D%B8%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
