@@ -1,0 +1,7 @@
+# 유기성 폐자원을 활용한 바이오가스의 생산 및 이용 촉진법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014556&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2023-12-31 | 대통령령 제34047호, 2023. 12. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6cdeb35de293223a6c43d4317eda14204830f89b/kr/%EC%9C%A0%EA%B8%B0%EC%84%B1%ED%8F%90%EC%9E%90%EC%9B%90%EC%9D%84%ED%99%9C%EC%9A%A9%ED%95%9C%EB%B0%94%EC%9D%B4%EC%98%A4%EA%B0%80%EC%8A%A4%EC%9D%98%EC%83%9D%EC%82%B0%EB%B0%8F%EC%9D%B4%EC%9A%A9%EC%B4%89%EC%A7%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
