@@ -77,3 +77,4 @@
 | 2021-10-21 | 산업통상자원부령 제434호, 2021. 10. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4df110010a9b365ab6bb71d502e3a3f50f600a76/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-04-20 | 산업통상자원부령 제456호, 2022. 4. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8dd781cd3c9557116669ddaa889792587937a844/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-07-01 | 산업통상자원부령 제474호, 2022. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/200214ed8e48480df4af946b7f90dac16cf32541/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-01-01 | 산업통상자원부령 제536호, 2023. 12. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/eb1fd2717738af1b1554c239c43b802211202543/kr/%ED%8A%B9%ED%97%88%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
