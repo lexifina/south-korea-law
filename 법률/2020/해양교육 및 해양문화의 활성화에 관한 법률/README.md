@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2021-02-19 | 법률 제17058호, 2020. 2. 18. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e570f3be5bbdf502d216cd81ed1a1a42f67de28c/kr/%ED%95%B4%EC%96%91%EA%B5%90%EC%9C%A1%EB%B0%8F%ED%95%B4%EC%96%91%EB%AC%B8%ED%99%94%EC%9D%98%ED%99%9C%EC%84%B1%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
+| 2024-01-01 | 법률 제19497호, 2023. 6. 20. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e36224131cbe19756f400ef63ffc41dc9fb59f94/kr/%ED%95%B4%EC%96%91%EA%B5%90%EC%9C%A1%EB%B0%8F%ED%95%B4%EC%96%91%EB%AC%B8%ED%99%94%EC%9D%98%ED%99%9C%EC%84%B1%ED%99%94%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
