@@ -29,3 +29,4 @@
 | 2021-12-09 | 교육부령 제251호, 2021. 12. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/13f96b6bb40df0d1c4f9b0f8fd567be38589477a/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-04-27 | 교육부령 제265호, 2022. 4. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f717642ffdfbfcbed6a810371439b125d72b474c/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-09-16 | 교육부령 제279호, 2022. 9. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2f96fc1307ec19d6aead884e79d0484f7a00d83a/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-05-01 | 교육부령 제327호, 2024. 5. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ec1dad26d65fe3c3215d949e0a3b679c04e2fd6d/kr/%ED%8F%89%EC%83%9D%EA%B5%90%EC%9C%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
