@@ -1,0 +1,7 @@
+# 국가유산수리 등에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=011335&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2024-05-17 | 대통령령 제34494호, 2024. 5. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7d54e87260cd3f5cedaa028ab0665c5342150eb9/kr/%EA%B5%AD%EA%B0%80%EC%9C%A0%EC%82%B0%EC%88%98%EB%A6%AC%EB%93%B1%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
