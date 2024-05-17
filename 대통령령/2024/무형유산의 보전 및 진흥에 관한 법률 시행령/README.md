@@ -1,0 +1,7 @@
+# 무형유산의 보전 및 진흥에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=012517&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2024-05-17 | 대통령령 제34492호, 2024. 5. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/334f19fe30c43a3b129800fc814d2c3ed2bdca8e/kr/%EB%AC%B4%ED%98%95%EC%9C%A0%EC%82%B0%EC%9D%98%EB%B3%B4%EC%A0%84%EB%B0%8F%EC%A7%84%ED%9D%A5%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
