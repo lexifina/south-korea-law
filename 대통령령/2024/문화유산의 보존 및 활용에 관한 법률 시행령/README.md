@@ -1,0 +1,7 @@
+# 문화유산의 보존 및 활용에 관한 법률 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=003506&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2024-05-17 | 대통령령 제34488호, 2024. 5. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8c32753e76abf8a3d7e5c68a9821c3f31b4570df/kr/%EB%AC%B8%ED%99%94%EC%9C%A0%EC%82%B0%EC%9D%98%EB%B3%B4%EC%A1%B4%EB%B0%8F%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
