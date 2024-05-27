@@ -1,0 +1,7 @@
+# 우주항공청과 그 소속기관 직제
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014638&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2024-05-27 | 대통령령 제34369호, 2024. 3. 29. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/07e69eb46316a9527757c8235522a5e5b43ad3de/kr/%EC%9A%B0%EC%A3%BC%ED%95%AD%EA%B3%B5%EC%B2%AD%EA%B3%BC%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
