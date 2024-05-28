@@ -103,3 +103,4 @@
 | 2023-03-07 | 대통령령 제33321호, 2023. 3. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c75b0353a78bb65464ddfa088211d1fb58738d33/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2023-07-12 | 대통령령 제33634호, 2023. 7. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cd23712d14cf5c8efc26c79a53d6c75fdf5e0106/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2023-12-12 | 대통령령 제33913호, 2023. 12. 12. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f356bf161e2a478c6ef6983cc18a88eff1965e41/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2024-05-28 | 대통령령 제34533호, 2024. 5. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/db6823366595002b3e42ef2749fd7c63a4fc089c/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
