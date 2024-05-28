@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2023-06-05 | 대통령령 제33377호, 2023. 4. 5. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cf1d6b07705ef187dc117991dda25b3e53864318/kr/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%B2%AD%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 2024-05-28 | 대통령령 제34527호, 2024. 5. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/92bb0fdcdbb2a4e908efd63f9c06c43b2645dfae/kr/%EC%9E%AC%EC%99%B8%EB%8F%99%ED%8F%AC%EC%B2%AD%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
