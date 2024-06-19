@@ -6,3 +6,4 @@
 | --- | --- | --- | --- |
 | 2021-01-01 | 해양수산부령 제455호, 2020. 12. 31. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4c3a78b1979bb8de0d5a905d992d244d038aa9cd/kr/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%88%98%EC%82%AC%EA%B7%9C%EC%B9%99/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EB%A0%B9.md) |
 | 2022-11-15 | 해양수산부령 제567호, 2022. 11. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/472bb0826da3e4c2800c2b850a0e7c539bb89a1e/kr/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%88%98%EC%82%AC%EA%B7%9C%EC%B9%99/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EB%A0%B9.md) |
+| 2024-06-19 | 해양수산부령 제671호, 2024. 6. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e69afbfe7278f7ac40b45312dad5d7c581a2d318/kr/%ED%95%B4%EC%96%91%EA%B2%BD%EC%B0%B0%EC%88%98%EC%82%AC%EA%B7%9C%EC%B9%99/%ED%95%B4%EC%96%91%EC%88%98%EC%82%B0%EB%B6%80%EB%A0%B9.md) |
