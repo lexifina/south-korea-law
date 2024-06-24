@@ -37,3 +37,4 @@
 | 2022-05-30 | 환경부령 제987호, 2022. 5. 30. | 전부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0b9209096c9924680def04c1f8b61dda104d0a26/kr/%EC%A7%80%ED%95%98%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2023-04-17 | 환경부령 제1032호, 2023. 4. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/52fe7f1f9283d1c34176ae12221e5b478233d95b/kr/%EC%A7%80%ED%95%98%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2023-07-24 | 환경부령 제1047호, 2023. 7. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/193f212d6a479a6514c4988c255e40e504aa1ab7/kr/%EC%A7%80%ED%95%98%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-06-24 | 환경부령 제1099호, 2024. 6. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9c07f9a32ecd0980baf8d7775d168a5ff5c85975/kr/%EC%A7%80%ED%95%98%EC%88%98%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
