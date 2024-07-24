@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2024-06-14 | 문화체육관광부령 제555호, 2024. 6. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/4e18e7d4aa1234ab98a66a48a131acbb9b78498b/kr/%EB%AC%B8%ED%99%94%EC%9C%A0%EC%82%B0%EC%9D%98%EB%B3%B4%EC%A1%B4%EB%B0%8F%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-07-24 | 문화체육관광부령 제560호, 2024. 7. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/40e4a8eda3f5eb9357c22630b7c91d587f37db68/kr/%EB%AC%B8%ED%99%94%EC%9C%A0%EC%82%B0%EC%9D%98%EB%B3%B4%EC%A1%B4%EB%B0%8F%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
