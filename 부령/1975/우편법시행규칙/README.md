@@ -48,3 +48,4 @@
 | 2020-06-16 | 과학기술정보통신부령 제48호, 2020. 6. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/198bc5d8e953fe4ecbb5fde703dfa49101bd4c54/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2021-07-01 | 과학기술정보통신부령 제76호, 2021. 7. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/852b153616a97c6244d91cc8692e2a31dec87e76/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-01-04 | 과학기술정보통신부령 제86호, 2022. 1. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5242a2c187a9fd55468f38a1f813a789dded5dea/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-07-24 | 과학기술정보통신부령 제129호, 2024. 7. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de7214a448792dce1b474d1e68eabb437c01d914/kr/%EC%9A%B0%ED%8E%B8%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
