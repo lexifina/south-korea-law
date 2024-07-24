@@ -15,3 +15,4 @@
 | 2022-01-04 | 과학기술정보통신부령 제86호, 2022. 1. 4. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/187a605bcaf500c16573e60cb1f03917ff13b64c/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-07-12 | 과학기술정보통신부령 제91호, 2022. 7. 12. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/60c5db1633d5c933cf4d779d17b40b648137757d/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-12-11 | 과학기술정보통신부령 제97호, 2022. 12. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bf63e8ae239b3928b7fd45313e417b261905b546/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-07-24 | 과학기술정보통신부령 제128호, 2024. 7. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/04c320e01aa779d32b0ecb4906db333f4eacf508/kr/%EB%B0%A9%EC%86%A1%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
