@@ -47,3 +47,4 @@
 | 2024-02-02 | 농림축산식품부령 제634호, 2024. 2. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2fda6c4893d7057cf29fdc0348273610d85ef527/kr/%EC%88%98%EC%9D%98%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-04-25 | 농림축산식품부령 제647호, 2024. 4. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/38f897f842be53a6778101867b902ec66a630932/kr/%EC%88%98%EC%9D%98%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-07-03 | 농림축산식품부령 제668호, 2024. 7. 3. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0cd1b6c98fd22f8dbab33439976bd80602b82d37/kr/%EC%88%98%EC%9D%98%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-07-24 | 농림축산식품부령 제673호, 2024. 7. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/25dfabdea83b1056350badfde00e1ef22c775563/kr/%EC%88%98%EC%9D%98%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
