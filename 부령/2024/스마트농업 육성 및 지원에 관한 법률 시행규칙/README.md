@@ -1,0 +1,7 @@
+# 스마트농업 육성 및 지원에 관한 법률 시행규칙
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014705&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2024-07-26 | 농림축산식품부령 제676호, 2024. 7. 26. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/71aeeb072721e4339cea68b4a7c761574e0ef37c/kr/%EC%8A%A4%EB%A7%88%ED%8A%B8%EB%86%8D%EC%97%85%EC%9C%A1%EC%84%B1%EB%B0%8F%EC%A7%80%EC%9B%90%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
