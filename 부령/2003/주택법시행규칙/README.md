@@ -77,3 +77,4 @@
 | 2022-10-18 | 국토교통부령 제1154호, 2022. 10. 18. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/88daab6384528d10c6d30138c40997e877df275f/kr/%EC%A3%BC%ED%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2023-01-02 | 국토교통부령 제1176호, 2023. 1. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1bb243ea3bdcd991c06420532a3d01652dfbc664/kr/%EC%A3%BC%ED%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-06-20 | 국토교통부령 제1346호, 2024. 6. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cab8c9dfb5f0c155fed84a1cad128a2d1df53dab/kr/%EC%A3%BC%ED%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-08-02 | 국토교통부령 제1373호, 2024. 8. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/39167d2c67f8c6c4a75380396e96cb25d0ffb96b/kr/%EC%A3%BC%ED%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
