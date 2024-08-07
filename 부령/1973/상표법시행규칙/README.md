@@ -51,3 +51,4 @@
 | 2023-02-04 | 산업통상자원부령 제498호, 2023. 2. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3f2d61a4febff15ad60f2167e199f9ae006cd88d/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-03-15 | 산업통상자원부령 제550호, 2024. 3. 15. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6e9f96da4a48840dd72bd1b1a28c46f9349f1a6f/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-05-01 | 산업통상자원부령 제555호, 2024. 5. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e32b162812f023c299853574fcd584e964e918ce/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-08-07 | 산업통상자원부령 제570호, 2024. 8. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/58eb4f729fe5fdea14e8c206db4c4fd90028a62f/kr/%EC%83%81%ED%91%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
