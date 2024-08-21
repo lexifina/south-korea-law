@@ -50,3 +50,4 @@
 | 2022-01-01 | 환경부령 제958호, 2021. 12. 28. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7d34ea06b6d2cabf2c6ff5eb9ecae3cd05381ae7/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2023-04-17 | 환경부령 제1032호, 2023. 4. 17. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ffbc9febb0f4f1747eee0d3d2b1feab72809bb9/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2023-12-14 | 환경부령 제1065호, 2023. 12. 14. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3a3df5dd672345b470e2251b3615139dcd51a694/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-08-21 | 환경부령 제1112호, 2024. 8. 13. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7e9109095f0053027807ace765291fe35917a087/kr/%ED%95%98%EC%B2%9C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
