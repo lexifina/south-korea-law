@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2016-06-04 | 총리령 제1281호, 2016. 6. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3dcf4f203c144c5881a36c53adfd2313a598a29c/kr/%EA%B5%AD%EB%AF%BC%EB%B3%B4%ED%98%B8%EC%99%80%EA%B3%B5%EA%B3%B5%EC%95%88%EC%A0%84%EC%9D%84%EC%9C%84%ED%95%9C%ED%85%8C%EB%9F%AC%EB%B0%A9%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2024-10-17 | 총리령 제1988호, 2024. 10. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/36473534960ab480b33f9bed3c807f33398023f3/kr/%EA%B5%AD%EB%AF%BC%EB%B3%B4%ED%98%B8%EC%99%80%EA%B3%B5%EA%B3%B5%EC%95%88%EC%A0%84%EC%9D%84%EC%9C%84%ED%95%9C%ED%85%8C%EB%9F%AC%EB%B0%A9%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
