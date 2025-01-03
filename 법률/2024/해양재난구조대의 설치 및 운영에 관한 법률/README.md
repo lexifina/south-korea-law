@@ -1,0 +1,7 @@
+# 해양재난구조대의 설치 및 운영에 관한 법률
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=014570&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2025-01-03 | 법률 제19911호, 2024. 1. 2. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b872abc4aaa0f0c989bbcf51d8ea4f15f08efb01/kr/%ED%95%B4%EC%96%91%EC%9E%AC%EB%82%9C%EA%B5%AC%EC%A1%B0%EB%8C%80%EC%9D%98%EC%84%A4%EC%B9%98%EB%B0%8F%EC%9A%B4%EC%98%81%EC%97%90%EA%B4%80%ED%95%9C%EB%B2%95%EB%A5%A0/%EB%B2%95%EB%A5%A0.md) |
