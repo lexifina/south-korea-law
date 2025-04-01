@@ -50,3 +50,4 @@
 | 2024-07-08 | 총리령 제1971호, 2024. 7. 8. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/bb67a9a1b6982ada961a395ee2661d4d2fbe6a88/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-08-07 | 총리령 제1976호, 2024. 8. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8ea21c3e2975715d88d124cb700f18e30880b6e1/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-09-20 | 총리령 제1982호, 2024. 9. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b243317d13b1ba94c2eda696980225761159199f/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2025-04-01 | 총리령 제2029호, 2025. 4. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/24e76b537d50730b862afcbbae09a8669ca76724/kr/%EC%9D%98%EB%A3%8C%EA%B8%B0%EA%B8%B0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
