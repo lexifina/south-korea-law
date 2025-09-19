@@ -86,3 +86,4 @@
 | 2024-06-20 | 국방부령 제1152호, 2024. 6. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/011f45e61c83e7c54b6c5ab9bb3a66396837ec6d/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-07-10 | 국방부령 제1154호, 2024. 7. 10. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1ab8c281b5a30d0b83533d6b26e5d1f12c00767e/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2025-07-07 | 국방부령 제1180호, 2025. 7. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/399d05e9cdb041b4a0a2215d1af1dfa64187e569/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2025-09-19 | 국방부령 제1187호, 2025. 9. 19. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/7f540a843dd8216326951f95e845c2e8e79ff6f0/kr/%EB%B3%91%EC%97%AD%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
