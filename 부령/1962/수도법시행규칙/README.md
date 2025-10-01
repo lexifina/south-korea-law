@@ -55,3 +55,4 @@
 | 2024-09-26 | 환경부령 제1120호, 2024. 9. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8a1b7ed79e09e7423caaa8c06fcfb54bb050f41a/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2025-01-24 | 환경부령 제1152호, 2025. 1. 24. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/fdf7adfd36cee367e403f2aeeaa55ad2dad40852/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2025-08-07 | 환경부령 제1184호, 2025. 8. 7. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/8b7a899c350db66f9eda37923bfbed93b96a58d7/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2025-10-01 | 기후에너지환경부령 제1호, 2025. 10. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/50df343d5f87c272eb24ef5a02ce910837e8c23d/kr/%EC%88%98%EB%8F%84%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
