@@ -17,3 +17,4 @@
 | 2018-10-18 | 법률 제15578호, 2018. 4. 17. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c16a174004e534daa1d401957b8b9250a5044330/kr/%ED%95%9C%EA%B5%AD%EC%84%9D%EC%9C%A0%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2020-08-28 | 법률 제16568호, 2019. 8. 27. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/82a374b3e42d384b1c3b42fffd2ea09d646801c3/kr/%ED%95%9C%EA%B5%AD%EC%84%9D%EC%9C%A0%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
 | 2024-07-10 | 법률 제19957호, 2024. 1. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cad5418c3908c8738f7e2e0cbec30354875a44da/kr/%ED%95%9C%EA%B5%AD%EC%84%9D%EC%9C%A0%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
+| 2025-10-01 | 법률 제21065호, 2025. 10. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/66b0d0229970a4d41cde6269e81a33945f8b86a6/kr/%ED%95%9C%EA%B5%AD%EC%84%9D%EC%9C%A0%EA%B3%B5%EC%82%AC%EB%B2%95/%EB%B2%95%EB%A5%A0.md) |
