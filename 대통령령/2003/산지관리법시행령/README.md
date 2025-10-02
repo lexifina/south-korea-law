@@ -136,3 +136,4 @@
 | 2025-03-11 | 대통령령 제35374호, 2025. 3. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ad5410a7d85d547cd0d69ceeb18448e98babff6b/kr/%EC%82%B0%EC%A7%80%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2025-07-08 | 대통령령 제35646호, 2025. 7. 8. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9d79f0aeb5208af442c5381c335836b881505da6/kr/%EC%82%B0%EC%A7%80%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2025-10-01 | 대통령령 제35811호, 2025. 10. 1. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/32d5ddf689bc496ba7e4192e8354f6f4e0ee153a/kr/%EC%82%B0%EC%A7%80%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2025-10-02 | 대통령령 제35769호, 2025. 9. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/9182903b2532c0698ab4afc3a1fd17f813fd0e42/kr/%EC%82%B0%EC%A7%80%EA%B4%80%EB%A6%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
