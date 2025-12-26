@@ -39,3 +39,4 @@
 | 2020-06-11 | 농림축산식품부령 제432호, 2020. 6. 11. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b33c2fac9375dd5323e289a379bc6e79172420ff/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2022-01-20 | 농림축산식품부령 제516호, 2022. 1. 20. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cf39749f6b04ecc24d173551c7b4dd13a0380892/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2023-12-21 | 농림축산식품부령 제622호, 2023. 12. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6890ff62583b3ff2b4cf0a8608452246ae9d55c2/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2025-12-26 | 농림축산식품부령 제745호, 2025. 12. 26. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d9917c55428bfdbc568fb0ab5ec09ce6c8b731b9/kr/%EC%B4%88%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
