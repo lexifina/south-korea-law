@@ -116,3 +116,4 @@
 | 2025-03-11 | 보건복지부령 제1096호, 2025. 3. 11. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/aedda8260014ca342b89d62b6fd08d1b1b008d9d/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2025-06-21 | 보건복지부령 제1116호, 2025. 6. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/170a9dac18d42aab771065f8ffcb64928acce0a6/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2025-12-21 | 보건복지부령 제1140호, 2025. 12. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6735cb14ca5191056add6fdf1050db2b92bf7166/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2025-12-29 | 보건복지부령 제1145호, 2025. 12. 29. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c3293a2d47c415888dc20e586428b35f09e7315a/kr/%EC%9D%98%EB%A3%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
