@@ -5,3 +5,4 @@
 | 시행일 (In-force) | 공포 | 구분 | 원문 |
 | --- | --- | --- | --- |
 | 2025-10-01 | 대통령령 제35809호, 2025. 10. 1. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/3205e521980757cc8e89f779e9b8c08952934069/kr/%EC%A7%80%EC%8B%9D%EC%9E%AC%EC%82%B0%EC%B2%98%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
+| 2025-12-30 | 대통령령 제35965호, 2025. 12. 30. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/2c23c2c97a96f696d2145299a81cdb89fc40318a/kr/%EC%A7%80%EC%8B%9D%EC%9E%AC%EC%82%B0%EC%B2%98%EC%99%80%EA%B7%B8%EC%86%8C%EC%86%8D%EA%B8%B0%EA%B4%80%EC%A7%81%EC%A0%9C/%EB%8C%80%ED%86%B5%EB%A0%B9%EB%A0%B9.md) |
