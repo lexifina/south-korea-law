@@ -71,3 +71,4 @@
 | 2024-02-09 | 외교부령 제128호, 2024. 2. 7. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/f6b9cb8920305e554c4435bc3f5d1215065591fb/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2025-03-25 | 외교부령 제146호, 2025. 3. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c88aa31cfdfc9e46c4dee1df94d3bdee69245cb9/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2025-10-09 | 외교부령 제150호, 2025. 10. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e2608cd9df2d235a0761f0c85567701307ff2e8c/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2026-06-01 | 외교부령 제160호, 2026. 6. 1. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e2c622132bcda9663e299d6516cf96937158410a/kr/%EC%97%AC%EA%B6%8C%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
