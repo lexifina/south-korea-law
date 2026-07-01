@@ -52,3 +52,4 @@
 | 2024-12-31 | 대통령령 제35172호, 2024. 12. 31. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d689019a6df4b0fab55028a5f2a682644bf0bc68/kr/%ED%95%AD%EB%A1%9C%ED%91%9C%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2025-01-24 | 대통령령 제35225호, 2025. 1. 21. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/876e172848c17cca8a12e3aca0b9cb9b666ba527/kr/%ED%95%AD%EB%A1%9C%ED%91%9C%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
 | 2025-10-23 | 대통령령 제35827호, 2025. 10. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a8a12908e582f3f0054f66a48c3c1cc3343b9906/kr/%ED%95%AD%EB%A1%9C%ED%91%9C%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
+| 2026-07-01 | 대통령령 제36423호, 2026. 6. 23. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/cb9e7d91eae5d9753a933a2b3979b83699680efd/kr/%ED%95%AD%EB%A1%9C%ED%91%9C%EC%A7%80%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
