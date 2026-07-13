@@ -48,3 +48,4 @@
 | 2023-02-16 | 해양수산부령 제582호, 2023. 2. 16. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d07783f58824c824b69c487014785d6d234e3ed8/kr/%EB%8F%84%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-01-26 | 해양수산부령 제652호, 2024. 2. 5. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/ebf8d977c530761d66babf9cab79b277e018600c/kr/%EB%8F%84%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-06-30 | 해양수산부령 제676호, 2024. 6. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/de717e048b9e7c587fc49442e8f118fa41219927/kr/%EB%8F%84%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2026-07-13 | 해양수산부령 제807호, 2026. 7. 13. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/d001f097f241e5516f95f088697c31b3c42815d6/kr/%EB%8F%84%EC%84%A0%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
