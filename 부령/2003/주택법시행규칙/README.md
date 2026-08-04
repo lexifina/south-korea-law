@@ -82,3 +82,4 @@
 | 2026-03-12 | 국토교통부령 제1569호, 2026. 3. 12. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/020965bb45212c086df4e7cf7be8134b2b4f39d8/kr/%EC%A3%BC%ED%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2026-03-26 | 국토교통부령 제1466호, 2025. 3. 25. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/b698111167b8adce66c936718753993d48a97a2d/kr/%EC%A3%BC%ED%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2026-06-23 | 국토교통부령 제1598호, 2026. 6. 23. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/6ac99bfd1bb64f7596b0f879c3c71a460804a9d1/kr/%EC%A3%BC%ED%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2026-08-04 | 국토교통부령 제1610호, 2026. 8. 4. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/1934d2a4cb6b95b4c0fbae66d56b3973be3047e7/kr/%EC%A3%BC%ED%83%9D%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
