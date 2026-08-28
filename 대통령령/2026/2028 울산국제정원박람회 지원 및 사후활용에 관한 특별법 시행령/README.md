@@ -1,0 +1,7 @@
+# 2028 울산국제정원박람회 지원 및 사후활용에 관한 특별법 시행령
+
+국가법령정보센터: <https://www.law.go.kr/LSW/lsInfoP.do?lsId=015194&ancYnChk=0>
+
+| 시행일 (In-force) | 공포 | 구분 | 원문 |
+| --- | --- | --- | --- |
+| 2026-08-28 | 대통령령 제36620호, 2026. 8. 25. | 제정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/c87412655c22b2e2055b95875b22a4117721d8e8/kr/2028%EC%9A%B8%EC%82%B0%EA%B5%AD%EC%A0%9C%EC%A0%95%EC%9B%90%EB%B0%95%EB%9E%8C%ED%9A%8C%EC%A7%80%EC%9B%90%EB%B0%8F%EC%82%AC%ED%9B%84%ED%99%9C%EC%9A%A9%EC%97%90%EA%B4%80%ED%95%9C%ED%8A%B9%EB%B3%84%EB%B2%95/%EC%8B%9C%ED%96%89%EB%A0%B9.md) |
