@@ -19,3 +19,4 @@
 | 2021-06-10 | 행정안전부령 제257호, 2021. 6. 9. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/5a8b6e162832ba181fbfd173ee092a3570fbea5b/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2024-12-27 | 행정안전부령 제531호, 2024. 12. 20. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/51b75117b25976d1f36b0b3b1d2d41ff952786b7/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2026-01-01 | 행정안전부령 제588호, 2025. 11. 20. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0a0a1e6767f2ca0fcdd077101f9a75eda29e589e/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2026-08-30 | 행정안전부령 제633호, 2026. 7. 29. | 타법개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/e094967574a4a99a47534edfee72c54566664e7d/kr/%ED%96%89%EC%A0%95%EC%82%AC%EB%B2%95/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
