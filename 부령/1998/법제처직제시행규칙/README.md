@@ -83,3 +83,4 @@
 | 2026-06-19 | 총리령 제2122호, 2026. 6. 19. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/a7f3f18711ce9176ec647b9dd2c28c0d37414002/kr/%EB%B2%95%EC%A0%9C%EC%B2%98%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2026-07-21 | 총리령 제2135호, 2026. 7. 21. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/510a2efeb26b15d9c835569990f1055b0a2dd5ac/kr/%EB%B2%95%EC%A0%9C%EC%B2%98%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
 | 2026-08-28 | 총리령 제2144호, 2026. 8. 28. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/387c50329cbb8ceb562a1a5590c1eef576afaefc/kr/%EB%B2%95%EC%A0%9C%EC%B2%98%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
+| 2026-10-02 | 총리령 제2162호, 2026. 10. 2. | 일부개정 | [legalize-kr](https://github.com/legalize-kr/legalize-kr/blob/0626a2d85c9a3375977429ffc1d96d620e393665/kr/%EB%B2%95%EC%A0%9C%EC%B2%98%EC%A7%81%EC%A0%9C/%EC%8B%9C%ED%96%89%EA%B7%9C%EC%B9%99.md) |
