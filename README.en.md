@@ -17,6 +17,8 @@ Folders are by kind and year of first promulgation, in Korean: `헌법/` (Consti
 
 The text is in Korean, as law.go.kr publishes it, without its editorial notes (`<개정 ...>`, `[전문개정 ...]`). An English translation is not part of this record.
 
+Of the acts in this repository, the 4,378 acts (77,857 versions) that had not yet been built from law.go.kr come from a secondary copy: the public repository legalize-kr/legalize-kr. Each version's in-force day is the 시행일자 recorded in that copy, and each commit's `Source-copy:` trailer gives the copy's commit and path. These acts were not compared with the law.go.kr text. In a sample of 200 versions of acts already built from law.go.kr, the two texts were identical for 137, so a version's text may differ from law.go.kr's for the same in-force day. These acts also keep the copy's editorial notes (`<개정 ...>`). They will be replaced when rebuilt from law.go.kr.
+
 ## Questions as git commands
 
 | Question | Command |
