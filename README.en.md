@@ -83,7 +83,7 @@ Each change is credited to the law that made it, as law.go.kr names it (`법률 
 
 See [`LICENSE`](LICENSE). Statutes are not protected by copyright in Korea (저작권법 제7조); the text is from 법제처 국가법령정보센터, and the Government of Korea does not endorse this repository. Lexifina's history, commit messages and tools are CC0 1.0.
 
-No model wrote, translated or corrected legal text, and no model runs when the history is built; the readers and builders were written with coding assistants (Claude Code and Codex) under Lexifina's direction (see [`REPRODUCE.md`](REPRODUCE.md)).
+No model wrote, translated or corrected legal text, and no model runs when the history is built; the readers and builders were written with coding assistants (an AI model and Codex) under Lexifina's direction (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 

@@ -605,13 +605,13 @@ No second build of this corpus has been compared yet.
 
 ## What AI did and did not do
 
-The source readers and builders were developed under Lexifina's direction with coding assistants, including Claude Code and Codex.
+The source readers and builders were developed under Lexifina's direction with AI coding assistants.
 
 No model wrote, translated or corrected legal text. No model runs at build time. Every word of law in this repository comes from the official sources above.
 
 The commit messages are written by `build.py` from the source data.
 
 Model use at data-build time:
-- Claude Code (claude-opus-5-5) wrote Lexifina's code. No model wrote, summarised or transcribed any legal text; every word comes from the law.go.kr API responses.
+- An AI model wrote Lexifina's code. No model wrote, summarised or transcribed any legal text; every word comes from the law.go.kr API responses.
 - A language model wrote extraction and verification programs; it did not compose or correct any legal wording.
 - A language model wrote extraction and verification programs; it did not compose or correct any legal wording.
