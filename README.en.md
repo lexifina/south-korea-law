@@ -53,7 +53,7 @@ Each commit is dated at noon, Asia/Seoul, on the day the version took effect, an
 
 - for every act, law.go.kr's own 시행일자 (in-force day) for each version, which already applies the law's 부칙 or the Constitution's default rule (a law takes effect 20 days after promulgation unless it provides otherwise, 헌법 제53조 제7항); where several laws take effect for one act on one day, the text is law.go.kr's version for the last of them;
 - each version's 시행일 is the one law.go.kr's 연혁 (history) list gives it, quoted in the commit's `In-force-basis:` trailer, with its promulgation day and number in `Published:` and `Law:`; versions not yet in force are held until their day;
-- git cannot store dates before 1970, so the earlier commits are dated 1970-01-01, with the real day in `In-force:`. Ask for a date with `tools/on.py`, not `git log --before`.
+- git cannot store dates before 1970, so the earlier commits are dated 1970-01-01, with the real day in `In-force:`. Ask for a date with `tools/on.py`, not `git log --before`. The Civil Act's versions before 1970-06-18 (1960-01-01, 1963-01-01, 1963-03-01, 1965-01-01) are held at `법률/1958/민법/` as dated correction commits (`Kind: correction`; `data/date-corrections.json`).
 
 Each change is credited to the law that made it, as law.go.kr names it (`법률 제19234호`, `헌법 제10호`), at an address that cannot exist (`law-19234@law.go.kr.invalid`), and only where law.go.kr's record shows that law made the change. Changes the record does not explain, including law.go.kr's re-spacing of old texts (띄어쓰기), are credited to the publisher, 법제처 국가법령정보센터 (43 of the 144 commits on the four acts), as is each of the 500 single texts; the committer is always Lexifina.
 

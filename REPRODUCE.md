@@ -1,5 +1,11 @@
 # How this repository was made (South Korea)
 
+## 2026-12-13: 민법 before 1970-06-18, dated corrections
+
+- 민법's versions in force 1960-01-01, 1963-01-01, 1963-03-01, 1965-01-01 were held only under the old path `minbeop/`, on the 1970-01-01 placeholder with no day in their subjects. Each is restated at `법률/1958/민법/` as a `Kind: correction` commit (author the instrument or the publisher, as in the commit it supersedes; dated 1970-01-01 with the day first in the subject; trailers `Law`, `In-force`, `Corrects` (closed range), `Supersedes`, `Reason`, `Act-path`, `Change`, `Published`, `In-force-basis`, `Source`, `Found-Via`, `Files`). Every file was checked against the law.go.kr text of that day (lsInfoR.do, 연혁 list lsHstListR.do); no word differs.
+- Today's text is then restored in 53 steps, one per later commit of 민법 (open `Corrects` ranges, `Supersedes` the commit whose words it sets back), so that `git blame` and `git log` on today's files name the same laws as before; the first step names every file, so `tools/on.py <day> 민법` reads every version at the current path. The tip tree is unchanged.
+- The rows are in `data/date-corrections.json`.
+
 ## 2026-11-27 build: every act in force, with every dated version (updated 2026-11-27)
 
 - Source: www.law.go.kr public pages (GET only): the list of laws in force (`lsSc.do`, empty query, 500 a page: 5,634 on 2026-11-27), each act's 연혁 list (`lsHstListR.do?lsId=`) and each dated text (`lsInfoR.do?lsiSeq=&efYd=&chrClsCd=010202&ancYnChk=0`). The Open API (`/DRF/`) now needs a registered OC key and is not used.

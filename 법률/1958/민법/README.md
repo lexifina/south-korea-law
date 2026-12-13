@@ -2,6 +2,8 @@
 
 민법 · 36 versions, from 1960-01-01 (latest in force: 2026-03-17) · <https://www.law.go.kr/법령/민법>
 
+1970-06-18 이전의 네 판(1960-01-01, 1963-01-01, 1963-03-01, 1965-01-01)은 이 경로에 날짜를 단 정정 커밋으로 다시 실려 있습니다 (`git log --grep="^Kind: correction" -- 법률/1958/민법`); 이어서 현행 본문이 판별로 53단계에 걸쳐 복원되었습니다. The four versions before 1970-06-18 (1960-01-01, 1963-01-01, 1963-03-01, 1965-01-01) are restated at this path as dated correction commits, verified against law.go.kr; today's text is then restored in 53 steps, each credited to the law that made its words. `python tools/on.py <day> 민법` reads them.
+
 | Provision | File | Changes | Last changed |
 | --- | --- | ---: | --- |
 | 제1조 | [art-0001.md](art-0001.md) | 0 |  |
